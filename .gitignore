@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+template*/node_modules/
+
+# Build & cache outputs
+dist/
+template*/dist/
+.vite/
+*.tsbuildinfo
+
+# Local reference videos
+*.mp4
+
+# Environment & OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db

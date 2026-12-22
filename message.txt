@@ -1,0 +1,150 @@
+Build a modern, premium, fully responsive website for a retail pharmacy / medical store in India.
+
+### 1. Overall Design Direction
+
+Create a clean, trustworthy and professional pharmacy website. The design should communicate healthcare, reliability, accessibility and professionalism.
+
+**Visual direction:**
+- Minimal, modern healthcare aesthetic.
+- White background with subtle shades of light blue, teal and deep navy.
+- Use green or teal for important healthcare-related highlights.
+- Clean typography with excellent readability.
+- Rounded cards, subtle shadows and generous spacing.
+- Professional medical-themed icons.
+- Avoid clutter, excessive gradients and generic template-like layouts.
+- Make the website feel like a premium, established medical store rather than a basic e-commerce template.
+
+### 2. Homepage
+
+Create an attractive homepage containing:
+
+**Navigation Bar**
+- Pharmacy logo and name.
+- Home
+- About Us
+- Medicines / Stock
+- Our Pharmacist
+- Contact Us
+- Search functionality.
+- Prominent call button.
+
+**Hero Section**
+- Large, attractive healthcare-themed visual.
+- Headline: "Your Trusted Partner in Better Healthcare."
+- Supporting text explaining that the pharmacy provides genuine medicines and reliable healthcare essentials.
+- Primary CTA: Explore Medicines.
+- Secondary CTA: Contact Pharmacy.
+- Display pharmacy opening hours and location.
+
+**Trust Section**
+Display important trust indicators:
+- Licensed Pharmacy.
+- Registered Pharmacist.
+- Genuine Medicines.
+- Customer Assistance.
+- Reliable Healthcare Services.
+
+### 3. About the Pharmacy
+
+Include:
+- Pharmacy introduction.
+- History and experience.
+- Mission and commitment.
+- Services offered.
+- Pharmacy photographs.
+- Store address and operating hours.
+
+### 4. Medicine Stock / Inventory
+
+Create a searchable and filterable medicine inventory page.
+
+Each medicine should display:
+- Medicine name.
+- Brand name.
+- Generic name.
+- Manufacturer.
+- Available stock status.
+- MRP.
+- PTR (where applicable).
+- PTC (where applicable).
+- Medicine category.
+
+Include:
+- Search by medicine name.
+- Search by brand.
+- Filter by category.
+- In-stock / out-of-stock indicators.
+- Alphabetical sorting.
+
+IMPORTANT: Do not make this a prescription medicine purchasing platform. It should primarily function as a public medicine information and availability directory. Do not allow customers to purchase prescription medicines without appropriate verification.
+
+### 5. Registered Pharmacist Details
+
+Create a dedicated pharmacist section displaying:
+
+- Pharmacist's photograph.
+- Full name.
+- Pharmacy registration number.
+- Professional credentials.
+- A short professional introduction.
+
+Make this section visually prominent and trustworthy.
+
+### 6. Pharmacy Licence and Regulatory Information
+
+Create a dedicated section for publicly accessible regulatory information.
+
+Display:
+- Drug licence number.
+- Licence holder name.
+- Licence details.
+- Registered pharmacist details.
+- Licensed premises address.
+
+Include a professional licence information card with an option to view or download licence documents, if provided by the pharmacy owner.
+
+### 7. Contact Us
+
+Include:
+- Pharmacy address.
+- Google Maps integration.
+- Contact number.
+- WhatsApp contact button.
+- Email address.
+- Opening and closing hours.
+- Directions to the pharmacy.
+
+Add a contact form for general enquiries.
+
+### 8. Footer
+
+Include:
+- Pharmacy logo.
+- Short description.
+- Navigation links.
+- Contact information.
+- Pharmacy licence details.
+- Pharmacist registration details.
+- Privacy policy.
+- Terms and conditions.
+
+### 9. Technical Requirements
+
+- Fully responsive on mobile, tablet and desktop.
+- Fast loading and SEO-friendly.
+- Clean, maintainable component-based architecture.
+- Accessible navigation.
+- Optimised images.
+- Working search and filtering.
+- Easy-to-update medicine inventory.
+- Backend-ready architecture.
+
+### 10. Admin Management
+
+Create a secure admin dashboard where the pharmacy owner can:
+
+- Update pharmacy information.
+- Upload and update pharmacist photographs.
+- Manage licence information.
+- Add, edit and remove medicine records.
+- Update

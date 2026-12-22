@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --forest: #0f2922;
+    --forest-deep: #091b16;
+    --emerald-brand: #059669;
+    --emerald-soft: #ecfdf5;
+    --ivory: #fafbf9;
+    --sage-surface: #f1f6f4;
+    --cobalt: #1d4ed8;
+  }
+
+  html {
+    font-family: 'Public Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    color: #0f2922;
+    background-color: #fafbf9;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Outfit', 'Public Sans', system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f6f4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b7cbc4;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7da396;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only-card {
+    box-shadow: none !important;
+    border: 2px solid #0f2922 !important;
+  }
+}

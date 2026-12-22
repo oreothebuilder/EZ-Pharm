@@ -1,0 +1,392 @@
+import React, { useMemo, useState } from 'react';
+import {
+  ArrowRight,
+  BadgeCheck,
+  CalendarCheck2,
+  CheckCircle2,
+  Clock,
+  FileCheck2,
+  MapPin,
+  PhoneCall,
+  QrCode,
+  Search,
+  ShieldCheck,
+  UserCheck,
+} from 'lucide-react';
+import {
+  LicenceInfo,
+  MedicineRecord,
+  PharmacistMember,
+  PharmacyInfo,
+} from '../types/pharmacy';
+import { ActiveView } from './Navbar';
+import { ReviewsAndFaq } from './ReviewsAndFaq';
+
+interface HomePageProps {
+  pharmacy: PharmacyInfo;
+  licence: LicenceInfo;
+  leadPharmacist?: PharmacistMember;
+  medicines: MedicineRecord[];
+  onNavigateView: (view: ActiveView) => void;
+  onSelectMedicine: (medicine: MedicineRecord) => void;
+}
+
+export const HomePage: React.FC<HomePageProps> = ({
+  pharmacy,
+  licence,
+  leadPharmacist,
+  medicines,
+  onNavigateView,
+  onSelectMedicine,
+}) => {
+  const [heroLookup, setHeroLookup] = useState('');
+
+  const quickResults = useMemo(() => {
+    const q = heroLookup.trim().toLowerCase();
+    if (!q) return medicines.slice(0, 4);
+    return medicines
+      .filter(
+        (m) =>
+          m.name.toLowerCase().includes(q) ||
+          m.brandName.toLowerCase().includes(q) ||
+          m.genericName.toLowerCase().includes(q)
+      )
+      .slice(0, 4);
+  }, [heroLookup, medicines]);
+
+  const complianceChecklist: Array<{
+    title: string;
+    detail: string;
+    target: ActiveView;
+  }> = [
+    {
+      title: 'Drug Licence Details',
+      detail: `Form 20 (${licence.drugLicenceForm20}) & Form 21`,
+      target: 'documents',
+    },
+    {
+      title: 'Registered Pharmacist',
+      detail: `${leadPharmacist?.fullName ?? licence.registeredPharmacistName} • ${leadPharmacist?.registrationNumber ?? licence.registeredPharmacistRegNo}`,
+      target: 'pharmacist',
+    },
+    {
+      title: 'Licensed Premises',
+      detail: `${pharmacy.addressLine1}, ${pharmacy.city} – ${pharmacy.pincode}`,
+      target: 'contact',
+    },
+    {
+      title: 'Weekly Medicine Stock',
+      detail: `${medicines.length} SKUs • Audited ${pharmacy.lastWeeklyUpdateDate}`,
+      target: 'medicines',
+    },
+    {
+      title: 'Public QR & PTR/PTC',
+      detail: 'Counter QR placard & pricing transparency active',
+      target: 'documents',
+    },
+  ];
+
+  const trustIndicators = [
+    { icon: ShieldCheck, title: 'Licensed Pharmacy', desc: 'Form 20 & 21 UPFSDA Certified' },
+    { icon: UserCheck, title: 'Registered Pharmacist', desc: '28+ Yrs UPPC Lead on Duty' },
+    { icon: BadgeCheck, title: 'Genuine Medicines', desc: '100% Authorized C&F Sourcing' },
+    { icon: PhoneCall, title: 'Customer Assistance', desc: 'Call, WhatsApp & Counter Help' },
+    { icon: FileCheck2, title: 'PTR / PTC Transparency', desc: 'Open Pricing & Batch Records' },
+  ];
+
+  return (
+    <div>
+      {/* 1. EDITORIAL HERITAGE HERO WITH LIVE LOOKUP WIDGET */}
+      <section className="bg-[#FAF8F4] pt-8 pb-14 sm:pt-12 sm:pb-18 border-b border-stone-300/70">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            {/* Left Editorial Masthead */}
+            <div className="lg:col-span-7 space-y-6">
+              <div className="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-lg bg-[#F1EDE4] border border-stone-300 text-xs font-semibold text-[#182426]">
+                <span className="text-amber-800 font-bold">
+                  Since {pharmacy.establishedYear}
+                </span>
+                <span className="text-stone-400">•</span>
+                <span>{pharmacy.city}, Uttar Pradesh</span>
+                <span className="text-stone-400">•</span>
+                <span className="text-[#0F766E] font-bold">
+                  UPFSDA {licence.circularReference}
+                </span>
+              </div>
+
+              <h1 className="font-serif-editorial text-4xl sm:text-5xl lg:text-[3.5rem] font-bold text-[#182426] leading-[1.08]">
+                Your Trusted Partner in{' '}
+                <span className="text-[#0F766E] italic font-semibold">
+                  Better Healthcare.
+                </span>
+              </h1>
+
+              <p className="text-stone-600 text-base sm:text-lg leading-relaxed max-w-xl">
+                {pharmacy.shortDescription} Check live medicine availability, batch &amp; expiry,
+                and transparent PTR, PTC, and MRP pricing before visiting our Civil Lines counter.
+              </p>
+
+              <div className="flex flex-wrap items-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => onNavigateView('medicines')}
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-[#182426] hover:bg-[#0F766E] text-white text-sm font-semibold transition-colors cursor-pointer"
+                >
+                  <span>Explore A–Z Medicines</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onNavigateView('contact')}
+                  className="inline-flex items-center gap-2 px-5 py-3.5 rounded-lg bg-white border border-stone-300 hover:bg-[#F1EDE4] text-[#182426] text-sm font-semibold transition-colors cursor-pointer"
+                >
+                  <PhoneCall className="w-4 h-4 text-[#0F766E]" />
+                  <span>Contact Pharmacy</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onNavigateView('documents')}
+                  className="inline-flex items-center gap-2 px-4 py-3.5 rounded-lg text-amber-900 hover:bg-amber-50 text-sm font-semibold transition-colors cursor-pointer"
+                >
+                  <QrCode className="w-4 h-4" />
+                  <span>Licences &amp; QR</span>
+                </button>
+              </div>
+
+              {/* Photo Banner */}
+              <div className="rounded-2xl overflow-hidden border border-stone-300 bg-white shadow-sm">
+                <div className="aspect-[16/8] relative">
+                  <img
+                    src={pharmacy.heroImageUrl}
+                    alt={`${pharmacy.name} storefront and counter`}
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#182426]/70 via-transparent to-transparent" />
+                  <div className="absolute bottom-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-white/95 text-[#182426] font-semibold">
+                      <Clock className="w-3.5 h-3.5 text-[#0F766E]" />
+                      {pharmacy.weekdayHours}
+                    </span>
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-[#182426]/90 text-amber-200 font-medium">
+                      <MapPin className="w-3.5 h-3.5" />
+                      Civil Lines, Prayagraj – {pharmacy.pincode}
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Right Interactive Quick Medicine & PTR/PTC Lookup Card */}
+            <div className="lg:col-span-5 rounded-2xl bg-white border border-stone-300 p-5 sm:p-6 shadow-md space-y-4">
+              <div className="flex items-center justify-between gap-2 pb-3 border-b border-stone-200">
+                <div>
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-amber-800">
+                    Instant Counter Check
+                  </div>
+                  <h2 className="font-serif-editorial text-xl font-bold text-[#182426]">
+                    Live Stock &amp; PTR/PTC Lookup
+                  </h2>
+                </div>
+                <span className="inline-flex items-center gap-1 text-[11px] font-mono-tabular px-2.5 py-1 rounded bg-teal-50 text-[#0F766E] font-bold">
+                  <CalendarCheck2 className="w-3.5 h-3.5" />
+                  {pharmacy.lastWeeklyUpdateDate}
+                </span>
+              </div>
+
+              <div className="relative">
+                <Search className="w-4 h-4 text-stone-400 absolute left-3 top-1/2 -translate-y-1/2" />
+                <input
+                  type="text"
+                  value={heroLookup}
+                  onChange={(e) => setHeroLookup(e.target.value)}
+                  placeholder="Type Atorva, Lantus, Telmisartan..."
+                  className="w-full pl-9 pr-3 py-2.5 rounded-lg bg-[#FAF8F4] border border-stone-300 text-sm focus:bg-white focus:border-[#0F766E] focus:outline-none"
+                />
+              </div>
+
+              <div className="flex flex-wrap gap-1.5">
+                {['Atorva', 'Lantus', 'Azithral', 'Crocin'].map((chip) => (
+                  <button
+                    key={chip}
+                    type="button"
+                    onClick={() => setHeroLookup(chip)}
+                    className="px-2.5 py-1 rounded bg-[#F1EDE4] hover:bg-teal-50 text-[11px] font-semibold text-[#182426] cursor-pointer"
+                  >
+                    {chip}
+                  </button>
+                ))}
+                {heroLookup && (
+                  <button
+                    type="button"
+                    onClick={() => setHeroLookup('')}
+                    className="px-2.5 py-1 rounded text-[11px] font-semibold text-amber-800 underline cursor-pointer"
+                  >
+                    Reset
+                  </button>
+                )}
+              </div>
+
+              <div className="divide-y divide-stone-200 border border-stone-200 rounded-xl overflow-hidden">
+                {quickResults.length === 0 ? (
+                  <div className="p-4 text-xs text-stone-500 text-center">
+                    No quick matches. Try the full A–Z Ledger.
+                  </div>
+                ) : (
+                  quickResults.map((med) => (
+                    <button
+                      key={med.id}
+                      type="button"
+                      onClick={() => onSelectMedicine(med)}
+                      className="w-full p-3.5 text-left hover:bg-[#FAF8F4] flex items-center justify-between gap-3 cursor-pointer transition-colors"
+                    >
+                      <div className="min-w-0">
+                        <div className="font-semibold text-sm text-[#182426] truncate">
+                          {med.name}
+                        </div>
+                        <div className="text-[11px] text-stone-500 truncate">
+                          {med.genericName} • Batch {med.batchNumber}
+                        </div>
+                      </div>
+                      <div className="text-right shrink-0">
+                        <div className="text-xs font-bold font-mono-tabular text-[#0F766E]">
+                          PTC ₹{med.ptc.toFixed(0)}
+                        </div>
+                        <div className="text-[10px] text-stone-500 font-mono-tabular">
+                          PTR ₹{med.ptr.toFixed(0)} • {med.stockStatus}
+                        </div>
+                      </div>
+                    </button>
+                  ))
+                )}
+              </div>
+
+              <button
+                type="button"
+                onClick={() => onNavigateView('medicines')}
+                className="w-full py-2.5 rounded-lg bg-[#F1EDE4] hover:bg-stone-200 text-[#182426] text-xs font-bold transition-colors cursor-pointer"
+              >
+                Open Full A–Z Medicine Ledger ({medicines.length} SKUs) →
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 2. FIVE TRUST PILLARS */}
+      <section className="py-8 bg-white border-b border-stone-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            {trustIndicators.map((t) => {
+              const Icon = t.icon;
+              return (
+                <div
+                  key={t.title}
+                  className="p-4 rounded-xl bg-[#FAF8F4] border border-stone-200 flex items-start gap-3"
+                >
+                  <div className="w-9 h-9 rounded-lg bg-teal-50 border border-teal-200 text-[#0F766E] flex items-center justify-center shrink-0">
+                    <Icon className="w-4 h-4" />
+                  </div>
+                  <div>
+                    <div className="font-serif-editorial font-bold text-sm text-[#182426]">
+                      {t.title}
+                    </div>
+                    <p className="text-xs text-stone-600 mt-0.5">{t.desc}</p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* 3. UPFSDA 5-POINT PUBLIC COMPLIANCE CHECKLIST */}
+      <section className="py-16 bg-[#FAF8F4]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <div className="text-xs font-bold uppercase tracking-wider text-amber-800">
+                Public Regulatory Verification
+              </div>
+              <h2 className="font-serif-editorial text-3xl sm:text-4xl font-bold text-[#182426] mt-1">
+                UPFSDA 5-Point Mandatory Disclosure Status
+              </h2>
+            </div>
+            <button
+              type="button"
+              onClick={() => onNavigateView('documents')}
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#182426] text-white text-xs font-semibold cursor-pointer shrink-0"
+            >
+              Inspect Licences &amp; Printable QR <ArrowRight className="w-4 h-4" />
+            </button>
+          </div>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            {complianceChecklist.map((item) => (
+              <button
+                key={item.title}
+                type="button"
+                onClick={() => onNavigateView(item.target)}
+                className="text-left p-5 rounded-xl bg-white border border-stone-300 hover:border-[#0F766E] transition-colors space-y-2 cursor-pointer"
+              >
+                <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E]">
+                  <CheckCircle2 className="w-4 h-4" />
+                  Published
+                </div>
+                <div className="font-serif-editorial font-bold text-base text-[#182426]">
+                  {item.title}
+                </div>
+                <p className="text-xs text-stone-600 leading-relaxed">{item.detail}</p>
+              </button>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 4. REGISTERED PHARMACIST SPOTLIGHT */}
+      {leadPharmacist && (
+        <section className="py-16 bg-white border-t border-stone-200">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="rounded-2xl bg-[#182426] text-[#FAF8F4] p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
+              <div className="lg:col-span-4 flex justify-center">
+                <img
+                  src={leadPharmacist.photoUrl}
+                  alt={leadPharmacist.fullName}
+                  className="w-56 h-68 object-cover rounded-xl border-2 border-amber-400/50"
+                />
+              </div>
+              <div className="lg:col-span-8 space-y-4">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-white/10 text-amber-200 text-xs font-semibold">
+                  <UserCheck className="w-3.5 h-3.5" />
+                  Appointed Registered Pharmacist • {leadPharmacist.stateCouncil}
+                </div>
+                <h2 className="font-serif-editorial text-3xl sm:text-4xl font-bold">
+                  {leadPharmacist.fullName}
+                </h2>
+                <div className="flex flex-wrap gap-3 text-xs font-mono-tabular">
+                  <span className="px-3 py-1 rounded bg-teal-900/80 border border-teal-600 text-teal-200">
+                    Reg No: {leadPharmacist.registrationNumber}
+                  </span>
+                  <span className="px-3 py-1 rounded bg-white/10 text-stone-200">
+                    {leadPharmacist.qualifications} • {leadPharmacist.experienceYears}+ Years Exp.
+                  </span>
+                </div>
+                <p className="text-sm sm:text-base text-stone-300 leading-relaxed max-w-2xl">
+                  {leadPharmacist.bio}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => onNavigateView('pharmacist')}
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#0F766E] hover:bg-teal-600 text-white text-xs font-semibold cursor-pointer"
+                >
+                  View Full Pharmacist Credentials &amp; Shifts <ArrowRight className="w-4 h-4" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      <ReviewsAndFaq />
+    </div>
+  );
+};
