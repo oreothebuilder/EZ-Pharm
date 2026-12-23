@@ -5,14 +5,11 @@ import { DisclosuresAndVisionSection } from './components/DisclosuresAndVisionSe
 import { HeroFanSection } from './components/HeroFanSection';
 import { NotificationBannerCarousel } from './components/NotificationBannerCarousel';
 import { StackedDeckSection } from './components/StackedDeckSection';
-import { TemplatePreviewModal } from './components/TemplatePreviewModal';
-import { TemplatesAndPricingSection } from './components/TemplatesAndPricingSection';
-import { PORTFOLIO_TEMPLATES, TemplateShowcaseItem } from './data/portfolioData';
+import { WebsitesAndPricingSection } from './components/WebsitesAndPricingSection';
+import { PORTFOLIO_WEBSITES } from './data/portfolioData';
 
 export function App() {
-  const [previewTemplate, setPreviewTemplate] = useState<TemplateShowcaseItem | null>(null);
   const [checkedIds, setCheckedIds] = useState<string[]>(['chk-1', 'chk-2', 'chk-3']);
-  const [selectedTemplateId, setSelectedTemplateId] = useState('template2');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const toggleCheck = (id: string) => {
@@ -21,8 +18,7 @@ export function App() {
     );
   };
 
-  const handleSelectTemplateForOrder = (tpl: TemplateShowcaseItem) => {
-    setSelectedTemplateId(tpl.id);
+  const handleSelectWebsiteForOrder = () => {
     const el = document.getElementById('get-started');
     el?.scrollIntoView({ behavior: 'smooth' });
   };
@@ -37,7 +33,7 @@ export function App() {
               <Globe className="w-4 h-4" />
             </div>
             <span className="font-display font-extrabold text-base tracking-tight text-[#0E1015]">
-              PharmWeb
+              EzPharm
             </span>
           </a>
 
@@ -46,11 +42,11 @@ export function App() {
               UPFSDA Notice
             </a>
             <a
-              href="#templates"
+              href="#websites"
               className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 text-[#0E1015] font-bold hover:bg-slate-200 transition-colors"
             >
               <Sparkles className="w-3 h-3 text-teal-600" />
-              5 Live Templates
+              Live Websites
             </a>
             <a href="#disclosures" className="hover:text-[#0E1015] transition-colors">
               5 Disclosures
@@ -91,11 +87,11 @@ export function App() {
               UPFSDA Notice
             </a>
             <a
-              href="#templates"
+              href="#websites"
               onClick={() => setMobileMenuOpen(false)}
               className="p-2.5 rounded-xl bg-slate-50"
             >
-              5 Live Templates
+              Live Websites
             </a>
             <a
               href="#disclosures"
@@ -124,61 +120,38 @@ export function App() {
 
       <main id="top" className="flex-1">
         {/* 1. Hero with Kinetic Headline + Fanned 5-Card Arc */}
-        <HeroFanSection onPreviewTemplate={setPreviewTemplate} />
+        <HeroFanSection />
 
         {/* 2. Split Showcase with Interactive Stacked Card Deck */}
-        <StackedDeckSection
-          onPreviewTemplate={setPreviewTemplate}
-          onSelectTemplate={handleSelectTemplateForOrder}
-        />
+        <StackedDeckSection onSelectWebsite={handleSelectWebsiteForOrder} />
 
         {/* 3. Vibrant Notification Carousel + Regulatory Authority Marquee */}
         <NotificationBannerCarousel />
 
         {/* 4. Kinetic Statement + Fanned 5 Disclosures + Tabbed Folder & Icon Cluster */}
-        <DisclosuresAndVisionSection onPreviewTemplate={setPreviewTemplate} />
+        <DisclosuresAndVisionSection />
 
         {/* 5. Asymmetric Bento Story Grid (PTR/PTC, 214 Hospitals, Billing Software, 10-Pt Checklist) */}
         <BentoStoryAndChecklist checkedIds={checkedIds} onToggleCheck={toggleCheck} />
 
-        {/* 6. Horizontal Template Carousel + Spotlight Mosaic + Tilted Plans + Lime Banner + Onboarding */}
-        <TemplatesAndPricingSection
-          onPreviewTemplate={setPreviewTemplate}
-          selectedTemplateId={selectedTemplateId}
-          onSelectTemplateId={setSelectedTemplateId}
-        />
+        {/* 6. Horizontal Example Websites Carousel + Spotlight Mosaic + Tilted Plans + Lime Banner + Onboarding */}
+        <WebsitesAndPricingSection />
       </main>
 
-      {/* CLEAN EDITORIAL FOOTER (matching 00:42 in video) */}
+      {/* CLEAN EDITORIAL FOOTER */}
       <footer className="bg-white border-t border-slate-200 py-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
-            <div className="md:col-span-5 space-y-3">
+            <div className="md:col-span-6 space-y-3">
               <div className="font-display font-extrabold text-xl text-[#0E1015]">
                 Your pharmacy, compliant.
               </div>
               <p className="text-xs text-slate-500 max-w-sm leading-relaxed">
-                UPFSDA Circular FSDA/OC/2026-27/3208 aware pharmacy website templates with weekly
-                stock reconciliation, PTR/PTC disclosure, and printable counter QR codes. Verify
+                Custom-built, UPFSDA Circular FSDA/OC/2026-27/3208 aware pharmacy websites with
+                weekly stock reconciliation, PTR/PTC disclosure, and printable counter QR codes.
+                Every website can be designed to your brand beyond our live examples. Verify
                 original circulars with your drug licensing authority.
               </p>
-            </div>
-
-            <div className="md:col-span-2 space-y-2 text-xs">
-              <div className="font-bold text-[#0E1015]">Templates</div>
-              <ul className="space-y-1.5 text-slate-500">
-                {PORTFOLIO_TEMPLATES.map((t) => (
-                  <li key={t.id}>
-                    <button
-                      type="button"
-                      onClick={() => setPreviewTemplate(t)}
-                      className="hover:text-[#0E1015] cursor-pointer"
-                    >
-                      {t.number}: {t.brandExample}
-                    </button>
-                  </li>
-                ))}
-              </ul>
             </div>
 
             <div className="md:col-span-3 space-y-2 text-xs">
@@ -207,7 +180,7 @@ export function App() {
               </ul>
             </div>
 
-            <div className="md:col-span-2 space-y-2 text-xs">
+            <div className="md:col-span-3 space-y-2 text-xs">
               <div className="font-bold text-[#0E1015]">Get Started</div>
               <ul className="space-y-1.5 text-slate-500">
                 <li>
@@ -216,31 +189,25 @@ export function App() {
                   </a>
                 </li>
                 <li>
-                  <button
-                    type="button"
-                    onClick={() => setPreviewTemplate(PORTFOLIO_TEMPLATES[1])}
-                    className="hover:text-[#0E1015] cursor-pointer"
+                  <a
+                    href={PORTFOLIO_WEBSITES[1].demoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#0E1015]"
                   >
-                    Demo T2 (Hospital)
-                  </button>
+                    Live Demo (Hospital)
+                  </a>
                 </li>
               </ul>
             </div>
           </div>
 
           <div className="mt-10 pt-6 border-t border-slate-100 flex flex-col sm:flex-row justify-between gap-3 text-xs text-slate-400">
-            <span>© {new Date().getFullYear()} PharmWeb Studio. All rights reserved.</span>
-            <span>Templates 01–05 Ready for Retail &amp; Hospital Pharmacies</span>
+            <span>© {new Date().getFullYear()} EzPharm. All rights reserved.</span>
+            <span>Custom Websites for Retail &amp; Hospital Pharmacies</span>
           </div>
         </div>
       </footer>
-
-      <TemplatePreviewModal
-        template={previewTemplate}
-        onClose={() => setPreviewTemplate(null)}
-        onSelectTemplate={handleSelectTemplateForOrder}
-        onSwitchTemplate={(tpl) => setPreviewTemplate(tpl)}
-      />
     </div>
   );
 }

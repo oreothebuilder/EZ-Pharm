@@ -1,12 +1,10 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Eye, Sparkles } from 'lucide-react';
-import { PORTFOLIO_TEMPLATES, TemplateShowcaseItem } from '../data/portfolioData';
+import { PORTFOLIO_WEBSITES } from '../data/portfolioData';
 import { KineticHeading } from './KineticText';
 
-interface HeroFanSectionProps {
-  onPreviewTemplate: (template: TemplateShowcaseItem) => void;
-}
+interface HeroFanSectionProps {}
 
 const FAN_TRANSFORMS = [
   { rotate: -13, x: -30, y: 22 },
@@ -16,7 +14,7 @@ const FAN_TRANSFORMS = [
   { rotate: 13, x: 30, y: 22 },
 ];
 
-export const HeroFanSection: React.FC<HeroFanSectionProps> = ({ onPreviewTemplate }) => {
+export const HeroFanSection: React.FC<HeroFanSectionProps> = () => {
   const [hoveredIdx, setHoveredIdx] = useState<number | null>(null);
 
   return (
@@ -43,58 +41,19 @@ export const HeroFanSection: React.FC<HeroFanSectionProps> = ({ onPreviewTemplat
           ]}
         />
 
-        {/* Fanned 5-Card Arc + Floating @Handle Pills */}
+        {/* Fanned 5-Card Arc */}
         <div className="relative mt-12 sm:mt-14 mb-10 flex items-center justify-center min-h-[250px] sm:min-h-[300px]">
-          {/* Floating Left @Handle Bubble */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.7, rotate: -12 }}
-            animate={{
-              opacity: 1,
-              scale: 1,
-              rotate: [-6, -2, -6],
-              y: [0, -7, 0],
-            }}
-            transition={{
-              opacity: { delay: 0.45, duration: 0.35 },
-              scale: { delay: 0.45, type: 'spring', stiffness: 300, damping: 18 },
-              rotate: { duration: 4.5, repeat: Infinity, ease: 'easeInOut' },
-              y: { duration: 3.6, repeat: Infinity, ease: 'easeInOut' },
-            }}
-            className="hidden sm:flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-blue-600 text-white text-xs font-bold shadow-lg shadow-blue-600/25 absolute left-[12%] md:left-[18%] -top-3 z-30 pointer-events-none"
-          >
-            @upfsda-2026
-          </motion.div>
-
-          {/* Floating Right @Handle Bubble */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.7, rotate: 12 }}
-            animate={{
-              opacity: 1,
-              scale: 1,
-              rotate: [6, 2, 6],
-              y: [0, -8, 0],
-            }}
-            transition={{
-              opacity: { delay: 0.55, duration: 0.35 },
-              scale: { delay: 0.55, type: 'spring', stiffness: 300, damping: 18 },
-              rotate: { duration: 5, repeat: Infinity, ease: 'easeInOut' },
-              y: { duration: 4.2, repeat: Infinity, ease: 'easeInOut' },
-            }}
-            className="hidden sm:flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-400 text-[#0E1015] text-xs font-bold shadow-lg shadow-emerald-400/25 absolute right-[12%] md:right-[18%] -top-1 z-30 pointer-events-none"
-          >
-            @counter-qr
-          </motion.div>
-
-          {/* 5 Fanned Template Cards */}
+          {/* 5 Fanned Example Website Cards */}
           <div className="flex items-center justify-center -space-x-10 sm:-space-x-12 md:-space-x-8 px-4">
-            {PORTFOLIO_TEMPLATES.map((tpl, idx) => {
+            {PORTFOLIO_WEBSITES.map((site, idx) => {
               const base = FAN_TRANSFORMS[idx];
               const isHovered = hoveredIdx === idx;
               return (
-                <motion.button
-                  key={tpl.id}
-                  type="button"
-                  onClick={() => onPreviewTemplate(tpl)}
+                <motion.a
+                  key={site.id}
+                  href={site.demoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onMouseEnter={() => setHoveredIdx(idx)}
                   onMouseLeave={() => setHoveredIdx(null)}
                   initial={{ opacity: 0, y: 60, scale: 0.85, rotate: 0 }}
@@ -115,15 +74,15 @@ export const HeroFanSection: React.FC<HeroFanSectionProps> = ({ onPreviewTemplat
                   className="relative w-32 h-40 sm:w-44 sm:h-52 md:w-48 md:h-56 rounded-[24px] overflow-hidden border-[3px] border-white shadow-[0_20px_50px_rgba(14,16,21,0.18)] bg-slate-900 text-left cursor-pointer group shrink-0"
                 >
                   <img
-                    src={tpl.previewImage}
-                    alt={tpl.name}
+                    src={site.previewImage}
+                    alt={site.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent" />
 
                   <div className="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between">
                     <span className="px-2 py-0.5 rounded-full bg-white/95 text-[#0E1015] text-[10px] font-extrabold font-mono-tabular">
-                      T0{idx + 1}
+                      0{idx + 1}
                     </span>
                     <span className="w-6 h-6 rounded-full bg-black/50 backdrop-blur text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
                       <Eye className="w-3 h-3" />
@@ -132,13 +91,13 @@ export const HeroFanSection: React.FC<HeroFanSectionProps> = ({ onPreviewTemplat
 
                   <div className="absolute bottom-3 left-3 right-3 text-white">
                     <div className="text-[10px] font-semibold text-teal-300 truncate">
-                      {tpl.category}
+                      {site.category}
                     </div>
                     <div className="font-display font-bold text-xs sm:text-sm leading-tight mt-0.5 line-clamp-2">
-                      {tpl.brandExample}
+                      {site.brandExample}
                     </div>
                   </div>
-                </motion.button>
+                </motion.a>
               );
             })}
           </div>
@@ -152,8 +111,9 @@ export const HeroFanSection: React.FC<HeroFanSectionProps> = ({ onPreviewTemplat
           className="text-sm sm:text-base text-slate-600 max-w-xl mx-auto leading-relaxed"
         >
           Every UP retail &amp; hospital pharmacy now needs a public website showing drug
-          licences, registered pharmacist details, weekly stock, and PTR/PTC pricing. Launch yours
-          from 5 live templates.
+          licences, registered pharmacist details, weekly stock, and PTR/PTC pricing. We build
+          custom-designed pharmacy websites—explore 5 live examples above or request a design
+          crafted from scratch for your store.
         </motion.p>
 
         {/* Dual Pill CTAs */}

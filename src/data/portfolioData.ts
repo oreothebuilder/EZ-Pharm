@@ -1,4 +1,4 @@
-export interface TemplateShowcaseItem {
+export interface WebsiteShowcaseItem {
   id: string;
   number: string;
   name: string;
@@ -14,10 +14,10 @@ export interface TemplateShowcaseItem {
   bestFor: string;
 }
 
-export const PORTFOLIO_TEMPLATES: TemplateShowcaseItem[] = [
+export const PORTFOLIO_WEBSITES: WebsiteShowcaseItem[] = [
   {
-    id: 'template1',
-    number: 'Template 01',
+    id: 'arogya-care',
+    number: 'Example 01',
     name: 'Classic Editorial Retail',
     brandExample: 'Arogya Care Pharmacy',
     city: 'Bengaluru (Adaptable for UP)',
@@ -37,8 +37,8 @@ export const PORTFOLIO_TEMPLATES: TemplateShowcaseItem[] = [
     bestFor: 'Neighborhood retail medical stores & wellness chemists',
   },
   {
-    id: 'template2',
-    number: 'Template 02',
+    id: 'gomti-medcare',
+    number: 'Example 02',
     name: 'Clinical Emerald & Hospital Grid',
     brandExample: 'Gomti MedCare & Hospital Pharmacy',
     city: 'Lucknow, Uttar Pradesh',
@@ -58,8 +58,8 @@ export const PORTFOLIO_TEMPLATES: TemplateShowcaseItem[] = [
     bestFor: 'Hospital-attached pharmacies & clinics serving in-patients',
   },
   {
-    id: 'template3',
-    number: 'Template 03',
+    id: 'kashi-vitalis',
+    number: 'Example 03',
     name: '3D Interactive & Motion Edition',
     brandExample: 'Kashi Vitalis Pharmacy',
     city: 'Varanasi, Uttar Pradesh',
@@ -79,8 +79,8 @@ export const PORTFOLIO_TEMPLATES: TemplateShowcaseItem[] = [
     bestFor: 'Modern flagship pharmacies wanting a high-impact interactive brand',
   },
   {
-    id: 'template4',
-    number: 'Template 04',
+    id: 'prayag-sangam',
+    number: 'Example 04',
     name: 'Heritage Apothecary & A–Z Ledger',
     brandExample: 'Prayag Sangam Medical Store',
     city: 'Prayagraj, Uttar Pradesh',
@@ -100,8 +100,8 @@ export const PORTFOLIO_TEMPLATES: TemplateShowcaseItem[] = [
     bestFor: 'Established multi-decade family pharmacies & regional chemists',
   },
   {
-    id: 'template5',
-    number: 'Template 05',
+    id: 'yamuna-24x7',
+    number: 'Example 05',
     name: '24×7 Trauma & Critical Care Bento',
     brandExample: 'Yamuna 24×7 Critical Care Pharmacy',
     city: 'Noida, Uttar Pradesh',

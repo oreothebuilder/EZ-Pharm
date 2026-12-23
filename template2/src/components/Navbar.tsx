@@ -1,12 +1,9 @@
 import React, { useMemo, useState } from 'react';
 import {
   Building2,
-  FileCheck2,
   Menu,
   PhoneCall,
   Search,
-  ShieldAlert,
-  ShieldCheck,
   X,
 } from 'lucide-react';
 import { LicenceInfo, MedicineRecord, PharmacyInfo } from '../types/pharmacy';
@@ -32,7 +29,6 @@ interface NavbarProps {
 
 export const Navbar: React.FC<NavbarProps> = ({
   pharmacy,
-  licence,
   medicines,
   activeView,
   onNavigateView,
@@ -76,45 +72,6 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   return (
     <header className="sticky top-0 z-40 no-print">
-      {/* Top UPFSDA Regulatory Status Strip */}
-      <div className="bg-[#091B16] text-emerald-50 border-b border-emerald-900/60">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs">
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-            <span className="inline-flex items-center gap-1.5 font-semibold text-emerald-300">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              UPFSDA Compliant Portal ({licence.circularReference})
-            </span>
-            <span className="hidden md:inline text-emerald-100/75">
-              Drug Lic. {licence.drugLicenceForm20} &amp; {licence.drugLicenceForm21}
-            </span>
-            <span className="inline-flex items-center gap-1.5 text-emerald-100/90 font-mono-tabular">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-              Weekly Stock Audited: {pharmacy.lastWeeklyUpdateDate}
-            </span>
-          </div>
-
-          <div className="flex items-center gap-3">
-            <button
-              type="button"
-              onClick={() => onNavigateView('documents')}
-              className="inline-flex items-center gap-1 text-emerald-200 hover:text-white underline underline-offset-2 cursor-pointer"
-            >
-              <FileCheck2 className="w-3 h-3" />
-              Counter QR &amp; Licences
-            </button>
-            <span className="text-emerald-700">|</span>
-            <button
-              type="button"
-              onClick={() => onNavigateView('admin')}
-              className="inline-flex items-center gap-1 text-emerald-200/80 hover:text-white cursor-pointer"
-            >
-              <ShieldAlert className="w-3 h-3" />
-              Owner Portal
-            </button>
-          </div>
-        </div>
-      </div>
-
       {/* Main Sticky Navigation */}
       <div className="bg-white/95 backdrop-blur-md border-b border-emerald-950/10 shadow-[0_2px_16px_rgba(15,41,34,0.04)]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[72px] flex items-center justify-between gap-3">

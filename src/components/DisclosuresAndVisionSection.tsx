@@ -11,16 +11,10 @@ import {
   Stethoscope,
   UserCheck,
 } from 'lucide-react';
-import { MANDATORY_DISCLOSURES, PORTFOLIO_TEMPLATES, TemplateShowcaseItem } from '../data/portfolioData';
+import { MANDATORY_DISCLOSURES, PORTFOLIO_WEBSITES } from '../data/portfolioData';
 import { KineticHeading } from './KineticText';
 
-interface DisclosuresAndVisionSectionProps {
-  onPreviewTemplate: (template: TemplateShowcaseItem) => void;
-}
-
-export const DisclosuresAndVisionSection: React.FC<DisclosuresAndVisionSectionProps> = ({
-  onPreviewTemplate,
-}) => {
+export const DisclosuresAndVisionSection: React.FC = () => {
   const [activeFolderTab, setActiveFolderTab] = useState<'hospital' | 'retail'>('hospital');
   const [hoveredDisc, setHoveredDisc] = useState<number | null>(null);
 
@@ -37,8 +31,8 @@ export const DisclosuresAndVisionSection: React.FC<DisclosuresAndVisionSectionPr
 
   const folderCards =
     activeFolderTab === 'hospital'
-      ? PORTFOLIO_TEMPLATES.slice(1, 5)
-      : PORTFOLIO_TEMPLATES.slice(0, 4);
+      ? PORTFOLIO_WEBSITES.slice(1, 5)
+      : PORTFOLIO_WEBSITES.slice(0, 4);
 
   return (
     <>
@@ -121,14 +115,15 @@ export const DisclosuresAndVisionSection: React.FC<DisclosuresAndVisionSectionPr
                   as="h2"
                   className="font-display text-4xl sm:text-5xl font-extrabold text-[#0E1015] leading-[1.06]"
                   lines={[
-                    { text: 'Our design' },
-                    { text: 'for any pharmacy', className: 'text-slate-400' },
-                    { text: 'format.' },
+                    { text: 'Compliant with' },
+                    { text: 'the UPFSDA notice,', className: 'text-slate-400' },
+                    { text: 'built for your needs.' },
                   ]}
                 />
                 <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-md">
-                  Whether you run a single neighbourhood store, a hospital in-patient dispensary, or
-                  a 24×7 trauma pharmacy, every module adapts cleanly to your workflow.
+                  We build your pharmacy website to be fully compliant with the UPFSDA notice
+                  (FSDA/OC/2026-27/3208) and customize every detail—layout, colors, stock sections,
+                  and features—according to your needs.
                 </p>
               </div>
 
@@ -188,32 +183,33 @@ export const DisclosuresAndVisionSection: React.FC<DisclosuresAndVisionSectionPr
 
                 {/* White Inner Folder Grid */}
                 <div className="rounded-[22px] bg-[#F8FAFC] p-4 sm:p-5 grid grid-cols-2 gap-3.5">
-                  {folderCards.map((tpl) => (
-                    <motion.button
-                      key={tpl.id}
+                  {folderCards.map((site) => (
+                    <motion.a
+                      key={site.id}
+                      href={site.demoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       whileHover={{ y: -4, scale: 1.015 }}
                       whileTap={{ scale: 0.98 }}
-                      type="button"
-                      onClick={() => onPreviewTemplate(tpl)}
-                      className="rounded-2xl bg-white border border-slate-200 overflow-hidden text-left shadow-xs hover:shadow-lg transition-shadow cursor-pointer group"
+                      className="rounded-2xl bg-white border border-slate-200 overflow-hidden text-left shadow-xs hover:shadow-lg transition-shadow cursor-pointer group block"
                     >
                       <div className="aspect-[16/10] bg-slate-900 overflow-hidden relative">
                         <img
-                          src={tpl.previewImage}
-                          alt={tpl.name}
+                          src={site.previewImage}
+                          alt={site.name}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                         />
                         <span className="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-white/95 text-[#0E1015] text-[10px] font-extrabold font-mono-tabular">
-                          {tpl.number}
+                          {site.number}
                         </span>
                       </div>
                       <div className="p-3">
                         <div className="font-display font-bold text-xs sm:text-sm text-[#0E1015] truncate">
-                          {tpl.brandExample}
+                          {site.brandExample}
                         </div>
-                        <div className="text-[11px] text-slate-500 truncate">{tpl.category}</div>
+                        <div className="text-[11px] text-slate-500 truncate">{site.category}</div>
                       </div>
-                    </motion.button>
+                    </motion.a>
                   ))}
                 </div>
               </div>

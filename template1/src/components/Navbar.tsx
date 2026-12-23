@@ -2,7 +2,6 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowRight,
   Clock,
-  Lock,
   MapPin,
   Menu,
   Phone,
@@ -113,14 +112,6 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               {pharmacy.email}
             </a>
-            <button
-              onClick={() => handleNavClick('admin')}
-              className="inline-flex items-center gap-1 text-white/80 hover:text-white transition-colors cursor-pointer"
-              title="Owner Admin Dashboard"
-            >
-              <Lock className="w-3 h-3 text-[#2DD4BF]" />
-              <span>Admin Portal</span>
-            </button>
           </div>
         </div>
       </div>

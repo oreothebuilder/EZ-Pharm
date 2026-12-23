@@ -1,12 +1,9 @@
 import React, { useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
-  FileCheck2,
   Menu,
   PhoneCall,
   Search,
-  ShieldAlert,
-  ShieldCheck,
   Sparkles,
   X,
 } from 'lucide-react';
@@ -33,7 +30,6 @@ interface NavbarProps {
 
 export const Navbar: React.FC<NavbarProps> = ({
   pharmacy,
-  licence,
   medicines,
   activeView,
   onNavigateView,
@@ -77,45 +73,6 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   return (
     <header className="sticky top-0 z-40 no-print">
-      {/* Top Compliance Ticker */}
-      <div className="bg-[#0B1120] text-slate-200 border-b border-indigo-500/20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs">
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-            <span className="inline-flex items-center gap-1.5 font-semibold text-cyan-300">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              UPFSDA Circular {licence.circularReference}
-            </span>
-            <span className="hidden md:inline text-slate-400">
-              Form 20: {licence.drugLicenceForm20} • Form 21: {licence.drugLicenceForm21}
-            </span>
-            <span className="inline-flex items-center gap-1.5 font-mono-tabular text-emerald-300">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-              Weekly Audited: {pharmacy.lastWeeklyUpdateDate}
-            </span>
-          </div>
-
-          <div className="flex items-center gap-3">
-            <button
-              type="button"
-              onClick={() => onNavigateView('documents')}
-              className="inline-flex items-center gap-1 text-cyan-200 hover:text-white transition-colors cursor-pointer"
-            >
-              <FileCheck2 className="w-3 h-3" />
-              3D Licence &amp; QR
-            </button>
-            <span className="text-slate-600">|</span>
-            <button
-              type="button"
-              onClick={() => onNavigateView('admin')}
-              className="inline-flex items-center gap-1 text-slate-300 hover:text-white transition-colors cursor-pointer"
-            >
-              <ShieldAlert className="w-3 h-3" />
-              Owner Admin
-            </button>
-          </div>
-        </div>
-      </div>
-
       {/* Frosted Glass Sticky Bar */}
       <div className="bg-white/85 backdrop-blur-xl border-b border-slate-200/80 shadow-[0_6px_30px_rgba(11,17,32,0.05)]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[72px] flex items-center justify-between gap-3">

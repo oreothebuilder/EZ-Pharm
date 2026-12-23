@@ -4,8 +4,6 @@ import {
   Menu,
   PhoneCall,
   Search,
-  ShieldAlert,
-  ShieldCheck,
   X,
 } from 'lucide-react';
 import { LicenceInfo, MedicineRecord, PharmacyInfo } from '../types/pharmacy';
@@ -31,7 +29,6 @@ interface NavbarProps {
 
 export const Navbar: React.FC<NavbarProps> = ({
   pharmacy,
-  licence,
   medicines,
   activeView,
   onNavigateView,
@@ -75,43 +72,6 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   return (
     <header className="sticky top-0 z-40 no-print">
-      {/* Top Heritage & Regulatory Masthead Strip */}
-      <div className="bg-[#182426] text-[#F1EDE4] border-b border-amber-700/30">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs">
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-            <span className="inline-flex items-center gap-1.5 font-semibold text-amber-300">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              Est. {pharmacy.establishedYear} • UPFSDA {licence.circularReference}
-            </span>
-            <span className="hidden md:inline text-stone-300">
-              Form 20: {licence.drugLicenceForm20} | Form 21: {licence.drugLicenceForm21}
-            </span>
-            <span className="font-mono-tabular text-teal-300">
-              Weekly Audit: {pharmacy.lastWeeklyUpdateDate}
-            </span>
-          </div>
-
-          <div className="flex items-center gap-3">
-            <button
-              type="button"
-              onClick={() => onNavigateView('documents')}
-              className="text-amber-200 hover:text-white underline underline-offset-2 cursor-pointer"
-            >
-              Counter QR &amp; Licences
-            </button>
-            <span className="text-stone-500">|</span>
-            <button
-              type="button"
-              onClick={() => onNavigateView('admin')}
-              className="inline-flex items-center gap-1 text-stone-300 hover:text-white cursor-pointer"
-            >
-              <ShieldAlert className="w-3 h-3" />
-              Owner Admin
-            </button>
-          </div>
-        </div>
-      </div>
-
       {/* Warm Editorial Navigation */}
       <div className="bg-[#FAF8F4]/95 backdrop-blur-md border-b border-stone-300/70">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[74px] flex items-center justify-between gap-3">
