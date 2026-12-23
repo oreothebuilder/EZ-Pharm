@@ -300,7 +300,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               whileTap={{ scale: 0.97 }}
               type="button"
               onClick={() => onNavigateView('medicines')}
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#0B1120] hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold transition-colors cursor-pointer shrink-0"
+              className="self-start lg:self-end w-fit inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#0B1120] hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold transition-colors cursor-pointer shrink-0"
             >
               <span>View All Stock</span>
               <ArrowRight className="w-4 h-4" />

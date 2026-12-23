@@ -107,8 +107,8 @@ export const HomePage: React.FC<HomePageProps> = ({
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             {/* Left Editorial Masthead */}
-            <div className="lg:col-span-7 space-y-6">
-              <div className="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-lg bg-[#F1EDE4] border border-stone-300 text-xs font-semibold text-[#182426]">
+            <div className="lg:col-span-7 min-w-0 space-y-6">
+              <div className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 px-3.5 py-1.5 rounded-lg bg-[#F1EDE4] border border-stone-300 text-xs font-semibold text-[#182426] max-w-full">
                 <span className="text-amber-800 font-bold">
                   Since {pharmacy.establishedYear}
                 </span>
@@ -120,62 +120,62 @@ export const HomePage: React.FC<HomePageProps> = ({
                 </span>
               </div>
 
-              <h1 className="font-serif-editorial text-4xl sm:text-5xl lg:text-[3.5rem] font-bold text-[#182426] leading-[1.08]">
+              <h1 className="font-serif-editorial text-3xl sm:text-5xl lg:text-[3.5rem] font-bold text-[#182426] leading-[1.08] break-words">
                 Your Trusted Partner in{' '}
                 <span className="text-[#0F766E] italic font-semibold">
                   Better Healthcare.
                 </span>
               </h1>
 
-              <p className="text-stone-600 text-base sm:text-lg leading-relaxed max-w-xl">
+              <p className="text-stone-600 text-sm sm:text-lg leading-relaxed max-w-xl">
                 {pharmacy.shortDescription} Check live medicine availability, batch &amp; expiry,
                 and clear PTR, PTC, and MRP pricing before visiting our Civil Lines counter.
               </p>
 
-              <div className="flex flex-wrap items-center gap-3">
+              <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
                 <button
                   type="button"
                   onClick={() => onNavigateView('medicines')}
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-[#182426] hover:bg-[#0F766E] text-white text-sm font-semibold transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 rounded-lg bg-[#182426] hover:bg-[#0F766E] text-white text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
                 >
                   <span>Explore A–Z Medicines</span>
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-4 h-4 shrink-0" />
                 </button>
                 <button
                   type="button"
                   onClick={() => onNavigateView('contact')}
-                  className="inline-flex items-center gap-2 px-5 py-3.5 rounded-lg bg-white border border-stone-300 hover:bg-[#F1EDE4] text-[#182426] text-sm font-semibold transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-4 sm:px-5 py-3 sm:py-3.5 rounded-lg bg-white border border-stone-300 hover:bg-[#F1EDE4] text-[#182426] text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
                 >
-                  <PhoneCall className="w-4 h-4 text-[#0F766E]" />
+                  <PhoneCall className="w-4 h-4 text-[#0F766E] shrink-0" />
                   <span>Contact Pharmacy</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => onNavigateView('documents')}
-                  className="inline-flex items-center gap-2 px-4 py-3.5 rounded-lg text-amber-900 hover:bg-amber-50 text-sm font-semibold transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-3 sm:py-3.5 rounded-lg text-amber-900 hover:bg-amber-50 text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
                 >
-                  <QrCode className="w-4 h-4" />
+                  <QrCode className="w-4 h-4 shrink-0" />
                   <span>Licences &amp; QR</span>
                 </button>
               </div>
 
               {/* Photo Banner */}
               <div className="rounded-2xl overflow-hidden border border-stone-300 bg-white shadow-sm">
-                <div className="aspect-[16/8] relative">
+                <div className="aspect-[16/10] sm:aspect-[16/8] relative">
                   <img
                     src={pharmacy.heroImageUrl}
                     alt={`${pharmacy.name} storefront and counter`}
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#182426]/70 via-transparent to-transparent" />
-                  <div className="absolute bottom-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 text-xs">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-white/95 text-[#182426] font-semibold">
-                      <Clock className="w-3.5 h-3.5 text-[#0F766E]" />
-                      {pharmacy.weekdayHours}
+                  <div className="absolute bottom-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs">
+                    <span className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded bg-white/95 text-[#182426] font-semibold max-w-full">
+                      <Clock className="w-3.5 h-3.5 text-[#0F766E] shrink-0" />
+                      <span className="truncate">{pharmacy.weekdayHours}</span>
                     </span>
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-[#182426]/90 text-amber-200 font-medium">
-                      <MapPin className="w-3.5 h-3.5" />
-                      Civil Lines, Prayagraj – {pharmacy.pincode}
+                    <span className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded bg-[#182426]/90 text-amber-200 font-medium max-w-full">
+                      <MapPin className="w-3.5 h-3.5 shrink-0" />
+                      <span className="truncate">Civil Lines, Prayagraj – {pharmacy.pincode}</span>
                     </span>
                   </div>
                 </div>
@@ -183,17 +183,17 @@ export const HomePage: React.FC<HomePageProps> = ({
             </div>
 
             {/* Right Interactive Quick Medicine & PTR/PTC Lookup Card */}
-            <div className="lg:col-span-5 rounded-2xl bg-white border border-stone-300 p-5 sm:p-6 shadow-md space-y-4">
-              <div className="flex items-center justify-between gap-2 pb-3 border-b border-stone-200">
-                <div>
+            <div className="lg:col-span-5 min-w-0 rounded-2xl bg-white border border-stone-300 p-4 sm:p-6 shadow-md space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-stone-200">
+                <div className="min-w-0">
                   <div className="text-[11px] font-bold uppercase tracking-wider text-amber-800">
                     Instant Counter Check
                   </div>
-                  <h2 className="font-serif-editorial text-xl font-bold text-[#182426]">
+                  <h2 className="font-serif-editorial text-lg sm:text-xl font-bold text-[#182426]">
                     Live Stock &amp; PTR/PTC Lookup
                   </h2>
                 </div>
-                <span className="inline-flex items-center gap-1 text-[11px] font-mono-tabular px-2.5 py-1 rounded bg-teal-50 text-[#0F766E] font-bold">
+                <span className="inline-flex items-center gap-1 text-[11px] font-mono-tabular px-2.5 py-1 rounded bg-teal-50 text-[#0F766E] font-bold shrink-0">
                   <CalendarCheck2 className="w-3.5 h-3.5" />
                   {pharmacy.lastWeeklyUpdateDate}
                 </span>
@@ -320,7 +320,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             <button
               type="button"
               onClick={() => onNavigateView('documents')}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#182426] text-white text-xs font-semibold cursor-pointer shrink-0"
+              className="self-start md:self-end w-fit inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#182426] text-white text-xs font-semibold cursor-pointer shrink-0"
             >
               View Licences &amp; Printable QR <ArrowRight className="w-4 h-4" />
             </button>
@@ -332,16 +332,16 @@ export const HomePage: React.FC<HomePageProps> = ({
                 key={item.title}
                 type="button"
                 onClick={() => onNavigateView(item.target)}
-                className="text-left p-5 rounded-xl bg-white border border-stone-300 hover:border-[#0F766E] transition-colors space-y-2 cursor-pointer"
+                className="min-w-0 text-left p-5 rounded-xl bg-white border border-stone-300 hover:border-[#0F766E] transition-colors space-y-2 cursor-pointer"
               >
                 <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E]">
-                  <CheckCircle2 className="w-4 h-4" />
+                  <CheckCircle2 className="w-4 h-4 shrink-0" />
                   {item.badge}
                 </div>
-                <div className="font-serif-editorial font-bold text-base text-[#182426]">
+                <div className="font-serif-editorial font-bold text-base text-[#182426] break-words">
                   {item.title}
                 </div>
-                <p className="text-xs text-stone-600 leading-relaxed">{item.detail}</p>
+                <p className="text-xs text-stone-600 leading-relaxed break-words">{item.detail}</p>
               </button>
             ))}
           </div>
@@ -352,15 +352,15 @@ export const HomePage: React.FC<HomePageProps> = ({
       {leadPharmacist && (
         <section className="py-16 bg-white border-t border-stone-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="rounded-2xl bg-[#182426] text-[#FAF8F4] p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
-              <div className="lg:col-span-4 flex justify-center">
+            <div className="rounded-2xl bg-[#182426] text-[#FAF8F4] p-5 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
+              <div className="lg:col-span-4 min-w-0 flex justify-center">
                 <img
                   src={leadPharmacist.photoUrl}
                   alt={leadPharmacist.fullName}
-                  className="w-56 h-68 object-cover rounded-xl border-2 border-amber-400/50"
+                  className="w-full max-w-[224px] aspect-[4/5] object-cover rounded-xl border-2 border-amber-400/50"
                 />
               </div>
-              <div className="lg:col-span-8 space-y-4">
+              <div className="lg:col-span-8 min-w-0 space-y-4">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-white/10 text-amber-200 text-xs font-semibold">
                   <UserCheck className="w-3.5 h-3.5" />
                   Appointed Registered Pharmacist • {leadPharmacist.stateCouncil}

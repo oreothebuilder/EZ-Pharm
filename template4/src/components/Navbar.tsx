@@ -79,16 +79,16 @@ export const Navbar: React.FC<NavbarProps> = ({
           <button
             type="button"
             onClick={() => onNavigateView('home')}
-            className="flex items-center gap-2.5 text-left shrink-0 cursor-pointer"
+            className="flex items-center gap-2.5 text-left min-w-0 flex-1 xl:flex-initial xl:shrink-0 cursor-pointer"
           >
-            <div className="w-10 h-10 rounded-lg bg-[#0F766E] flex items-center justify-center text-white shadow-sm">
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-[#0F766E] flex items-center justify-center text-white shadow-sm shrink-0">
               <BookOpenCheck className="w-5 h-5" />
             </div>
-            <div>
-              <div className="font-serif-editorial font-bold text-base sm:text-lg text-[#182426] leading-none">
+            <div className="min-w-0">
+              <div className="font-serif-editorial font-bold text-sm sm:text-lg text-[#182426] leading-tight truncate">
                 {pharmacy.shortName}
               </div>
-              <div className="text-[11px] font-medium text-amber-800 mt-0.5">
+              <div className="text-[11px] font-medium text-amber-800 mt-0.5 truncate">
                 {pharmacy.city}, UP • Est. {pharmacy.establishedYear}
               </div>
             </div>
@@ -179,7 +179,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             </a>
           </div>
 
-          <div className="flex xl:hidden items-center gap-2">
+          <div className="flex xl:hidden items-center gap-2 shrink-0">
             <a
               href={pharmacy.phoneHref}
               className="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#0F766E] text-white"

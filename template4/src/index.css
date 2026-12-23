@@ -9,6 +9,11 @@
     --brass: #b45309;
   }
 
+  html,
+  body {
+    overflow-x: clip;
+  }
+
   html {
     font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
     scroll-behavior: smooth;
