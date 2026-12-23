@@ -65,7 +65,7 @@ export const BentoStoryAndChecklist: React.FC<BentoStoryAndChecklistProps> = ({
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 Hospital pharmacies &amp; stores serving in-patients must publish manufacturer,
-                brand, generic name, procurement rate (PTR), and patient price (PTC).
+                brand, generic name, PTR, and PTC.
               </p>
             </div>
 
@@ -73,13 +73,11 @@ export const BentoStoryAndChecklist: React.FC<BentoStoryAndChecklistProps> = ({
               {PRICING_TERMS.map((p) => (
                 <div
                   key={p.term}
-                  className="p-3.5 rounded-2xl bg-[#F8FAFC] border border-slate-200 space-y-1"
+                  className="p-3.5 rounded-2xl bg-[#F8FAFC] border border-slate-200 flex items-center justify-center text-center"
                 >
                   <div className="font-mono-tabular font-extrabold text-sm text-blue-600">
                     {p.term} • {p.example}
                   </div>
-                  <div className="font-bold text-xs text-[#0E1015]">{p.fullForm}</div>
-                  <p className="text-[11px] text-slate-500 leading-snug">{p.meaning}</p>
                 </div>
               ))}
             </div>
