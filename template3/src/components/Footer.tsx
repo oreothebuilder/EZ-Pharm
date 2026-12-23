@@ -47,7 +47,7 @@ export const Footer: React.FC<FooterProps> = ({
             <p className="text-sm text-slate-400 leading-relaxed">{pharmacy.shortDescription}</p>
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-cyan-200">
               <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span>UPFSDA Circular {licence.circularReference}</span>
+              <span>Form 20 &amp; 21 Licensed • {pharmacy.city}</span>
             </div>
           </div>
 
@@ -59,9 +59,9 @@ export const Footer: React.FC<FooterProps> = ({
               {(
                 [
                   ['home', 'Home'],
-                  ['medicines', 'Medicines & Stock'],
-                  ['pharmacist', 'Our Pharmacist'],
-                  ['documents', 'Licences & QR'],
+                  ['medicines', 'Medicines'],
+                  ['pharmacist', 'Our Pharmacists'],
+                  ['documents', 'Licences & Counter Details'],
                   ['about', 'About Us'],
                   ['contact', 'Contact'],
                 ] as Array<[ActiveView, string]>
@@ -81,7 +81,7 @@ export const Footer: React.FC<FooterProps> = ({
 
           <div className="lg:col-span-3 space-y-3">
             <h3 className="text-xs font-bold uppercase tracking-wider text-cyan-400">
-              Regulatory Disclosures
+              Licence &amp; Pharmacist Details
             </h3>
             <div className="space-y-2.5 text-xs text-slate-300">
               <div className="p-3 rounded-xl bg-white/5 border border-white/10 space-y-1">
@@ -142,8 +142,8 @@ export const Footer: React.FC<FooterProps> = ({
 
         <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <div>
-            © {new Date().getFullYear()} {pharmacy.name}. Public Medicine Availability &amp;
-            UPFSDA Transparency Portal.
+            © {new Date().getFullYear()} {pharmacy.name}. Sigra, Varanasi — Genuine Medicines &amp;
+            Personal Care.
           </div>
           <div className="flex items-center gap-5">
             <button
@@ -182,7 +182,7 @@ export const Footer: React.FC<FooterProps> = ({
             >
               <div className="flex items-center justify-between pb-3 border-b border-slate-200">
                 <h3 className="font-display font-bold text-lg">
-                  {policyModal === 'privacy' ? 'Privacy Policy' : 'Terms & Regulatory Conditions'}
+                  {policyModal === 'privacy' ? 'Privacy Policy' : 'Terms & Conditions'}
                 </h3>
                 <button
                   type="button"
@@ -196,9 +196,9 @@ export const Footer: React.FC<FooterProps> = ({
                 {policyModal === 'privacy' ? (
                   <>
                     <p>
-                      {pharmacy.name} publishes this portal as a transparent medicine availability
-                      and regulatory disclosure directory aligned with UPFSDA Circular{' '}
-                      {licence.circularReference}.
+                      {pharmacy.name} provides this website so patients and families in Varanasi can
+                      conveniently check medicine availability, store hours, and pharmacy licence
+                      details.
                     </p>
                     <p>
                       General enquiry details submitted on the Contact page are used solely to
@@ -213,8 +213,8 @@ export const Footer: React.FC<FooterProps> = ({
                       a Registered Medical Practitioner.
                     </p>
                     <p>
-                      PTR, PTC, and MRP figures are reconciled weekly alongside physical shelf
-                      batches and expiry dates.
+                      Medicine prices, stock counts, batch numbers, and expiry dates are updated
+                      weekly from our store shelves.
                     </p>
                   </>
                 )}

@@ -4,16 +4,16 @@ export const SEED_DATABASE: PharmacyDatabase = {
   pharmacy: {
     name: 'Gomti MedCare & Hospital Pharmacy',
     shortName: 'Gomti MedCare',
-    tagline: 'Transparent Medicines. Verified Clinical Care.',
+    tagline: 'Trusted Medicines. Compassionate Clinical Care.',
     pharmacyType: 'Hospital-Attached & Retail Pharmacy',
     establishedYear: 2016,
     shortDescription:
-      'UPFSDA-compliant hospital-attached & community retail pharmacy in Gomti Nagar, Lucknow providing genuine batch-verified medicines, weekly audited stock, and full PTR/PTC/MRP pricing transparency.',
+      'Hospital-attached & neighbourhood retail pharmacy in Gomti Nagar, Lucknow offering genuine batch-verified medicines, cold-chain care, experienced registered pharmacists, and weekly updated stock.',
     phone: '+91 522 408 9120',
     phoneHref: 'tel:+915224089120',
     whatsappNumber: '915224089120',
     email: 'desk@gomtimedcare.in',
-    publicPortalUrl: 'https://gomtimedcare.in/upfsda-portal',
+    publicPortalUrl: 'https://gomtimedcare.in',
     addressLine1: 'Ground Floor, Wing B, MedVista Medical Plaza',
     addressLine2: 'Vibhuti Khand, Gomti Nagar (Near Lohia Hospital Gate 2)',
     city: 'Lucknow',
@@ -31,13 +31,13 @@ export const SEED_DATABASE: PharmacyDatabase = {
     emergencyHoursNote: 'In-patient & critical care counter open 24×7 on call',
     heroImageUrl: './images/hero-clinical-pharmacy.jpg',
     aboutIntro:
-      'Gomti MedCare & Hospital Pharmacy combines clinical hospital-grade dispensing with full public price transparency—built from the ground up to meet Uttar Pradesh FSDA transparency standards.',
+      'Gomti MedCare & Hospital Pharmacy brings together hospital-grade dispensing precision and warm neighbourhood care for families across Gomti Nagar, Lucknow.',
     aboutHistory:
-      'Established in 2016 to serve both walk-in families across Gomti Nagar and admitted patients in surrounding specialty clinics, Gomti MedCare has dispensed over 62,000 verified prescriptions across Lucknow. Every shelf is FEFO-audited weekly with full batch, expiry, and PTR/PTC disclosure.',
+      'Established in 2016 to serve both walk-in families across Gomti Nagar and patients from surrounding specialty clinics, Gomti MedCare has dispensed over 62,000 verified prescriptions across Lucknow. Every shelf is reviewed weekly for fresh batches, proper storage, and accurate stock availability.',
     missionStatement:
-      'To empower every patient and caregiver with unambiguous visibility into medicine availability, batch validity, registered pharmacist oversight, and transparent PTR, PTC, and MRP pricing.',
+      'To support every patient and caregiver with genuine medicines, attentive pharmacist guidance, reliable cold-chain handling, and clear availability details before you visit our counter.',
     commitmentStatement:
-      '100% authorized stockist sourcing, zero substitution without physician consent, mandatory Schedule H/H1 digital registers, and weekly audited public inventory.',
+      '100% authorized stockist sourcing, zero substitution without your doctor’s approval, careful Schedule H/H1 prescription checks, and weekly verified shelf stock.',
     lastWeeklyUpdateDate: '21 Dec 2026',
     stats: {
       yearsExperience: '10+',
@@ -57,10 +57,10 @@ export const SEED_DATABASE: PharmacyDatabase = {
       {
         id: 'srv-2',
         number: '02',
-        title: 'Full PTR, PTC & MRP Disclosure',
+        title: 'Clear Everyday Pricing',
         description:
-          'Transparent publication of procurement cost (PTR), patient selling price (PTC), and printed MRP in line with UPFSDA Circular FSDA/OC/2026-27/3208.',
-        tags: ['UPFSDA', 'DPCO 2013'],
+          'View clear printed MRP, procurement (PTR), and patient billing (PTC) rates for every medicine before visiting our counter, with honest GST billing.',
+        tags: ['Clear Rates', 'Honest Billing'],
       },
       {
         id: 'srv-3',
@@ -73,19 +73,19 @@ export const SEED_DATABASE: PharmacyDatabase = {
       {
         id: 'srv-4',
         number: '04',
-        title: 'Weekly Reconciled Stock Directory',
+        title: 'Weekly Updated Stock Directory',
         description:
-          'Physical inventory, batch numbers, and expiry dates reconciled every Sunday and published publicly via web portal and counter QR code.',
-        tags: ['Weekly Audit', 'QR Access'],
+          'Shelf stock, batch numbers, and expiry dates are checked every Sunday and shared on our website and counter QR code so you always know what is ready.',
+        tags: ['Weekly Check', 'QR Access'],
       },
     ],
     gallery: [
       {
         id: 'gal-1',
         tag: 'Main Dispensing Hall',
-        title: 'Clinical Counter & QR Transparency Desk',
+        title: 'Modern Counter & Quick QR Help Desk',
         description:
-          'Ambient temperature-controlled dispensing floor featuring counter-mounted UPFSDA QR codes for instant mobile medicine & price verification.',
+          'Clean, temperature-controlled dispensing floor with counter QR codes so visitors can quickly check stock, timings, and pharmacist details on their phone.',
         imageUrl: './images/hero-clinical-pharmacy.jpg',
       },
       {
@@ -99,9 +99,9 @@ export const SEED_DATABASE: PharmacyDatabase = {
       {
         id: 'gal-3',
         tag: 'Batch & Expiry Control',
-        title: 'FEFO Audited Shelf Architecture',
+        title: 'Batch-Tracked Shelf Architecture',
         description:
-          'Barcoded batch-wise storage enabling rapid weekly stock reconciliation and zero near-expiry dispensing.',
+          'Barcoded, first-expiry-first-out shelving that helps our team verify stock every week and keep only fresh, properly stored batches on hand.',
         imageUrl: './images/pharmacy-shelves.jpg',
       },
       {
@@ -143,9 +143,9 @@ export const SEED_DATABASE: PharmacyDatabase = {
       experienceYears: 6,
       shiftTiming: 'Mon – Sun • 1:30 PM – 11:00 PM',
       photoUrl: './images/pharmacist-associate.jpg',
-      bio: 'Leads weekly FEFO stock audits, 2°C–8°C biologics handling, and evening prescription verification for walk-in families and emergency discharge prescriptions.',
+      bio: 'Leads weekly shelf stock checks, 2°C–8°C biologics handling, and evening prescription verification for walk-in families and emergency discharge prescriptions.',
       specialties: [
-        'Weekly Stock Reconciliation',
+        'Weekly Stock Checks',
         '2°C–8°C Cold-Chain',
         'Discharge Rx Support',
       ],
@@ -157,7 +157,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
     drugLicenceForm21: 'UP/LKO/21/2026-4813',
     hospitalDispensingPermit: 'UP/LKO/IP/2026-0914',
     licenceHolderName: 'Gomti MedCare Healthcare LLP (Partner: Rajeshwari Tiwari)',
-    issuingAuthority: 'Office of the Assistant Commissioner (Drugs), Lucknow Division — UPFSDA',
+    issuingAuthority: 'Office of the Assistant Commissioner (Drugs), Lucknow Division',
     circularReference: 'FSDA/OC/2026-27/3208',
     implementationDate: '1 November 2026',
     validFrom: '01 Apr 2024',
@@ -174,10 +174,10 @@ export const SEED_DATABASE: PharmacyDatabase = {
         title: 'Retail Drug Licence — Form 20 (Non-Biologicals)',
         category: 'Drug Licence',
         referenceNumber: 'UP/LKO/20/2026-4812',
-        issuingAuthority: 'Drug Licensing Authority, Lucknow Division (UPFSDA)',
+        issuingAuthority: 'Drug Licensing Authority, Lucknow Division',
         validUpto: '31 Mar 2029',
         description:
-          'Authorizes retail sale and stocking of allopathic medicines other than biologicals specified in Schedule C & C(1) at licensed premises.',
+          'Authorizes retail sale and stocking of allopathic medicines other than biologicals specified in Schedule C & C(1) at our Gomti Nagar premises.',
         uploadedAt: '10 Nov 2026',
       },
       {
@@ -185,7 +185,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
         title: 'Retail Drug Licence — Form 21 (Schedule C & C1)',
         category: 'Drug Licence',
         referenceNumber: 'UP/LKO/21/2026-4813',
-        issuingAuthority: 'Drug Licensing Authority, Lucknow Division (UPFSDA)',
+        issuingAuthority: 'Drug Licensing Authority, Lucknow Division',
         validUpto: '31 Mar 2029',
         description:
           'Authorizes retail sale and cold-chain storage of biologicals, sera, vaccines, insulins, and critical sterile injectables.',
@@ -199,18 +199,18 @@ export const SEED_DATABASE: PharmacyDatabase = {
         issuingAuthority: 'Uttar Pradesh Pharmacy Council, Lucknow',
         validUpto: '31 Dec 2028',
         description:
-          'Statutory pharmacist registration of Chief Pharmacist Dr. Ananya Verma appointed full-time at Gomti MedCare & Hospital Pharmacy.',
+          'Registered pharmacist credential of Chief Pharmacist Dr. Ananya Verma serving full-time at Gomti MedCare & Hospital Pharmacy.',
         uploadedAt: '12 Nov 2026',
       },
       {
         id: 'doc-4',
-        title: 'UPFSDA Transparency Declaration & PTR/PTC Policy',
+        title: 'Pharmacy Quality, Pricing & Dispensing Policy',
         category: 'Premises & SOP',
-        referenceNumber: 'FSDA/OC/2026-27/3208',
-        issuingAuthority: 'Gomti MedCare Compliance Desk (Aligned with UPFSDA Circular)',
-        validUpto: 'Ongoing / Weekly Audit',
+        referenceNumber: 'GMH/SOP/2026/04',
+        issuingAuthority: 'Gomti MedCare Pharmacy Management',
+        validUpto: 'Reviewed Weekly',
         description:
-          'Public compliance attestation covering weekly inventory updates, counter QR display, and PTR/PTC/MRP disclosure under DPCO 2013 & UPFSDA directions.',
+          'Our internal store policy covering weekly stock checks, cold-chain monitoring, honest billing, and responsible prescription dispensing.',
         uploadedAt: '21 Dec 2026',
       },
       {
@@ -221,7 +221,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
         issuingAuthority: 'FSSAI Uttar Pradesh & GST Council',
         validUpto: '18 Aug 2028',
         description:
-          'Active registration for clinical nutrition supplements, infant formulas, and GST-compliant tax invoicing.',
+          'Active registration for clinical nutrition supplements, infant formulas, and proper GST tax invoicing.',
         uploadedAt: '15 Nov 2026',
       },
     ],
@@ -261,7 +261,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
       regNo: 'UPPC/2016/44192',
       totalSkusChecked: 15,
       discrepanciesResolved: '1 out-of-stock marked (Polymyxin-B 5L IU)',
-      notes: 'Procurement invoice PTR and patient PTC reviewed under UPFSDA hospital pharmacy compliance.',
+      notes: 'Verified distributor invoices, fresh batch labels, and counter pricing across all shelves.',
     },
   ],
   medicines: [
@@ -608,7 +608,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
       name: 'Vikramaditya Singh',
       phone: '+91 98390 44112',
       email: 'vikram.singh@example.in',
-      subject: 'Cold-chain insulin availability & PTC verification',
+      subject: 'Cold-chain insulin availability & pickup check',
       message:
         'Confirmed availability of Lantus SoloSTAR Pen and insulated travel pack for discharge pickup.',
       createdAt: '20 Dec 2026',

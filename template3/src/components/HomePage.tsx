@@ -63,17 +63,17 @@ export const HomePage: React.FC<HomePageProps> = ({
     {
       icon: BadgeCheck,
       title: 'Genuine Medicines',
-      desc: 'Batch-verified stock from authorized C&F stockists',
+      desc: 'Batch-checked stock from authorized distributors',
     },
     {
       icon: TrendingDown,
-      title: 'PTR / PTC / MRP Clarity',
-      desc: 'Open procurement & patient pricing disclosure',
+      title: 'Clear Upfront Pricing',
+      desc: 'See PTR, counter price & MRP before you visit',
     },
     {
       icon: QrCode,
-      title: 'Weekly Audit & 3D QR',
-      desc: `Audited weekly (${pharmacy.lastWeeklyUpdateDate})`,
+      title: 'Updated Weekly & QR',
+      desc: `Stock refreshed weekly (${pharmacy.lastWeeklyUpdateDate})`,
     },
   ];
 
@@ -103,7 +103,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <div className="flex items-center gap-4">
                 <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-md text-xs font-semibold text-cyan-200">
                   <Sparkles className="w-3.5 h-3.5 text-cyan-300" />
-                  <span>UPFSDA {licence.circularReference} • {pharmacy.city}</span>
+                  <span>{pharmacy.shortName} • Sigra, {pharmacy.city}</span>
                 </div>
                 <FloatingPharmacyOrb3D className="hidden sm:block !w-14 !h-14" />
               </div>
@@ -116,8 +116,8 @@ export const HomePage: React.FC<HomePageProps> = ({
               </h1>
 
               <p className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-xl">
-                {pharmacy.shortDescription} Explore live batch availability, registered pharmacist
-                oversight, and full PTR, PTC, and MRP price transparency.
+                {pharmacy.shortDescription} Check live medicine availability, meet our registered
+                pharmacists, and see clear counter pricing before you drop by.
               </p>
 
               {/* Magnetic Spring CTAs */}
@@ -159,7 +159,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 <div className="p-3.5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md flex items-start gap-3">
                   <MapPin className="w-4 h-4 text-cyan-300 shrink-0 mt-0.5" />
                   <div className="text-xs">
-                    <div className="font-semibold text-white">Licensed Premises</div>
+                    <div className="font-semibold text-white">Visit Our Pharmacy</div>
                     <div className="text-slate-300 mt-0.5">
                       {pharmacy.addressLine2}, {pharmacy.city} – {pharmacy.pincode}
                     </div>
@@ -192,7 +192,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                     >
                       <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#0B1120]/80 backdrop-blur-md border border-white/15 text-xs font-semibold text-emerald-300">
                         <CalendarCheck2 className="w-3.5 h-3.5" />
-                        Stock Audited: {pharmacy.lastWeeklyUpdateDate}
+                        Stock Updated: {pharmacy.lastWeeklyUpdateDate}
                       </span>
                       <span className="px-3 py-1.5 rounded-full bg-indigo-600/85 backdrop-blur-md text-xs font-mono-tabular font-semibold text-white">
                         2°C–8°C Active
@@ -206,7 +206,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                     >
                       <div className="p-3 rounded-2xl bg-white/10 backdrop-blur-xl border border-white/20">
                         <div className="text-[10px] uppercase tracking-wider text-cyan-200 font-semibold">
-                          Directory SKUs
+                          Listed Medicines
                         </div>
                         <div className="text-xl font-bold font-mono-tabular text-white">
                           {medicines.length}
@@ -232,7 +232,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                         </div>
                         <div className="text-xl font-bold font-mono-tabular text-white">100%</div>
                         <div className="text-[10px] text-indigo-200 font-semibold">
-                          C&amp;F Verified
+                          Genuine Stock
                         </div>
                       </div>
                     </div>
@@ -285,14 +285,14 @@ export const HomePage: React.FC<HomePageProps> = ({
             <div className="max-w-2xl space-y-2.5">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-semibold">
                 <FileCheck2 className="w-3.5 h-3.5" />
-                UPFSDA Price Transparency Showcase
+                Popular Medicines &amp; Live Pricing
               </div>
               <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#0B1120]">
-                Interactive PTR, PTC &amp; MRP Directory Preview
+                Check Stock &amp; Pricing Before You Visit
               </h2>
               <p className="text-sm sm:text-base text-slate-600">
-                Hover or tap any medicine card below to inspect batch validity, stock level, and
-                transparent procurement-to-patient pricing.
+                Hover or tap any medicine card below to inspect batch validity, current availability,
+                and clear counter pricing.
               </p>
             </div>
             <motion.button
@@ -302,7 +302,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               onClick={() => onNavigateView('medicines')}
               className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#0B1120] hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold transition-colors cursor-pointer shrink-0"
             >
-              <span>Open Full {medicines.length}-Medicine Inventory</span>
+              <span>View All Stock</span>
               <ArrowRight className="w-4 h-4" />
             </motion.button>
           </div>
@@ -410,7 +410,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                     <div className="space-y-3">
                       <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-cyan-200 text-xs font-semibold">
                         <UserCheck className="w-3.5 h-3.5" />
-                        Appointed Registered Pharmacist
+                        Your Lead Pharmacist
                       </div>
                       <h2 className="font-display text-2xl sm:text-3xl font-bold">
                         {leadPharmacist.fullName}
@@ -444,7 +444,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                     <div className="flex items-center justify-between">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 text-xs font-semibold">
                         <ShieldCheck className="w-3.5 h-3.5" />
-                        UPFSDA Digital Licence
+                        Kashi Vitalis Licence
                       </span>
                       <button
                         type="button"
@@ -478,7 +478,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                         onClick={() => onNavigateView('documents')}
                         className="underline font-semibold cursor-pointer"
                       >
-                        Open Vault →
+                        View Documents →
                       </button>
                     </div>
                   </div>
@@ -488,7 +488,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                     <div className="flex items-center justify-between">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold">
                         <QrCode className="w-3.5 h-3.5" />
-                        Counter Public QR
+                        Store Counter QR
                       </span>
                       <button
                         type="button"
@@ -520,7 +520,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                         onClick={() => onNavigateView('documents')}
                         className="hover:underline cursor-pointer"
                       >
-                        Print Full Counter Placard &amp; Download Docs →
+                        Print Counter QR &amp; View Licence Docs →
                       </button>
                     </div>
                   </div>

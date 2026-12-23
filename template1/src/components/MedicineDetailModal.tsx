@@ -162,7 +162,7 @@ export const MedicineDetailModal: React.FC<MedicineDetailModalProps> = ({
             </div>
           </div>
 
-          {/* Important Regulatory Notice (No Online Rx Sale) */}
+          {/* Counter Prescription Notice */}
           <div
             className={`rounded-2xl p-4 border flex items-start gap-3 ${
               medicine.requiresPrescription
@@ -177,18 +177,18 @@ export const MedicineDetailModal: React.FC<MedicineDetailModalProps> = ({
             />
             <div className="text-xs leading-relaxed">
               <div className="font-bold uppercase tracking-wide mb-0.5">
-                {medicine.scheduleType} — Public Directory Notice
+                {medicine.scheduleType} — Counter Pickup Note
               </div>
               {medicine.requiresPrescription ? (
                 <span>
-                  This is a prescription medicine and cannot be purchased online. It is dispensed
-                  strictly at our licensed pharmacy counter upon physical verification of a valid
-                  registered medical practitioner&apos;s prescription by our pharmacist.
+                  This is a prescription medicine and cannot be purchased online. Please visit our
+                  pharmacy counter with a valid doctor&apos;s prescription so our registered
+                  pharmacist can prepare it safely for you.
                 </span>
               ) : (
                 <span>
                   Available as an OTC / healthcare essential at our pharmacy counter. Our registered
-                  pharmacist is available to assist with dosage and usage guidance.
+                  pharmacist is always happy to assist with dosage and usage guidance.
                 </span>
               )}
             </div>

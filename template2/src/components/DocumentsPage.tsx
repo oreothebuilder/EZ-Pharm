@@ -57,7 +57,7 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `${pharmacy.shortName.replace(/\s+/g, '_')}_UPFSDA_Counter_QR.svg`;
+    a.download = `${pharmacy.shortName.replace(/\s+/g, '_')}_Counter_QR.svg`;
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -87,7 +87,7 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
 </head>
 <body>
   <h1>${doc.title}</h1>
-  <div class="sub">${pharmacy.name} • UPFSDA Circular ${licence.circularReference} Public Record</div>
+  <div class="sub">${pharmacy.name} • Official Store Licence Record</div>
   <table>
     <tr><td class="label">Category</td><td>${doc.category}</td></tr>
     <tr><td class="label">Reference / Licence No.</td><td>${doc.referenceNumber}</td></tr>
@@ -118,15 +118,15 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
           <div className="max-w-2xl space-y-3">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-200 text-xs font-semibold">
               <ShieldCheck className="w-3.5 h-3.5" />
-              UPFSDA Public Regulatory Disclosure • {licence.circularReference}
+              Verified Pharmacy Credentials
             </div>
             <h1 className="font-display text-3xl sm:text-5xl font-extrabold leading-tight">
-              Pharmacy Licences &amp; Counter QR Placard
+              Pharmacy Licences &amp; Counter QR Code
             </h1>
             <p className="text-emerald-100/80 text-sm sm:text-base leading-relaxed">
-              Publicly accessible drug licences, appointed pharmacist registration, premises
-              verification, and a printable counter QR code as mandated for Uttar Pradesh retail
-              and hospital pharmacies.
+              View and download our active drug licences, registered pharmacist credentials, and
+              premises details, or print our counter QR code for quick mobile access to stock and
+              store timings.
             </p>
           </div>
 
@@ -140,13 +140,13 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
           </button>
         </div>
 
-        {/* Statutory Card + Printable Counter QR Placard */}
+        {/* Licence Details Card + Printable Counter QR Placard */}
         <div className="grid lg:grid-cols-12 gap-6 items-stretch">
-          {/* Statutory Details Grid */}
+          {/* Licence Details Grid */}
           <div className="lg:col-span-7 rounded-3xl bg-white border border-emerald-950/10 p-6 sm:p-8 space-y-5 no-print">
             <div className="flex items-center justify-between gap-2">
               <h2 className="font-display text-xl sm:text-2xl font-bold text-[#0F2922]">
-                Statutory Licence Information Card
+                Licence &amp; Pharmacist Details
               </h2>
               <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">
                 Active &amp; Verified
@@ -207,9 +207,8 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
             <div className="p-4 rounded-2xl bg-blue-50 border border-blue-200 text-xs text-blue-950 leading-relaxed">
               <strong>Tax &amp; Food Safety Identifiers:</strong> GSTIN{' '}
               <span className="font-mono-tabular font-semibold">{licence.gstNumber}</span> • FSSAI{' '}
-              <span className="font-mono-tabular font-semibold">{licence.fssaiNumber}</span>.
-              Compliant with Drugs (Prices Control) Order, 2013 &amp; UPFSDA Circular{' '}
-              {licence.circularReference}.
+              <span className="font-mono-tabular font-semibold">{licence.fssaiNumber}</span> —
+              Active registrations for clinical nutrition, supplements, and proper GST invoicing.
             </div>
           </div>
 
@@ -221,11 +220,11 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
                 Counter Display QR Placard
               </div>
               <h3 className="font-display text-xl font-bold text-[#0F2922]">
-                Scan for Live Stock, PTR/PTC &amp; Licences
+                Scan for Live Stock, Timings &amp; Licences
               </h3>
               <p className="text-xs text-slate-600">
-                Display this placard prominently at the billing counter per UPFSDA public
-                accessibility directions.
+                Keep this placard handy at the billing counter so patients can scan and check stock
+                availability, hours, and pharmacist details.
               </p>
 
               <div
@@ -274,7 +273,7 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
         <section className="space-y-5 no-print">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <h2 className="font-display text-2xl font-bold text-[#0F2922]">
-              Submitted Regulatory Certificates ({visibleDocs.length})
+              Available Certificates &amp; Records ({visibleDocs.length})
             </h2>
             <div className="flex flex-wrap gap-2">
               {categories.map((cat) => (

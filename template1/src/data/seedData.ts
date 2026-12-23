@@ -7,7 +7,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
     tagline: 'Your Trusted Partner in Better Healthcare.',
     establishedYear: 2012,
     shortDescription:
-      'Licensed community retail pharmacy in Indiranagar, Bengaluru delivering 100% genuine medicines, WHO-GDP compliant cold-chain storage, and registered pharmacist guidance.',
+      'Your trusted neighbourhood pharmacy in Indiranagar, Bengaluru offering 100% genuine medicines, temperature-controlled cold-chain storage, and caring registered pharmacist guidance.',
     phone: '+91 80 4123 7890',
     phoneHref: 'tel:+918041237890',
     whatsappNumber: '918041237890',
@@ -29,13 +29,13 @@ export const SEED_DATABASE: PharmacyDatabase = {
     emergencyHoursNote: 'Extended night-counter support on call until 11:30 PM',
     heroImageUrl: './images/hero-pharmacy.jpg',
     aboutIntro:
-      'At Arogya Care Pharmacy, we believe neighbourhood healthcare demands clinical precision, transparent availability, and genuine care rather than hurried counter transactions.',
+      'At Arogya Care Pharmacy, we believe neighbourhood healthcare deserves personal attention, honest stock information, and genuine care rather than hurried counter transactions.',
     aboutHistory:
       'Founded in 2012 by Chief Pharmacist Dr. Rajeshwar Kulkarni (M.Pharm), Arogya Care Pharmacy has served over 45,000 families across East Bengaluru for more than 14 years. What began as a neighbourhood dispensing counter has grown into a modern, temperature-monitored retail pharmacy trusted by physicians and patients alike.',
     missionStatement:
       'To ensure every patient receives authentic, batch-verified medicines sourced strictly from authorized C&F distributors, accompanied by clear dosage counselling from a registered pharmacist.',
     commitmentStatement:
-      'Zero counterfeit tolerance, transparent MRP & trade disclosure, strict Schedule H/H1 prescription compliance, and uninterrupted cold-chain integrity.',
+      '100% genuine stock, clear MRP & pack pricing, careful prescription checks by our registered pharmacists, and uninterrupted cold-chain care.',
     stats: {
       yearsExperience: '14+',
       formulationsCount: '4,800+',
@@ -107,7 +107,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
         highlights: [
           '24/7 power-backup protected cold-chain units',
           'Complimentary insulated ice-pack pouch for patient travel',
-          'Hourly digital thermal audit logs maintained on premises',
+          'Hourly digital temperature logs maintained on premises',
         ],
         imageUrl: './images/pharmacy-coldchain.jpg',
       },
@@ -159,7 +159,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
         rating: 4.9,
         quote:
           'Checking stock availability online before stepping out saves so much effort. Their pharmacists explain morning-evening tablet schedules patiently in plain language.',
-        tags: ['Senior Care', 'Stock Transparency'],
+        tags: ['Senior Care', 'Live Stock Info'],
       },
       {
         id: 'rev-3',
@@ -176,7 +176,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
         id: 'faq-1',
         question: 'Can I purchase Schedule H or prescription medicines directly online?',
         answer:
-          'No. In strict compliance with the Drugs and Cosmetics Act, 1940 and Pharmacy Practice Regulations in India, this website functions solely as a medicine information and live stock availability directory. Prescription medicines are dispensed strictly at our licensed pharmacy counter after our registered pharmacist verifies a valid doctor’s prescription.',
+          'No—this website helps you browse medicine details and check what is in stock before you visit. Prescription medicines are dispensed in person at our Indiranagar counter once our registered pharmacist reviews a valid doctor’s prescription.',
       },
       {
         id: 'faq-2',
@@ -188,7 +188,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
         id: 'faq-3',
         question: 'Why do some listings display PTR and PTC alongside MRP?',
         answer:
-          'MRP is the Maximum Retail Price printed on the pack (inclusive of GST). Where applicable for trade transparency and institutional/clinic enquiries, we also display reference PTR (Price to Retailer) and PTC (Price to Chemist) figures.',
+          'MRP is the Maximum Retail Price printed on the pack (inclusive of GST). We also display reference PTR (Price to Retailer) and PTC (Price to Chemist) figures alongside MRP for clinic and bulk enquiries.',
       },
       {
         id: 'faq-4',
@@ -215,11 +215,11 @@ export const SEED_DATABASE: PharmacyDatabase = {
       credentials: 'M.Pharm (Clinical Pharmacy), B.Pharm, Cert. Diabetes Educator',
       experienceYears: 14,
       introduction:
-        'With over 14 years of community and hospital pharmacy experience, Dr. Rajeshwar Kulkarni leads prescription verification, drug-interaction screening, and patient counselling at Arogya Care Pharmacy. He oversees cold-chain compliance and personally ensures every Schedule H & H1 formulation is dispensed strictly under valid medical supervision.',
+        'With over 14 years of community and hospital pharmacy experience, Dr. Rajeshwar Kulkarni leads prescription verification, drug-interaction checks, and patient counselling at Arogya Care Pharmacy. He oversees cold-chain storage and personally ensures every patient receives safe medicines and clear guidance.',
       specializations: [
-        'Prescription Audit & Drug Interaction Check',
+        'Prescription Review & Drug Interaction Check',
         'Chronic Diabetes & Cardiac Care Counselling',
-        'WHO-GDP Cold-Chain Compliance',
+        '2°C–8°C Cold-Chain Storage Care',
       ],
       photoUrl: './images/pharmacist-lead.jpg',
     },
@@ -258,7 +258,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
     additionalDetails: [
       {
         label: 'Form 20 (Retail Non-Biological Drugs)',
-        value: 'KA-B1-20-184920 — Active & Compliant',
+        value: 'KA-B1-20-184920 — Active',
       },
       {
         label: 'Form 21 (Retail Biological & Schedule C/C1 Drugs)',
@@ -283,7 +283,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
         validUpto: '31 March 2027',
         status: 'Verified & Active',
         description:
-          'Statutory licence authorizing retail sale, stocking, and exhibition of non-biological prescription and OTC medicines at the licensed premises.',
+          'Retail drug licence authorizing sale, stocking, and display of non-biological prescription and OTC medicines at our Indiranagar store.',
         fileUrl: null,
         fileName: 'Form20_Drug_Licence.pdf',
       },
@@ -335,20 +335,20 @@ export const SEED_DATABASE: PharmacyDatabase = {
         validUpto: 'Active (No Expiry)',
         status: 'Verified & Active',
         description:
-          'Registered tax identification for authentic GST-invoiced pharmaceutical procurement and compliant retail billing.',
+          'Registered tax identification for authentic GST-invoiced medicine sourcing and proper retail billing.',
         fileUrl: null,
         fileName: 'GST_Certificate.pdf',
       },
       {
         id: 'doc-premises',
-        title: 'Licensed Premises & Cold-Chain Audit Log',
+        title: 'Store Premises & Cold-Chain Temperature Log',
         category: 'Premises & SOP',
         referenceNumber: 'SOP-CC-2026-IND',
-        issuingAuthority: 'Internal Quality Assurance & BBMP Trade Compliance',
+        issuingAuthority: 'Store Quality Team & BBMP Trade Licence',
         validUpto: '31 March 2027',
         status: 'Pending Upload',
         description:
-          'Premises floor plan, trade licence, and quarterly 2°C–8°C medical refrigerator calibration log available for inspection.',
+          'Store floor plan, trade licence, and quarterly 2°C–8°C medical refrigerator calibration log maintained at our pharmacy.',
         fileUrl: null,
         fileName: null,
       },
@@ -534,7 +534,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
       requiresPrescription: true,
       storageCondition: 'Store below 30°C',
       description:
-        'Schedule H1 macrolide antibiotic. Strictly requires an original prescription with patient and prescriber details logged per CDSCO norms.',
+        'Schedule H1 macrolide antibiotic. Please bring an original doctor’s prescription to our counter for dispensing.',
       updatedAt: '2026-12-21',
     },
     {

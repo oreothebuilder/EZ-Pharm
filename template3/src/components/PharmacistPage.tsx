@@ -26,8 +26,8 @@ export const PharmacistPage: React.FC<PharmacistPageProps> = ({
               Our Registered Pharmacists
             </h1>
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-              Every prescription dispensed at Kashi Vitalis is supervised by qualified UPPC
-              pharmacists with full registration transparency.
+              Every prescription dispensed at Kashi Vitalis is checked and guided personally by our
+              qualified, UPPC-registered pharmacists.
             </p>
           </div>
 
@@ -37,7 +37,7 @@ export const PharmacistPage: React.FC<PharmacistPageProps> = ({
             className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs sm:text-sm font-semibold cursor-pointer shrink-0"
           >
             <ShieldCheck className="w-4 h-4" />
-            View Statutory Licences
+            Licences &amp; Counter Details
           </button>
         </div>
 

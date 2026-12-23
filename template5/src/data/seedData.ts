@@ -8,12 +8,12 @@ export const SEED_DATABASE: PharmacyDatabase = {
     pharmacyType: '24×7 Critical Care & Retail Pharmacy',
     establishedYear: 2015,
     shortDescription:
-      '24×7 UPFSDA-compliant critical care & retail pharmacy in Sector 62, Noida—delivering ICU injectables, 2°C–8°C biologics, weekly verified stock, and open PTR/PTC/MRP pricing.',
+      'Open 24×7 in Sector 62, Noida—stocking ICU injectables, 2°C–8°C cold-chain biologics, and daily prescription medicines with qualified day & night pharmacists and clear PTR/PTC/MRP pricing.',
     phone: '+91 120 431 9924',
     phoneHref: 'tel:+911204319924',
     whatsappNumber: '911204319924',
     email: 'icu-desk@yamuna24x7pharmacy.in',
-    publicPortalUrl: 'https://yamuna24x7pharmacy.in/upfsda',
+    publicPortalUrl: 'https://yamuna24x7pharmacy.in',
     addressLine1: 'Block A, Ground Floor, NH-24 Medical Tower',
     addressLine2: 'Sector 62, Near Fortis Hospital Crossing',
     city: 'Noida',
@@ -31,13 +31,13 @@ export const SEED_DATABASE: PharmacyDatabase = {
     emergencyHoursNote: 'Zero-downtime 24×7 ICU, Trauma & Night Retail Dispensing',
     heroImageUrl: './images/pharmacy-vials.jpg',
     aboutIntro:
-      'In trauma and critical care, families cannot afford uncertainty around medicine availability, cold-chain potency, or billing transparency.',
+      'In trauma and critical care, families need fast answers on medicine availability, reliable cold-chain storage, and honest pricing—at any hour of the day or night.',
     aboutHistory:
-      'Operating 24×7 since 2015 along Noida’s NH-24 medical corridor, Yamuna Pharmacy supports both ICU/in-patient caregivers and Sector 62 residents with genuine C&F-sourced formulations and full UPFSDA weekly transparency.',
+      'Operating 24×7 since 2015 along Noida’s NH-24 medical corridor, Yamuna Pharmacy supports ICU caregivers, hospital discharges, and Sector 62 families with genuine C&F-sourced medicines, qualified pharmacists on every shift, and weekly stock updates.',
     missionStatement:
-      'To provide round-the-clock access to genuine life-saving injectables, biologics, and chronic care medicines with radical transparency in PTR, PTC, and MRP.',
+      'To provide round-the-clock access to genuine life-saving injectables, biologics, and daily care medicines with dependable pharmacist guidance and clear, honest pricing.',
     commitmentStatement:
-      '24×7 pharmacist coverage, zero counterfeit tolerance, dual-backup 2°C–8°C refrigeration, and weekly physical-to-digital stock reconciliation.',
+      '24×7 pharmacist coverage, genuine distributor sourcing, dual-backup 2°C–8°C refrigeration, and weekly physical-to-digital stock checks.',
     lastWeeklyUpdateDate: '22 Dec 2026',
     stats: {
       yearsExperience: '11+',
@@ -57,10 +57,10 @@ export const SEED_DATABASE: PharmacyDatabase = {
       {
         id: 'srv-2',
         number: '02',
-        title: 'UPFSDA PTR/PTC/MRP Clarity',
+        title: 'Clear PTR, PTC & MRP Pricing',
         description:
-          'Every formulation displays procurement cost (PTR), patient price (PTC), and MRP cap per Circular FSDA/OC/2026-27/3208.',
-        tags: ['UPFSDA', 'DPCO 2013'],
+          'Every medicine displays our procurement cost (PTR), patient price (PTC), and printed MRP right on the directory so families know the rate upfront.',
+        tags: ['Honest Pricing', 'Live Rates'],
       },
       {
         id: 'srv-3',
@@ -73,10 +73,10 @@ export const SEED_DATABASE: PharmacyDatabase = {
       {
         id: 'srv-4',
         number: '04',
-        title: 'Weekly Batch & Expiry Audits',
+        title: 'Weekly Batch & Expiry Checks',
         description:
-          'Weekly physical audit of batch numbers, expiry dates, and Schedule H1 logs published via web and counter QR.',
-        tags: ['Weekly Audit', 'Schedule H1'],
+          'Weekly verification of batch numbers, expiry dates, and Schedule H1 logs updated on our website and counter QR catalog.',
+        tags: ['Weekly Check', 'Schedule H1'],
       },
     ],
     gallery: [
@@ -99,17 +99,17 @@ export const SEED_DATABASE: PharmacyDatabase = {
       {
         id: 'gal-3',
         tag: 'Main Counter',
-        title: '24×7 Dispensing & QR Transparency Desk',
+        title: '24×7 Dispensing & Counter QR Desk',
         description:
-          'Counter-mounted UPFSDA QR codes for instant mobile verification of drug licences and live PTR/PTC rates.',
+          'Counter-mounted QR codes for quick mobile access to our drug licences, pharmacist roster, and current PTR/PTC prices.',
         imageUrl: './images/hero-pharmacy.jpg',
       },
       {
         id: 'gal-4',
         tag: 'FEFO Racks',
-        title: 'Barcoded Weekly Audited Inventory',
+        title: 'Barcoded, Regularly Checked Inventory',
         description:
-          'High-density FEFO shelving reconciled weekly with distributor invoices and billing software.',
+          'High-density FEFO shelving checked weekly against distributor invoices and billing records for freshness and accuracy.',
         imageUrl: './images/pharmacy-shelves.jpg',
       },
     ],
@@ -125,10 +125,10 @@ export const SEED_DATABASE: PharmacyDatabase = {
       experienceYears: 11,
       shiftTiming: 'Day Shift • 8:00 AM – 8:00 PM',
       photoUrl: './images/pharmacist-lead.jpg',
-      bio: 'Specializes in ICU antimicrobial stewardship, parenteral compatibility checks, and UPFSDA hospital pharmacy pricing transparency.',
+      bio: 'Specializes in ICU antimicrobial stewardship, parenteral compatibility checks, and guiding families on critical care therapy and clear pricing.',
       specialties: [
         'ICU Formulary Control',
-        'Schedule H1 Governance',
+        'Schedule H1 Records',
         'Cold-Chain Biologics',
       ],
       isLead: true,
@@ -146,7 +146,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
       bio: 'Ensures uninterrupted overnight prescription verification for emergency wards, discharge patients, and trauma caregivers.',
       specialties: [
         '24×7 Night Dispensing',
-        'Weekly Stock Audits',
+        'Weekly Stock Checks',
         'Trauma & Surgical Supply',
       ],
       isLead: false,
@@ -157,8 +157,8 @@ export const SEED_DATABASE: PharmacyDatabase = {
     drugLicenceForm21: 'UP/GBN/21/2026-8802',
     hospitalDispensingPermit: 'UP/GBN/CC/2026-0318',
     licenceHolderName: 'Yamuna Critical Care Medicos LLP (Dir: Dr. Meenakshi Rawat)',
-    issuingAuthority: 'Assistant Commissioner (Drugs), Gautam Buddh Nagar Division — UPFSDA',
-    circularReference: 'FSDA/OC/2026-27/3208',
+    issuingAuthority: 'Assistant Commissioner (Drugs), Gautam Buddh Nagar Division, Noida',
+    circularReference: '',
     implementationDate: '1 November 2026',
     validFrom: '01 Jun 2024',
     validUpto: '31 May 2029',
@@ -174,7 +174,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
         title: 'Retail Drug Licence — Form 20',
         category: 'Drug Licence',
         referenceNumber: 'UP/GBN/20/2026-8801',
-        issuingAuthority: 'Drug Licensing Authority, Gautam Buddh Nagar (UPFSDA)',
+        issuingAuthority: 'Drug Licensing Authority, Gautam Buddh Nagar',
         validUpto: '31 May 2029',
         description:
           'Authorizes 24×7 retail dispensing and stocking of allopathic medicines at Sector 62, Noida.',
@@ -185,7 +185,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
         title: 'Retail Drug Licence — Form 21 (Schedule C & C1)',
         category: 'Drug Licence',
         referenceNumber: 'UP/GBN/21/2026-8802',
-        issuingAuthority: 'Drug Licensing Authority, Gautam Buddh Nagar (UPFSDA)',
+        issuingAuthority: 'Drug Licensing Authority, Gautam Buddh Nagar',
         validUpto: '31 May 2029',
         description:
           'Authorizes cold-chain storage and dispensing of critical care biologics, insulins, sera, and sterile injectables.',
@@ -199,29 +199,29 @@ export const SEED_DATABASE: PharmacyDatabase = {
         issuingAuthority: 'Uttar Pradesh Pharmacy Council, Lucknow',
         validUpto: '31 Dec 2028',
         description:
-          'Day and night shift registered pharmacist appointment records ensuring 24×7 statutory supervision.',
+          'Day and night shift registered pharmacist appointment records confirming 24×7 qualified supervision.',
         uploadedAt: '03 Nov 2026',
       },
       {
         id: 'doc-4',
-        title: 'UPFSDA Critical Care PTR/PTC Transparency Policy',
+        title: 'Yamuna 24×7 Cold-Chain & Fair Pricing Policy',
         category: 'Premises & SOP',
-        referenceNumber: 'FSDA/OC/2026-27/3208',
-        issuingAuthority: 'Yamuna 24×7 Regulatory Compliance Desk',
-        validUpto: 'Weekly Audited',
+        referenceNumber: 'YMN/SOP/2026-04',
+        issuingAuthority: 'Yamuna 24×7 Pharmacy Management',
+        validUpto: 'Reviewed Weekly',
         description:
-          'Certifies open procurement (PTR) and patient selling price (PTC) disclosure for ICU & retail formulations.',
+          'Documents our 2°C–8°C storage protocol and published procurement (PTR) / patient price (PTC) list for ICU and retail medicines.',
         uploadedAt: '22 Dec 2026',
       },
       {
         id: 'doc-5',
-        title: 'GST & FSSAI Statutory Registration',
+        title: 'GST & FSSAI Registration',
         category: 'Tax & Food Safety',
         referenceNumber: '12724099000482 / GST: 09AAACY8814K1Z1',
         issuingAuthority: 'FSSAI UP & GST Council',
         validUpto: '30 Nov 2028',
         description:
-          'Active registration for clinical enteral nutrition and GST-compliant pharmacy invoicing.',
+          'Active registration for clinical enteral nutrition and GST-registered pharmacy invoicing.',
         uploadedAt: '04 Nov 2026',
       },
     ],
@@ -274,7 +274,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
       ptr: 320.0,
       ptc: 485.0,
       coldChain: true,
-      storageNote: '2°C – 8°C Cold-Chain; ICU Rx verification mandatory.',
+      storageNote: '2°C – 8°C Cold-Chain; valid ICU prescription required.',
       lastUpdated: '22 Dec 2026',
     },
     {

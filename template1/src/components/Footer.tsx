@@ -98,7 +98,7 @@ export const Footer: React.FC<FooterProps> = ({
             {/* Licence & Pharmacist Registration Details */}
             <div className="lg:col-span-3 space-y-2 text-xs text-slate-300">
               <div className="text-xs font-bold uppercase tracking-wider text-[#2DD4BF] mb-3">
-                Regulatory &amp; Licence
+                Licence &amp; Pharmacist Details
               </div>
               <div>
                 <span className="text-slate-400">Drug Licence (Form 20): </span>
@@ -129,7 +129,7 @@ export const Footer: React.FC<FooterProps> = ({
                 onClick={() => onNavigateView('documents')}
                 className="mt-2 inline-block text-[#2DD4BF] hover:underline font-semibold cursor-pointer"
               >
-                View All Submitted Documents &rarr;
+                View Licences &amp; Certificates &rarr;
               </button>
             </div>
           </div>
@@ -224,20 +224,20 @@ export const Footer: React.FC<FooterProps> = ({
                 <>
                   <p>
                     <strong>Directory Purpose:</strong> This website is an informational medicine
-                    availability and regulatory disclosure portal operated by{' '}
+                    availability and pharmacy details website operated by{' '}
                     <strong>{pharmacy.name}</strong> (Drug Licences {licence.drugLicenceForm20} /{' '}
                     {licence.drugLicenceForm21}).
                   </p>
                   <p>
-                    <strong>No Online Sale of Schedule H / H1 Medicines:</strong> Prescription
-                    medicines listed in our stock directory cannot be ordered or purchased online.
-                    Dispensing occurs exclusively at our licensed premises against a valid original
-                    prescription verified by our registered pharmacist.
+                    <strong>In-Store Prescription Pickup:</strong> Prescription medicines listed in
+                    our stock directory cannot be ordered or purchased online. They are dispensed
+                    exclusively at our pharmacy counter when you bring a valid doctor&apos;s
+                    prescription for our registered pharmacist to review.
                   </p>
                   <p>
-                    <strong>Pricing &amp; Availability:</strong> MRP, PTR, and PTC values are
-                    indicative of current stock batches and are subject to statutory updates and
-                    batch-level availability at the counter.
+                    <strong>Pricing &amp; Availability:</strong> MRP, PTR, and PTC values reflect
+                    current stock batches and may vary with manufacturer updates and batch
+                    availability at the counter.
                   </p>
                 </>
               )}

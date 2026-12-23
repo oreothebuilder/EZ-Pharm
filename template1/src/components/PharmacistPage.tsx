@@ -34,7 +34,7 @@ export const PharmacistPage: React.FC<PharmacistPageProps> = ({
               {
                 icon: ClipboardCheck,
                 title: 'Prescription Accuracy Check',
-                desc: 'Verifying prescriber details, molecule strengths, dosage duration, and Schedule H / H1 compliance before dispensing.',
+                desc: 'Carefully checking prescriber details, molecule strengths, dosage duration, and prescription requirements before dispensing.',
               },
               {
                 icon: Stethoscope,
@@ -69,7 +69,7 @@ export const PharmacistPage: React.FC<PharmacistPageProps> = ({
               onClick={() => onNavigateView('documents')}
               className="px-6 py-3 rounded-full bg-[#0A2540] hover:bg-[#0D9488] text-white text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
             >
-              Verify Registration &amp; Licence Documents
+              View Licence &amp; Pharmacist Certificates
             </button>
             <button
               type="button"

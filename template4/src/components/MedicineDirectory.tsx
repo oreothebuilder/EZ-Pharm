@@ -304,14 +304,14 @@ export const MedicineDirectory: React.FC<MedicineDirectoryProps> = ({
           )}
         </div>
 
-        {/* Weekly Audit Log */}
+        {/* Weekly Stock Update Log */}
         <section className="rounded-2xl bg-white border border-stone-300 p-6 sm:p-8 space-y-4">
           <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-800">
             <ClipboardCheck className="w-4 h-4" />
-            Weekly Reconciliation Log
+            Weekly Stock Checks
           </div>
           <h2 className="font-serif-editorial text-2xl font-bold text-[#182426]">
-            UPFSDA Weekly Stock Update Register
+            Recent Stock Verification Register
           </h2>
           <div className="grid md:grid-cols-3 gap-4">
             {weeklyAudits.map((audit) => (

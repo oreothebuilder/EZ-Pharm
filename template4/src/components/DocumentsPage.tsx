@@ -75,7 +75,7 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
 <style>body{font-family:Arial,sans-serif;color:#182426;max-width:740px;margin:40px auto;padding:32px;border:2px solid #182426;border-radius:12px}table{width:100%;border-collapse:collapse;margin-top:16px}td{padding:10px;border-bottom:1px solid #d6d3cd;font-size:14px}</style>
 </head><body>
 <h2>${doc.title}</h2>
-<p><strong>${pharmacy.name}</strong> • UPFSDA Circular ${licence.circularReference}</p>
+<p><strong>${pharmacy.name}</strong> • Civil Lines, ${pharmacy.city}</p>
 <table>
 <tr><td><strong>Category</strong></td><td>${doc.category}</td></tr>
 <tr><td><strong>Reference No.</strong></td><td>${doc.referenceNumber}</td></tr>
@@ -101,7 +101,7 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
           <div className="max-w-2xl space-y-3">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-white/10 text-amber-200 text-xs font-semibold">
               <ShieldCheck className="w-3.5 h-3.5" />
-              UPFSDA Public Regulatory Disclosure
+              Licence &amp; Pharmacist Details
             </div>
             <h1 className="font-serif-editorial text-3xl sm:text-5xl font-bold">
               Pharmacy Licences &amp; Counter QR Placard
@@ -125,7 +125,7 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
           <div className="lg:col-span-7 rounded-2xl bg-white border border-stone-300 p-6 sm:p-8 space-y-5 no-print">
             <div className="flex items-center justify-between">
               <h2 className="font-serif-editorial text-xl sm:text-2xl font-bold text-[#182426]">
-                Statutory Licence Information Card
+                Drug Licence &amp; Pharmacist Details
               </h2>
               <span className="px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold">
                 Active
@@ -218,7 +218,7 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
         <section className="space-y-5 no-print">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <h2 className="font-serif-editorial text-2xl font-bold text-[#182426]">
-              Submitted Regulatory Documents ({visibleDocs.length})
+              Store Licences &amp; Certificates ({visibleDocs.length})
             </h2>
             <div className="flex flex-wrap gap-2">
               {categories.map((cat) => (

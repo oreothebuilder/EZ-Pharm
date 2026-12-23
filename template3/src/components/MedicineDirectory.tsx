@@ -91,22 +91,23 @@ export const MedicineDirectory: React.FC<MedicineDirectoryProps> = ({
           <div className="space-y-2 max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-200 text-xs font-semibold">
               <CalendarCheck2 className="w-3.5 h-3.5" />
-              Weekly Stock Audited: {lastWeeklyUpdateDate}
+              Last Stock Update: {lastWeeklyUpdateDate}
             </div>
             <h1 className="font-display text-3xl sm:text-4xl font-bold">
-              Medicine Stock, Batch &amp; PTR/PTC Directory
+              Medicine Directory &amp; Live Stock
             </h1>
             <p className="text-slate-300 text-sm leading-relaxed">
-              Search live availability, batch numbers, expiry dates, and transparent PTR / PTC /
-              MRP pricing.
+              Search our available formulations by brand, generic salt, or batch—with expiry dates
+              and clear counter pricing.
             </p>
           </div>
 
           <div className="rounded-2xl bg-amber-400/15 border border-amber-300/30 p-4 max-w-md text-xs text-amber-100 flex items-start gap-2.5">
             <ShieldAlert className="w-4 h-4 text-amber-300 shrink-0 mt-0.5" />
             <div>
-              <strong className="text-white">No Online Rx Purchase:</strong> Schedule H / H1
-              medicines are dispensed strictly in-store upon valid prescription verification.
+              <strong className="text-white">In-Store Prescription Check:</strong> Schedule H / H1
+              medicines are dispensed at our Sigra counter against a valid doctor&apos;s
+              prescription.
             </div>
           </div>
         </div>
@@ -372,16 +373,16 @@ export const MedicineDirectory: React.FC<MedicineDirectoryProps> = ({
           </div>
         )}
 
-        {/* Weekly Audit Trail */}
+        {/* Weekly Stock Check Log */}
         <section className="rounded-3xl bg-white border border-slate-200 p-6 sm:p-8 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
               <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-indigo-600">
                 <ClipboardCheck className="w-4 h-4" />
-                Weekly Physical Audit Trail
+                Weekly Shelf Check Log
               </div>
               <h2 className="font-display text-xl sm:text-2xl font-bold text-[#0B1120] mt-1">
-                UPFSDA Weekly Stock Update History
+                Recent Weekly Stock Updates
               </h2>
             </div>
           </div>

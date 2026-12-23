@@ -64,7 +64,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ pharmacy, onNavigateView }
             <div className="p-6 rounded-3xl bg-white border border-emerald-950/10 space-y-3">
               <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700">
                 <ShieldCheck className="w-4 h-4" />
-                Regulatory Commitment
+                Our Promise to Patients
               </div>
               <p className="text-sm text-slate-600 leading-relaxed">
                 {pharmacy.commitmentStatement}
@@ -78,7 +78,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ pharmacy, onNavigateView }
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#0F2922]">
-                Clinical &amp; Dispensing Services
+                Pharmacy Services &amp; Care
               </h2>
               <p className="text-sm text-slate-600 mt-1">
                 Built for both walk-in families and hospital ward patients in Lucknow.

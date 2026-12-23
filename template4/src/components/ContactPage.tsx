@@ -214,7 +214,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ pharmacy, onSubmitEnqu
                       <option>Medicine Availability &amp; PTR/PTC Check</option>
                       <option>2°C–8°C Cold-Chain Insulin</option>
                       <option>Pharmacist Consultation</option>
-                      <option>Licence / Regulatory Verification</option>
+                      <option>Licence &amp; Store Details Enquiry</option>
                     </select>
                   </div>
                 </div>

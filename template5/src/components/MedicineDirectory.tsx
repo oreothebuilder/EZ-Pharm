@@ -86,14 +86,14 @@ export const MedicineDirectory: React.FC<MedicineDirectoryProps> = ({
           <div className="space-y-2 max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-600/30 text-blue-200 text-xs font-semibold">
               <CalendarCheck2 className="w-3.5 h-3.5" />
-              Weekly Formulary Reconciled: {lastWeeklyUpdateDate}
+              Stock Updated: {lastWeeklyUpdateDate}
             </div>
             <h1 className="font-display text-3xl sm:text-4xl font-extrabold">
-              24×7 Medicine Formulary &amp; PTR/PTC Directory
+              24×7 Medicine Directory &amp; Prices
             </h1>
             <p className="text-slate-300 text-sm leading-relaxed">
-              Live availability for ICU injectables, cold-chain biologics, and retail prescriptions
-              with batch numbers, expiry dates, and transparent PTR / PTC / MRP pricing.
+              Current availability for ICU injectables, cold-chain biologics, and daily
+              prescriptions with batch numbers, expiry dates, and clear PTR / PTC / MRP pricing.
             </p>
           </div>
 
@@ -270,10 +270,10 @@ export const MedicineDirectory: React.FC<MedicineDirectoryProps> = ({
         <section className="rounded-3xl bg-white border border-slate-200 p-6 sm:p-8 space-y-4">
           <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-blue-600">
             <ClipboardCheck className="w-4 h-4" />
-            Weekly Physical Audit Register
+            Weekly Stock Check Register
           </div>
           <h2 className="font-display text-2xl font-bold text-[#0F172A]">
-            UPFSDA Weekly Stock Update Log
+            Recent Stock Update Log
           </h2>
           <div className="grid md:grid-cols-3 gap-4">
             {weeklyAudits.map((audit) => (

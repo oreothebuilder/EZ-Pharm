@@ -73,8 +73,6 @@ export const HomePage: React.FC<HomePageProps> = ({
                 <div className="inline-flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-xs font-semibold text-blue-800">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                   <span>Open 24×7 • Sector 62, Noida</span>
-                  <span className="text-blue-400">•</span>
-                  <span>UPFSDA {licence.circularReference}</span>
                 </div>
 
                 <h1 className="font-display text-4xl sm:text-5xl font-extrabold text-[#0F172A] leading-[1.06]">
@@ -83,8 +81,8 @@ export const HomePage: React.FC<HomePageProps> = ({
                 </h1>
 
                 <p className="text-slate-600 text-base leading-relaxed max-w-xl">
-                  {pharmacy.shortDescription} Check real-time formulary stock, batch numbers,
-                  and open PTR, PTC, and MRP pricing before visiting our counter.
+                  {pharmacy.shortDescription} Check current stock status, batch numbers,
+                  and clear PTR, PTC, and MRP pricing before visiting our counter.
                 </p>
 
                 <div className="flex flex-wrap items-center gap-3">
@@ -93,7 +91,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                     onClick={() => onNavigateView('medicines')}
                     className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm cursor-pointer"
                   >
-                    <span>Explore Medicines &amp; PTR/PTC</span>
+                    <span>Explore Medicines &amp; Prices</span>
                     <ArrowRight className="w-4 h-4" />
                   </button>
                   <button
@@ -139,7 +137,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   2°C–8°C Cold-Chain Verified
                 </span>
                 <span className="px-3 py-1 rounded-full bg-blue-600 text-white font-mono-tabular font-semibold">
-                  Audited: {pharmacy.lastWeeklyUpdateDate}
+                  Updated: {pharmacy.lastWeeklyUpdateDate}
                 </span>
               </div>
               <div className="absolute bottom-5 left-5 right-5 text-white space-y-1">
@@ -225,7 +223,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <div className="flex items-center justify-between">
                 <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-emerald-700">
                   <CalendarCheck2 className="w-3.5 h-3.5" />
-                  Weekly Formulary Status
+                  Weekly Stock Status
                 </span>
                 <span className="text-[11px] font-mono-tabular text-slate-500">
                   {pharmacy.lastWeeklyUpdateDate}
@@ -252,7 +250,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 </div>
               </div>
               <div className="text-[11px] font-semibold text-blue-600">
-                Inspect Full {medicines.length}-SKU PTR/PTC Ledger →
+                Inspect Full {medicines.length}-SKU Price &amp; Stock List →
               </div>
             </button>
           </div>
@@ -293,10 +291,10 @@ export const HomePage: React.FC<HomePageProps> = ({
             <div className="space-y-2 max-w-2xl">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-semibold">
                 <QrCode className="w-3.5 h-3.5" />
-                UPFSDA Hospital &amp; Retail Pricing Transparency
+                Clear Hospital &amp; Retail Pricing
               </div>
               <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#0F172A]">
-                Live PTR, PTC &amp; MRP Formulary Explorer
+                Current PTR, PTC &amp; MRP Price Explorer
               </h2>
               <p className="text-sm text-slate-600">
                 Compare procurement cost (PTR), patient selling price (PTC), and MRP across

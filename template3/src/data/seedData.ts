@@ -8,12 +8,12 @@ export const SEED_DATABASE: PharmacyDatabase = {
     pharmacyType: 'Clinical Retail & Specialty Pharmacy',
     establishedYear: 2018,
     shortDescription:
-      'Next-generation UPFSDA-compliant clinical pharmacy in Sigra, Varanasi delivering batch-verified genuine medicines, precision cold-chain biologics, and live PTR/PTC/MRP pricing.',
+      'Trusted clinical and neighbourhood pharmacy in Sigra, Varanasi offering genuine batch-checked medicines, 2°C–8°C cold-chain biologics, live stock availability, and clear upfront pricing.',
     phone: '+91 542 240 8190',
     phoneHref: 'tel:+915422408190',
     whatsappNumber: '915422408190',
     email: 'care@kashivitalis.in',
-    publicPortalUrl: 'https://kashivitalis.in/upfsda-verify',
+    publicPortalUrl: 'https://kashivitalis.in/store',
     addressLine1: 'Shop 4 & 5, Meridian Healthcare Arcade',
     addressLine2: 'Rathyatra – Sigra Road, Near BHU Trauma Route',
     city: 'Varanasi',
@@ -31,13 +31,13 @@ export const SEED_DATABASE: PharmacyDatabase = {
     emergencyHoursNote: 'Critical care & insulin support on call until midnight',
     heroImageUrl: './images/hero-kashi-pharmacy.jpg',
     aboutIntro:
-      'Kashi Vitalis blends precision clinical pharmacy operations with full digital transparency—giving Varanasi families real-time clarity on stock, batch integrity, and PTR/PTC pricing.',
+      'Kashi Vitalis blends modern clinical pharmacy care with warm neighbourhood service—giving Varanasi families easy clarity on medicine stock, batch dates, and honest pricing.',
     aboutHistory:
-      'Founded in 2018 by Chief Pharmacist Dr. Raghavendra Pandey (M.Pharm), Kashi Vitalis has served over 50,000 patients across Purvanchal, specializing in chronic cardiac, oncology-supportive, and cold-chain endocrine care.',
+      'Founded in 2018 by Chief Pharmacist Dr. Raghavendra Pandey (M.Pharm), Kashi Vitalis has cared for over 50,000 patients across Purvanchal, specializing in chronic cardiac, oncology-supportive, and cold-chain endocrine care.',
     missionStatement:
-      'To deliver 100% authentic, distributor-verified medicines paired with transparent UPFSDA price disclosure and compassionate registered pharmacist guidance.',
+      'To deliver 100% genuine, distributor-sourced medicines paired with honest, upfront pricing and compassionate guidance from our registered pharmacists.',
     commitmentStatement:
-      'Zero unverified sourcing, strict Schedule H/H1 prescription validation, weekly audited physical-to-digital stock reconciliation, and uninterrupted 2°C–8°C cold-chain care.',
+      'Sourced strictly from authorized distributors, careful prescription checks for Schedule H/H1 medicines, weekly shelf-to-online stock updates, and uninterrupted 2°C–8°C cold-chain care.',
     lastWeeklyUpdateDate: '22 Dec 2026',
     stats: {
       yearsExperience: '8+',
@@ -49,18 +49,18 @@ export const SEED_DATABASE: PharmacyDatabase = {
       {
         id: 'srv-1',
         number: '01',
-        title: 'Digital Batch & Expiry Verification',
+        title: 'Batch & Expiry Checks',
         description:
-          'Every formulation published online carries its live batch number, expiry month, and weekly audit timestamp before you step into the store.',
-        tags: ['FEFO Audited', 'Batch ID'],
+          'Every medicine listed online shows its current batch number, expiry month, and weekly stock update date before you step into the store.',
+        tags: ['Fresh Stock', 'Batch ID'],
       },
       {
         id: 'srv-2',
         number: '02',
-        title: 'PTR, PTC & MRP Price Clarity',
+        title: 'Clear, Honest Pricing',
         description:
-          'Full compliance with UPFSDA Circular FSDA/OC/2026-27/3208 disclosing procurement price (PTR), patient price (PTC), and MRP cap.',
-        tags: ['UPFSDA', 'DPCO 2013'],
+          'See our counter price (PTC), printed MRP, and distributor rate (PTR) side by side so you always know what to expect before you visit.',
+        tags: ['Fair Pricing', 'All Taxes Incl.'],
       },
       {
         id: 'srv-3',
@@ -73,7 +73,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
       {
         id: 'srv-4',
         number: '04',
-        title: 'Pharmacist Rx Interaction Review',
+        title: 'Pharmacist Rx Review',
         description:
           'Registered UPPC pharmacists screen Schedule H & H1 prescriptions for dosing accuracy, duplicate molecules, and food-drug interactions.',
         tags: ['UPPC Verified', 'Rx Safety'],
@@ -85,7 +85,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
         tag: 'Flagship Dispensary',
         title: 'Backlit Clinical Shelving & Glass Counter',
         description:
-          'Climate-controlled dispensing floor maintaining <25°C ambient stability with QR verification kiosks at the billing desk.',
+          'Climate-controlled dispensing floor maintaining <25°C ambient stability with instant QR lookup at the billing desk.',
         imageUrl: './images/hero-kashi-pharmacy.jpg',
       },
       {
@@ -99,9 +99,9 @@ export const SEED_DATABASE: PharmacyDatabase = {
       {
         id: 'gal-3',
         tag: 'Inventory Precision',
-        title: 'Barcoded Weekly Stock Reconciliation',
+        title: 'Weekly Stock Updates',
         description:
-          'Every shelf is reconciled weekly against C&F purchase invoices and POS records for 100% digital accuracy.',
+          'Every shelf is checked weekly against purchase invoices and billing stock so online availability stays accurate.',
         imageUrl: './images/pharmacy-shelves.jpg',
       },
       {
@@ -125,10 +125,10 @@ export const SEED_DATABASE: PharmacyDatabase = {
       experienceYears: 12,
       shiftTiming: 'Mon – Sat • 8:30 AM – 7:00 PM',
       photoUrl: './images/pharmacist-vns-lead.jpg',
-      bio: 'Leads clinical prescription auditing, antimicrobial stewardship, and UPFSDA pricing compliance at Kashi Vitalis with over 12 years of hospital and retail pharmacology experience.',
+      bio: 'Leads clinical prescription care, safe antibiotic guidance, and quality standards at Kashi Vitalis with over 12 years of hospital and retail pharmacology experience.',
       specialties: [
         'Clinical Pharmacology',
-        'Schedule H/H1 Auditing',
+        'Prescription Review',
         'Cardiac & Renal Counselling',
       ],
       isLead: true,
@@ -143,9 +143,9 @@ export const SEED_DATABASE: PharmacyDatabase = {
       experienceYears: 5,
       shiftTiming: 'Mon – Sun • 1:00 PM – 11:00 PM',
       photoUrl: './images/pharmacist-associate.jpg',
-      bio: 'Manages weekly stock reconciliation, insulin pen demonstrations, and evening counter verification for chronic care patients.',
+      bio: 'Manages weekly stock updates, insulin pen demonstrations, and evening counter support for chronic care patients.',
       specialties: [
-        'Weekly Stock Audits',
+        'Weekly Stock Checks',
         'Diabetes & Insulin Care',
         'Cold-Chain Logistics',
       ],
@@ -157,7 +157,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
     drugLicenceForm21: 'UP/VNS/21/2026-7105',
     hospitalDispensingPermit: 'UP/VNS/SP/2026-1402',
     licenceHolderName: 'Kashi Vitalis MedTech Pvt. Ltd. (Dir: Dr. Raghavendra Pandey)',
-    issuingAuthority: 'Assistant Commissioner (Drugs), Varanasi Division — UPFSDA',
+    issuingAuthority: 'Assistant Commissioner (Drugs), Varanasi Division',
     circularReference: 'FSDA/OC/2026-27/3208',
     implementationDate: '1 November 2026',
     validFrom: '15 May 2024',
@@ -174,10 +174,10 @@ export const SEED_DATABASE: PharmacyDatabase = {
         title: 'Retail Drug Licence — Form 20 (General Allopathic)',
         category: 'Drug Licence',
         referenceNumber: 'UP/VNS/20/2026-7104',
-        issuingAuthority: 'Drug Licensing Authority, Varanasi Division (UPFSDA)',
+        issuingAuthority: 'Drug Licensing Authority, Varanasi Division',
         validUpto: '14 May 2029',
         description:
-          'Authorizes retail stocking and dispensing of non-biological allopathic formulations at the licensed Varanasi premises.',
+          'Authorizes retail stocking and dispensing of non-biological allopathic formulations at our Varanasi premises.',
         uploadedAt: '05 Nov 2026',
       },
       {
@@ -185,7 +185,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
         title: 'Retail Drug Licence — Form 21 (Schedule C & C1)',
         category: 'Drug Licence',
         referenceNumber: 'UP/VNS/21/2026-7105',
-        issuingAuthority: 'Drug Licensing Authority, Varanasi Division (UPFSDA)',
+        issuingAuthority: 'Drug Licensing Authority, Varanasi Division',
         validUpto: '14 May 2029',
         description:
           'Authorizes temperature-controlled stocking and dispensing of biologicals, insulins, sera, and sterile injectables.',
@@ -199,18 +199,18 @@ export const SEED_DATABASE: PharmacyDatabase = {
         issuingAuthority: 'Uttar Pradesh Pharmacy Council, Lucknow',
         validUpto: '31 Dec 2028',
         description:
-          'Statutory registration of Chief Pharmacist Dr. Raghavendra Pandey appointed full-time at Kashi Vitalis Pharmacy.',
+          'Registration certificate of Chief Pharmacist Dr. Raghavendra Pandey practicing full-time at Kashi Vitalis Pharmacy.',
         uploadedAt: '06 Nov 2026',
       },
       {
         id: 'doc-4',
-        title: 'UPFSDA Transparency & QR Compliance Attestation',
+        title: 'Store Quality & Counter QR Record',
         category: 'Premises & SOP',
-        referenceNumber: 'FSDA/OC/2026-27/3208',
-        issuingAuthority: 'Kashi Vitalis Regulatory Compliance Desk',
-        validUpto: 'Weekly Audited',
+        referenceNumber: 'KV/VNS/QC/2026-27',
+        issuingAuthority: 'Kashi Vitalis Pharmacy Quality Desk',
+        validUpto: 'Updated Weekly',
         description:
-          'Public compliance record certifying weekly stock updates, counter QR access, and PTR/PTC/MRP disclosure aligned with DPCO 2013.',
+          'Store record covering weekly shelf-to-online stock checks, counter QR lookup access, and up-to-date pricing for every medicine listed.',
         uploadedAt: '22 Dec 2026',
       },
       {
@@ -221,7 +221,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
         issuingAuthority: 'FSSAI Uttar Pradesh & GST Council',
         validUpto: '30 Sep 2028',
         description:
-          'Active statutory registration for clinical nutritional supplements and GST tax-compliant pharmacy billing.',
+          'Active registration for clinical nutritional supplements and GST pharmacy billing.',
         uploadedAt: '08 Nov 2026',
       },
     ],
@@ -234,7 +234,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
       regNo: 'UPPC/2014/38910',
       totalSkusChecked: 14,
       discrepanciesResolved: '0 mismatches (1 low-stock alert flagged)',
-      notes: 'Full shelf reconciliation, cold-chain thermal log verification, and PTR/PTC price parity check completed.',
+      notes: 'Full shelf check, cold-chain temperature log review, and counter pricing check completed.',
     },
     {
       id: 'aud-2',
@@ -243,7 +243,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
       regNo: 'UPPC/2021/68421',
       totalSkusChecked: 14,
       discrepanciesResolved: '2 batch lots updated on arrival',
-      notes: 'Updated batch codes for Telmisartan and Dapagliflozin lots from authorized Varanasi C&F distributor.',
+      notes: 'Updated batch codes for Telmisartan and Dapagliflozin lots from authorized Varanasi distributor.',
     },
     {
       id: 'aud-3',
@@ -252,7 +252,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
       regNo: 'UPPC/2014/38910',
       totalSkusChecked: 14,
       discrepanciesResolved: '0 mismatches',
-      notes: 'Schedule H1 digital register reconciled against physical stock count.',
+      notes: 'Schedule H1 register matched against physical shelf count.',
     },
   ],
   medicines: [

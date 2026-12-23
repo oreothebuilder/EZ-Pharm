@@ -3,20 +3,20 @@ import { ChevronDown, HelpCircle } from 'lucide-react';
 
 const FAQS = [
   {
-    q: 'Why does Gomti MedCare display PTR, PTC, and MRP on every medicine?',
-    a: 'Under UPFSDA Circular FSDA/OC/2026-27/3208 (effective 1 November 2026), retail and hospital-attached pharmacies publish transparent operational details and procurement-to-patient pricing (PTR and PTC) alongside printed MRP so patients have full visibility before billing.',
+    q: 'How do I know if my medicine is currently in stock?',
+    a: 'You can search our online medicine directory by brand name, generic salt, or category, or call or WhatsApp our counter desk. Stock availability, batch numbers, and expiry dates are updated weekly.',
   },
   {
-    q: 'Does PTR minus PTC represent the pharmacy’s net profit?',
-    a: 'No. PTR (Price to Retail) is the purchase price from the distributor, and PTC (Price to Consumer) is the selling price. The difference covers cold-chain refrigeration, qualified pharmacist salaries, GST/compliance costs, premises maintenance, and expiry write-offs.',
+    q: 'What do PTR, PTC, and MRP mean on a medicine card?',
+    a: 'MRP is the maximum retail price printed on the pack, PTC is our patient billing price at the counter, and PTR is the wholesale procurement rate from our distributor. The difference between PTR and PTC covers cold-chain refrigeration, qualified pharmacists, store operations, and applicable taxes.',
   },
   {
-    q: 'Can I buy Schedule H or Schedule H1 medicines online from this website?',
-    a: 'No. In compliance with Indian Drugs & Cosmetics Rules, this website functions strictly as a public availability, regulatory licence, and price transparency directory. Prescription medicines are dispensed only at our counter after a registered pharmacist verifies your valid prescription.',
+    q: 'Can I buy Schedule H or Schedule H1 medicines online here?',
+    a: 'No. Prescription medicines are dispensed in person at our Gomti Nagar counter only after one of our registered pharmacists verifies a valid doctor’s prescription.',
   },
   {
-    q: 'How often is the medicine stock and batch list updated?',
-    a: 'Physical inventory, batch numbers, and expiry dates are reconciled against our billing system every Sunday and published in the Weekly Stock Audit Log.',
+    q: 'How often are stock counts and expiry dates checked?',
+    a: 'Our pharmacists check physical shelves, batch numbers, and expiry dates every Sunday against our billing records and post the latest update date in our Stock Update History.',
   },
 ];
 
@@ -30,14 +30,14 @@ export const ReviewsAndFaq: React.FC = () => {
           <div className="lg:col-span-5 space-y-4">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold">
               <HelpCircle className="w-3.5 h-3.5" />
-              Patient &amp; Regulatory FAQ
+              Patient FAQ
             </div>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#0F2922] leading-tight">
-              Understanding UPFSDA Transparency &amp; Dispensing
+              Helpful Answers Before You Visit
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Clear answers on how we verify prescriptions, reconcile weekly inventory, and publish
-              procurement (PTR) and consumer (PTC) pricing for patients in Lucknow.
+              Quick details on checking medicine availability, understanding our pricing labels,
+              cold-chain care, and prescription pickup at Gomti MedCare.
             </p>
           </div>
 

@@ -68,7 +68,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ pharmacy, onNavigateView }
                 Critical Care &amp; Retail Capabilities
               </h2>
               <p className="text-sm text-slate-600 mt-1">
-                Round-the-clock emergency dispensing, biologics cold-chain, and UPFSDA pricing.
+                Round-the-clock emergency dispensing, 2°C–8°C biologics cold-chain, and clear pricing.
               </p>
             </div>
             <button

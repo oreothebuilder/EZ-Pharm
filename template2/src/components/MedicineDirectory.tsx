@@ -90,23 +90,23 @@ export const MedicineDirectory: React.FC<MedicineDirectoryProps> = ({
           <div className="space-y-2 max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-200 text-xs font-semibold">
               <CalendarCheck2 className="w-3.5 h-3.5" />
-              Weekly Stock Reconciled: {lastWeeklyUpdateDate}
+              Stock Updated: {lastWeeklyUpdateDate}
             </div>
             <h1 className="font-display text-3xl sm:text-4xl font-extrabold">
-              Medicine Stock, Batch &amp; PTR/PTC Directory
+              Available Medicine Stock Directory
             </h1>
             <p className="text-emerald-100/80 text-sm leading-relaxed">
-              Search live availability by medicine name, brand, generic composition, or batch
-              number—with full procurement (PTR), patient (PTC), and MRP pricing visibility.
+              Check current counter availability by medicine name, brand, generic composition, or
+              batch number—along with clear MRP, PTR, and PTC pricing details.
             </p>
           </div>
 
           <div className="rounded-2xl bg-amber-400/15 border border-amber-300/30 p-4 max-w-md text-xs text-amber-100 flex items-start gap-2.5">
             <ShieldAlert className="w-4 h-4 text-amber-300 shrink-0 mt-0.5" />
             <div>
-              <strong className="text-white">Information &amp; Availability Only:</strong>{' '}
-              Schedule H / H1 prescription medicines cannot be bought online. Dispensing takes
-              place solely at our counter upon valid RMP prescription verification.
+              <strong className="text-white">In-Store Dispensing Only:</strong> Prescription
+              (Schedule H / H1) medicines cannot be purchased online. Please bring a valid
+              doctor&apos;s prescription to our counter for pharmacist verification.
             </div>
           </div>
         </div>
@@ -383,20 +383,20 @@ export const MedicineDirectory: React.FC<MedicineDirectoryProps> = ({
           </div>
         )}
 
-        {/* Weekly Stock Audit Trail */}
+        {/* Weekly Stock Check Log */}
         <section className="rounded-3xl bg-white border border-emerald-950/10 p-6 sm:p-8 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
               <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700">
                 <ClipboardCheck className="w-4 h-4" />
-                Weekly Physical Reconciliation Log
+                Weekly Shelf Check Log
               </div>
               <h2 className="font-display text-xl sm:text-2xl font-bold text-[#0F2922] mt-1">
-                UPFSDA Weekly Stock Update Register
+                Weekly Stock Update History
               </h2>
             </div>
             <span className="text-xs text-slate-500">
-              Reconciled weekly against supplier invoices &amp; billing software
+              Checked every week against fresh supplier invoices and counter stock
             </span>
           </div>
 
@@ -411,7 +411,7 @@ export const MedicineDirectory: React.FC<MedicineDirectoryProps> = ({
                     {audit.auditDate}
                   </span>
                   <span className="text-[11px] font-mono-tabular text-slate-500">
-                    {audit.totalSkusChecked} SKUs Verified
+                    {audit.totalSkusChecked} Items Checked
                   </span>
                 </div>
                 <div className="text-xs font-semibold text-[#0F2922]">

@@ -51,14 +51,14 @@ export const Footer: React.FC<FooterProps> = ({
             </p>
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-emerald-950/90 border border-emerald-800 text-xs text-emerald-200">
               <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span>UPFSDA Circular {licence.circularReference} Compliant</span>
+              <span>Licensed Pharmacy • Est. {pharmacy.establishedYear}</span>
             </div>
           </div>
 
           {/* Navigation */}
           <div className="lg:col-span-2 space-y-3">
             <h3 className="text-xs font-bold uppercase tracking-wider text-emerald-400">
-              Directory Links
+              Explore
             </h3>
             <ul className="space-y-2 text-sm text-emerald-100/80">
               {(
@@ -84,10 +84,10 @@ export const Footer: React.FC<FooterProps> = ({
             </ul>
           </div>
 
-          {/* Regulatory & Pharmacist */}
+          {/* Licence & Pharmacist */}
           <div className="lg:col-span-3 space-y-3">
             <h3 className="text-xs font-bold uppercase tracking-wider text-emerald-400">
-              Statutory Disclosures
+              Licence &amp; Pharmacist Details
             </h3>
             <div className="space-y-2.5 text-xs text-emerald-100/80">
               <div className="p-3 rounded-xl bg-white/5 border border-white/10 space-y-1">
@@ -149,8 +149,8 @@ export const Footer: React.FC<FooterProps> = ({
 
         <div className="mt-12 pt-6 border-t border-emerald-900/70 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-emerald-200/70">
           <div>
-            © {new Date().getFullYear()} {pharmacy.name}. Public Medicine Availability &amp;
-            Pricing Transparency Directory.
+            © {new Date().getFullYear()} {pharmacy.name}. Genuine Medicines &amp; Caring Pharmacy
+            Services.
           </div>
           <div className="flex items-center gap-5">
             <button
@@ -177,7 +177,7 @@ export const Footer: React.FC<FooterProps> = ({
           <div className="bg-white text-[#0F2922] rounded-2xl max-w-lg w-full p-6 shadow-2xl border border-emerald-950/15">
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <h3 className="font-display font-bold text-lg">
-                {policyModal === 'privacy' ? 'Privacy Policy' : 'Terms & Regulatory Conditions'}
+                {policyModal === 'privacy' ? 'Privacy Policy' : 'Terms & Store Conditions'}
               </h3>
               <button
                 type="button"
@@ -191,28 +191,28 @@ export const Footer: React.FC<FooterProps> = ({
               {policyModal === 'privacy' ? (
                 <>
                   <p>
-                    {pharmacy.name} operates this public portal strictly as a regulatory
-                    transparency and medicine availability directory in line with UPFSDA directions
-                    ({licence.circularReference}).
+                    {pharmacy.name} provides this website to help patients and families check
+                    medicine availability, opening hours, store licences, and pharmacist details
+                    before visiting our counter.
                   </p>
                   <p>
                     Enquiry details submitted via the Contact page are used solely to respond to
                     your medicine availability or pharmacist counselling request. No online payment
-                    or prescription checkout data is collected on this portal.
+                    or prescription checkout data is collected on this website.
                   </p>
                 </>
               ) : (
                 <>
                   <p>
-                    All Schedule H and Schedule H1 medicines listed in the inventory directory are
-                    dispensed strictly at the licensed premises against a valid prescription issued
+                    All Schedule H and Schedule H1 medicines listed in the stock directory are
+                    dispensed strictly at the pharmacy counter against a valid prescription issued
                     by a Registered Medical Practitioner (RMP).
                   </p>
                   <p>
-                    PTR (Price to Retail), PTC (Price to Consumer), and MRP figures are updated
-                    weekly alongside physical stock reconciliation. Difference between PTR and PTC
-                    reflects procurement cost vs patient billing price prior to operational costs
-                    and applicable taxes.
+                    Medicine stock, batch numbers, and prices (PTR, PTC, and MRP) are updated
+                    weekly during our shelf check. The difference between procurement cost (PTR) and
+                    patient billing price (PTC) covers cold-chain refrigeration, qualified
+                    pharmacists, store operations, and applicable taxes.
                   </p>
                 </>
               )}

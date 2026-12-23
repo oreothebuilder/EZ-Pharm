@@ -731,24 +731,24 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
           </div>
         )}
 
-        {/* TAB 4: LICENCE & REGULATORY DOCUMENTS */}
+        {/* TAB 4: LICENCE & PHARMACY DOCUMENTS */}
         {activeTab === 'licence' && (
           <form
             onSubmit={(e) => {
               e.preventDefault();
               onUpdateLicence(licForm);
-              showToast('Licence & regulatory details updated.');
+              showToast('Licence & pharmacy document details updated.');
             }}
             className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6"
           >
             <div className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-4">
               <div>
                 <h2 className="font-display text-xl font-bold text-[#0A2540]">
-                  Drug Licence &amp; Regulatory Documents
+                  Drug Licence &amp; Pharmacy Documents
                 </h2>
                 <p className="text-xs text-slate-500">
-                  Update Form 20/21 numbers and upload scanned licence PDF or image for public
-                  verification.
+                  Update Form 20/21 numbers and upload scanned licence PDF or image copies to share
+                  with your customers.
                 </p>
               </div>
               <button
@@ -851,7 +851,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
 
               <div className="sm:col-span-2 p-4 rounded-2xl bg-[#F5F9FC] border border-slate-200 space-y-3">
                 <div className="text-xs font-bold text-[#0A2540]">
-                  Manage Submitted Regulatory Documents (Publicly shown on Licences &amp; Docs page)
+                  Manage Pharmacy Documents (Shown on Licences &amp; Docs page)
                 </div>
                 <div className="space-y-2.5">
                   {licForm.documents.map((doc) => (

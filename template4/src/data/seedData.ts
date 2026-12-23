@@ -8,12 +8,12 @@ export const SEED_DATABASE: PharmacyDatabase = {
     pharmacyType: 'Heritage Community Retail Pharmacy',
     establishedYear: 1998,
     shortDescription:
-      'Trusted since 1998 in Civil Lines, Prayagraj—providing 100% genuine medicines, registered pharmacist counselling, and transparent UPFSDA weekly stock & PTR/PTC disclosures.',
+      'Trusted since 1998 in Civil Lines, Prayagraj—providing 100% genuine medicines, personal registered pharmacist care, and regularly updated stock & pricing for your family.',
     phone: '+91 532 242 6610',
     phoneHref: 'tel:+915322426610',
     whatsappNumber: '915322426610',
     email: 'desk@prayagsangammedical.in',
-    publicPortalUrl: 'https://prayagsangammedical.in/upfsda',
+    publicPortalUrl: 'https://prayagsangammedical.in',
     addressLine1: '18-B, Mahatma Gandhi Marg',
     addressLine2: 'Near Subhash Chowk, Civil Lines',
     city: 'Prayagraj',
@@ -33,11 +33,11 @@ export const SEED_DATABASE: PharmacyDatabase = {
     aboutIntro:
       'For nearly three decades, families across Civil Lines, Ashok Nagar, and Georgetown have relied on Prayag Sangam Medical for authentic prescriptions and honest counsel.',
     aboutHistory:
-      'Established in 1998 by Senior Pharmacist Shailendra Nath Dwivedi, our family-run medical store has served over 85,000 prescriptions across Prayagraj. Today, we pair our legacy of personal care with modern digital batch tracking and full UPFSDA compliance.',
+      'Established in 1998 by Senior Pharmacist Shailendra Nath Dwivedi, our family-run medical store has served over 85,000 prescriptions across Prayagraj. Today, we pair our legacy of personal care with modern digital batch tracking and clear, honest pricing.',
     missionStatement:
-      'To uphold patient safety through authentic stockist sourcing, rigorous Schedule H/H1 verification, and clear public transparency in pricing and licensing.',
+      'To care for every Prayagraj family with genuine medicines sourced from authorized stockists, thoughtful pharmacist guidance, and honest everyday pricing.',
     commitmentStatement:
-      'Zero counterfeit tolerance, transparent PTR/PTC/MRP records, weekly stock verification, and dedicated 2°C–8°C insulin storage.',
+      'Zero counterfeit tolerance, open PTR/PTC/MRP pricing, weekly shelf freshness checks, and dedicated 2°C–8°C insulin storage.',
     lastWeeklyUpdateDate: '20 Dec 2026',
     stats: {
       yearsExperience: '28+',
@@ -57,10 +57,10 @@ export const SEED_DATABASE: PharmacyDatabase = {
       {
         id: 'srv-2',
         number: '02',
-        title: 'Weekly Audited A–Z Inventory',
+        title: 'Weekly Updated A–Z Stock List',
         description:
-          'Physical shelf counts, batch numbers, and expiry windows are reconciled every Sunday and published openly.',
-        tags: ['UPFSDA', 'Batch ID'],
+          'Shelf quantities, batch numbers, and expiry dates are checked every Sunday so families can confirm availability before visiting.',
+        tags: ['Fresh Stock', 'Batch ID'],
       },
       {
         id: 'srv-3',
@@ -109,7 +109,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
         tag: 'Shelf Architecture',
         title: 'Batch-Tagged FEFO Medicine Racks',
         description:
-          'Alphabetically indexed and batch-tracked shelving for quick counter retrieval and weekly audit checks.',
+          'Alphabetically indexed and batch-tracked shelving for quick counter retrieval and weekly freshness checks.',
         imageUrl: './images/pharmacy-shelves.jpg',
       },
     ],
@@ -125,7 +125,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
       experienceYears: 28,
       shiftTiming: 'Mon – Sat • 8:30 AM – 2:30 PM & 5:30 PM – 9:30 PM',
       photoUrl: './images/pharmacist-lead.jpg',
-      bio: 'Founder of Prayag Sangam Medical with 28 years of community pharmacy leadership, specializing in chronic diabetes, cardiac regimens, and Schedule H/H1 compliance.',
+      bio: 'Founder of Prayag Sangam Medical with 28 years of community pharmacy care, specializing in chronic diabetes, cardiac regimens, and safe prescription review.',
       specialties: [
         'Chronic Therapy Counselling',
         'Schedule H/H1 Verification',
@@ -145,7 +145,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
       photoUrl: './images/pharmacist-associate.jpg',
       bio: 'Oversees weekly stock reconciliation, pediatric dosing verification, and cold-chain insulin storage logs.',
       specialties: [
-        'Weekly Stock Audits',
+        'Weekly Stock Checks',
         'Pediatric & Maternal Care',
         '2°C–8°C Cold-Chain',
       ],
@@ -157,8 +157,8 @@ export const SEED_DATABASE: PharmacyDatabase = {
     drugLicenceForm21: 'UP/PRJ/21/2026-1941',
     hospitalDispensingPermit: 'UP/PRJ/RET/2026-0412',
     licenceHolderName: 'Prayag Sangam Medical Enterprises (Prop: Shailendra Nath Dwivedi)',
-    issuingAuthority: 'Assistant Commissioner (Drugs), Prayagraj Division — UPFSDA',
-    circularReference: 'FSDA/OC/2026-27/3208',
+    issuingAuthority: 'Assistant Commissioner (Drugs), Prayagraj Division',
+    circularReference: '',
     implementationDate: '1 November 2026',
     validFrom: '01 Jan 2024',
     validUpto: '31 Dec 2028',
@@ -204,13 +204,13 @@ export const SEED_DATABASE: PharmacyDatabase = {
       },
       {
         id: 'doc-4',
-        title: 'UPFSDA Public Disclosure & Weekly Audit SOP',
+        title: 'Store Quality & Weekly Stock Check Policy',
         category: 'Premises & SOP',
-        referenceNumber: 'FSDA/OC/2026-27/3208',
-        issuingAuthority: 'Prayag Sangam Medical Compliance Desk',
+        referenceNumber: 'PSMS/SOP/2026-01',
+        issuingAuthority: 'Prayag Sangam Medical Store',
         validUpto: 'Weekly Updated',
         description:
-          'Standard operating procedure for weekly inventory reconciliation, counter QR display, and DPCO 2013 price compliance.',
+          'Our internal process for weekly shelf reconciliation, fresh expiry checks, counter QR access, and honest MRP/PTR/PTC pricing.',
         uploadedAt: '20 Dec 2026',
       },
       {
@@ -221,7 +221,7 @@ export const SEED_DATABASE: PharmacyDatabase = {
         issuingAuthority: 'FSSAI Uttar Pradesh & GST Council',
         validUpto: '31 Jul 2028',
         description:
-          'Valid registration for infant nutrition, dietary supplements, and tax-compliant pharmacy billing.',
+          'Valid registration for infant nutrition, dietary supplements, and GST-billed pharmacy orders.',
         uploadedAt: '05 Nov 2026',
       },
     ],

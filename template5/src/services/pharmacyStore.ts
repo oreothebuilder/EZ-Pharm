@@ -9,7 +9,7 @@ import {
   WeeklyAuditLogItem,
 } from '../types/pharmacy';
 
-const STORAGE_KEY = 'yamuna_critical_template5_db_v1';
+const STORAGE_KEY = 'yamuna_critical_template5_db_v2';
 
 export function loadDatabase(): PharmacyDatabase {
   try {

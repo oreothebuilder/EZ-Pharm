@@ -185,7 +185,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
               Pharmacy Owner Admin Console
             </h1>
             <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-              Manage medicine stock, PTR/PTC pricing, weekly UPFSDA audits, pharmacist photos,
+              Manage medicine stock, pricing, weekly stock updates, pharmacist photos,
               and licence documents.
             </p>
           </div>
@@ -241,7 +241,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
         <div className="rounded-3xl bg-[#0F2922] text-white p-5 sm:p-6 flex flex-wrap items-center justify-between gap-4">
           <div>
             <div className="text-[11px] font-bold uppercase tracking-wider text-emerald-300">
-              UPFSDA Compliance &amp; Inventory Manager
+              Store Inventory &amp; Details Manager
             </div>
             <h1 className="font-display text-xl sm:text-2xl font-bold mt-0.5">
               {db.pharmacy.name} — Owner Dashboard
@@ -259,7 +259,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
               type="button"
               onClick={() => {
                 onResetDatabase();
-                flashToast('Reset to default UPFSDA seed data');
+                flashToast('Reset to default pharmacy data');
               }}
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/10 hover:bg-white/20 text-xs font-semibold cursor-pointer"
             >
@@ -281,7 +281,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
         <div className="flex flex-wrap gap-2">
           {(
             [
-              ['medicines', 'Medicines & Weekly Audit', Pill],
+              ['medicines', 'Medicines & Weekly Updates', Pill],
               ['pharmacists', 'Pharmacists & Photos', UserCheck],
               ['licence', 'Licences & Documents', FileCheck2],
               ['profile', 'Pharmacy Info & QR URL', Building2],
@@ -312,14 +312,14 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
               <div className="space-y-1 flex-1">
                 <div className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700">
                   <CalendarCheck2 className="w-4 h-4" />
-                  Weekly UPFSDA Stock Update Stamp (Last: {db.pharmacy.lastWeeklyUpdateDate})
+                  Weekly Stock Update Stamp (Last: {db.pharmacy.lastWeeklyUpdateDate})
                 </div>
                 <input
                   type="text"
                   value={auditNote}
                   onChange={(e) => setAuditNote(e.target.value)}
                   className="w-full px-3.5 py-2 rounded-xl bg-[#F1F6F4] border border-emerald-950/10 text-xs"
-                  placeholder="Enter weekly reconciliation notes..."
+                  placeholder="Enter weekly stock check notes..."
                 />
               </div>
               <button
@@ -336,15 +336,15 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     verifiedBy: lead?.fullName ?? db.licence.registeredPharmacistName,
                     regNo: lead?.registrationNumber ?? db.licence.registeredPharmacistRegNo,
                     totalSkusChecked: db.medicines.length,
-                    discrepanciesResolved: 'All SKUs verified via Admin Console',
+                    discrepanciesResolved: 'All items checked via Admin Console',
                     notes: auditNote,
                   });
-                  flashToast(`Weekly audit stamped for ${today}`);
+                  flashToast(`Weekly stock check saved for ${today}`);
                 }}
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer shrink-0"
               >
                 <ClipboardCheck className="w-4 h-4" />
-                Stamp Weekly Audit Today
+                Save Weekly Stock Check
               </button>
             </div>
 
@@ -789,7 +789,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
               className="lg:col-span-6 rounded-3xl bg-white border border-emerald-950/10 p-6 space-y-4"
             >
               <h2 className="font-display font-bold text-lg text-[#0F2922]">
-                Statutory Drug Licence Fields
+                Drug Licence &amp; Store Details
               </h2>
               <div className="space-y-3 text-xs">
                 <div>
@@ -848,7 +848,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
 
             <div className="lg:col-span-6 rounded-3xl bg-white border border-emerald-950/10 p-6 space-y-4">
               <h2 className="font-display font-bold text-lg text-[#0F2922]">
-                Upload New Compliance Document
+                Upload New Licence or Certificate
               </h2>
               <form
                 onSubmit={(e) => {
@@ -877,7 +877,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   setNewDocRef('');
                   setNewDocFileUrl('');
                   setNewDocFileName('');
-                  flashToast('Regulatory document added');
+                  flashToast('Document added successfully');
                 }}
                 className="space-y-3 text-xs"
               >

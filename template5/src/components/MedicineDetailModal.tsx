@@ -117,10 +117,10 @@ export const MedicineDetailModal: React.FC<MedicineDetailModalProps> = ({
           <div className="rounded-2xl border border-blue-200 bg-blue-50/50 p-4 sm:p-5 space-y-3">
             <div className="flex justify-between text-xs">
               <span className="font-bold uppercase tracking-wider text-blue-900">
-                UPFSDA Price Transparency (PTR / PTC / MRP)
+                Price Breakdown (PTR / PTC / MRP)
               </span>
               <span className="font-mono-tabular text-slate-500">
-                Audited {medicine.lastUpdated}
+                Updated {medicine.lastUpdated}
               </span>
             </div>
 

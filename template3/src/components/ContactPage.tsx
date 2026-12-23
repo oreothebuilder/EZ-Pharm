@@ -22,7 +22,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ pharmacy, onSubmitEnqu
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [email, setEmail] = useState('');
-  const [subject, setSubject] = useState('Medicine Availability & PTR/PTC Check');
+  const [subject, setSubject] = useState('Medicine Availability & Pricing');
   const [message, setMessage] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
@@ -49,14 +49,14 @@ export const ContactPage: React.FC<ContactPageProps> = ({ pharmacy, onSubmitEnqu
         <div className="rounded-3xl bg-gradient-to-br from-[#0B1120] via-slate-900 to-indigo-950 text-white p-6 sm:p-10 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div className="max-w-2xl space-y-2">
             <div className="text-xs font-bold uppercase tracking-wider text-cyan-300">
-              Varanasi Clinical Desk
+              Sigra, Varanasi • Here to Help
             </div>
             <h1 className="font-display text-3xl sm:text-5xl font-bold">
               Contact {pharmacy.shortName}
             </h1>
             <p className="text-slate-300 text-sm sm:text-base">
-              Call or WhatsApp our registered pharmacists for stock availability, cold-chain
-              pickup, or directions.
+              Call or WhatsApp our pharmacists for medicine availability, cold-chain pickup, or
+              directions to the store.
             </p>
           </div>
 
@@ -91,7 +91,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ pharmacy, onSubmitEnqu
                 <MapPin className="w-5 h-5 text-indigo-600 shrink-0 mt-0.5" />
                 <div>
                   <div className="font-display font-bold text-base text-[#0B1120]">
-                    Licensed Address
+                    Store Address
                   </div>
                   <p className="text-sm text-slate-600 mt-1">
                     {pharmacy.addressLine1}
@@ -162,10 +162,10 @@ export const ContactPage: React.FC<ContactPageProps> = ({ pharmacy, onSubmitEnqu
           <div className="lg:col-span-6">
             <div className="rounded-3xl bg-white border border-slate-200 p-6 sm:p-8 shadow-sm">
               <h2 className="font-display text-2xl font-bold text-[#0B1120]">
-                General Enquiry Form
+                Send Us a Message
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 mt-1">
-                Verify stock availability or request pharmacist counselling prior to visiting.
+                Ask about medicine stock, cold-chain pickup, or pharmacist advice before you visit.
               </p>
 
               {submitted && (
@@ -227,10 +227,10 @@ export const ContactPage: React.FC<ContactPageProps> = ({ pharmacy, onSubmitEnqu
                       onChange={(e) => setSubject(e.target.value)}
                       className="w-full px-4 py-2.5 rounded-xl bg-slate-100 border border-slate-200 text-sm focus:bg-white focus:border-indigo-500 focus:outline-none"
                     >
-                      <option>Medicine Availability &amp; PTR/PTC Check</option>
+                      <option>Medicine Availability &amp; Pricing</option>
                       <option>2°C–8°C Cold-Chain Insulin Pickup</option>
-                      <option>Pharmacist Counselling</option>
-                      <option>Regulatory / Licence Query</option>
+                      <option>Pharmacist Guidance</option>
+                      <option>Licence &amp; Store Details</option>
                     </select>
                   </div>
                 </div>

@@ -56,7 +56,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ pharmacy, onSubmitEnqu
             </h1>
             <p className="text-emerald-100/80 text-sm sm:text-base">
               Reach our registered pharmacists for medicine availability confirmation, cold-chain
-              pickup preparation, or regulatory verification.
+              pickup preparation, or store licence questions.
             </p>
           </div>
 
@@ -231,7 +231,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ pharmacy, onSubmitEnqu
                       <option>Medicine Availability &amp; PTR/PTC Check</option>
                       <option>2°C–8°C Cold-Chain Insulin / Injection</option>
                       <option>Pharmacist Counselling Request</option>
-                      <option>Licence / Regulatory Verification</option>
+                      <option>Licence &amp; Store Information</option>
                     </select>
                   </div>
                 </div>

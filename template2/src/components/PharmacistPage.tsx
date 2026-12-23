@@ -28,7 +28,7 @@ export const PharmacistPage: React.FC<PharmacistPageProps> = ({
             <p className="text-emerald-100/80 text-sm sm:text-base leading-relaxed">
               Every prescription at Gomti MedCare is reviewed, dispensed, and counselled by
               full-time registered pharmacists whose UPPC registration credentials and duty shifts
-              are published transparently below.
+              are listed below so you always know who is caring for your prescription.
             </p>
           </div>
 

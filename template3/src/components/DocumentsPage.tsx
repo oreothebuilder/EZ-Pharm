@@ -78,7 +78,7 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
 </head>
 <body>
 <h2>${doc.title}</h2>
-<p><strong>${pharmacy.name}</strong> • UPFSDA Circular ${licence.circularReference}</p>
+<p><strong>${pharmacy.name}</strong> • Sigra, ${pharmacy.city}</p>
 <table>
 <tr><td><strong>Category</strong></td><td>${doc.category}</td></tr>
 <tr><td><strong>Reference No.</strong></td><td>${doc.referenceNumber}</td></tr>
@@ -105,14 +105,14 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
           <div className="max-w-2xl space-y-3">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-200 text-xs font-semibold">
               <ShieldCheck className="w-3.5 h-3.5" />
-              UPFSDA Regulatory &amp; QR Disclosure
+              Licences &amp; Store Details
             </div>
             <h1 className="font-display text-3xl sm:text-5xl font-bold">
-              Licences &amp; Counter QR Vault
+              Licences &amp; Counter Details
             </h1>
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-              Verified Form 20 &amp; 21 drug licences, appointed pharmacist registration, premises
-              details, and scannable counter QR placard.
+              Our active Form 20 &amp; 21 drug licences, registered pharmacist credentials, Sigra
+              premises address, and printable counter QR code.
             </p>
           </div>
 
@@ -130,7 +130,7 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
           <div className="lg:col-span-7 rounded-3xl bg-white border border-slate-200 p-6 sm:p-8 space-y-5 no-print">
             <div className="flex items-center justify-between">
               <h2 className="font-display text-xl sm:text-2xl font-bold text-[#0B1120]">
-                Statutory Licence Details
+                Pharmacy Licence Details
               </h2>
               <span className="px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-bold">
                 Active
@@ -194,7 +194,7 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
                     Counter QR Placard
                   </div>
                   <h3 className="font-display text-xl font-bold text-[#0B1120]">
-                    Scan for Live Stock &amp; PTR/PTC
+                    Scan for Live Stock &amp; Store Info
                   </h3>
                   <div
                     ref={qrRef}
@@ -234,7 +234,7 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
         <section className="space-y-5 no-print">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <h2 className="font-display text-2xl font-bold text-[#0B1120]">
-              Regulatory Documents ({visibleDocs.length})
+              Licence &amp; Store Documents ({visibleDocs.length})
             </h2>
             <div className="flex flex-wrap gap-2">
               {categories.map((cat) => (

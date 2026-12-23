@@ -5,13 +5,11 @@ import {
   BadgeCheck,
   CalendarCheck2,
   Clock,
-  FileCheck2,
   HeartPulse,
   MapPin,
   PhoneCall,
   QrCode,
   ShieldCheck,
-  TrendingDown,
   UserCheck,
 } from 'lucide-react';
 import {
@@ -61,14 +59,14 @@ export const HomePage: React.FC<HomePageProps> = ({
       desc: 'Batch & expiry tracked directly from authorized C&F stockists',
     },
     {
-      icon: TrendingDown,
-      title: 'PTR / PTC / MRP Clarity',
-      desc: 'Open procurement & patient pricing disclosure per UPFSDA',
+      icon: HeartPulse,
+      title: 'Patient-First Care',
+      desc: 'Respectful, personal guidance for every family we serve',
     },
     {
-      icon: QrCode,
-      title: 'Weekly Audit & Counter QR',
-      desc: `Stock reconciled weekly (Last: ${pharmacy.lastWeeklyUpdateDate})`,
+      icon: Clock,
+      title: 'Always Dependable',
+      desc: 'Consistent care and prompt support whenever you need it',
     },
   ];
 
@@ -87,20 +85,21 @@ export const HomePage: React.FC<HomePageProps> = ({
             >
               <div className="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-emerald-600/25 shadow-sm text-xs font-semibold text-emerald-900">
                 <span className="w-2 h-2 rounded-full bg-emerald-500" />
-                <span>UPFSDA Circular {licence.circularReference} Compliant</span>
+                <span>Gomti Nagar, {pharmacy.city}</span>
                 <span className="text-emerald-600">•</span>
-                <span className="text-slate-600">{pharmacy.city}, UP</span>
+                <span className="text-slate-600">Est. {pharmacy.establishedYear}</span>
               </div>
 
               <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.35rem] font-extrabold text-[#0F2922] leading-[1.07] tracking-tight">
                 Your Trusted Partner in{' '}
-                <span className="text-emerald-700">Transparent Healthcare.</span>
+                <span className="text-emerald-700">Healthcare.</span>
               </h1>
 
               <p className="text-slate-600 text-base sm:text-lg leading-relaxed max-w-xl">
-                {pharmacy.shortDescription} Inspect weekly-verified stock, batch validity,
-                pharmacist credentials, and full PTR, PTC, and MRP pricing before visiting our
-                counter.
+                Serving families and clinics across Gomti Nagar, Lucknow since{' '}
+                {pharmacy.establishedYear} with genuine medicines, qualified pharmacist guidance,
+                and dependable everyday care. From essential daily prescriptions to cold-chain
+                specialty treatments, our team is dedicated to your family&apos;s well-being.
               </p>
 
               {/* CTAs */}
@@ -110,7 +109,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   onClick={() => onNavigateView('medicines')}
                   className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full bg-[#0F2922] hover:bg-emerald-700 text-white text-sm font-semibold shadow-md transition-all cursor-pointer group"
                 >
-                  <span>Explore Medicines &amp; PTR/PTC</span>
+                  <span>Explore Medicines</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
                 </button>
 
@@ -120,7 +119,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   className="inline-flex items-center gap-2 px-5 py-3.5 rounded-full bg-white hover:bg-emerald-50 text-[#0F2922] border border-emerald-950/15 text-sm font-semibold transition-colors cursor-pointer"
                 >
                   <QrCode className="w-4 h-4 text-emerald-700" />
-                  <span>Licences &amp; Counter QR</span>
+                  <span>Licences &amp; Counter Details</span>
                 </button>
 
                 <button
@@ -158,7 +157,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               </div>
             </motion.div>
 
-            {/* Right Column: Visual + Live Transparency Overlay */}
+            {/* Right Column: Visual + Live Stock Overlay */}
             <motion.div
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
@@ -256,23 +255,22 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </section>
 
-      {/* 3. UPFSDA PTR / PTC / MRP TRANSPARENCY SPOTLIGHT */}
+      {/* 3. AVAILABLE MEDICINE STOCK */}
       <section className="py-16 bg-[#FAFBF9]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
             <div className="max-w-2xl space-y-3">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-800 text-xs font-semibold">
-                <FileCheck2 className="w-3.5 h-3.5" />
-                UPFSDA Hospital &amp; Retail Transparency Standard
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold">
+                <BadgeCheck className="w-3.5 h-3.5" />
+                Our Medicine Stock
               </div>
               <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#0F2922]">
-                Live PTR, PTC &amp; MRP Pricing Disclosure
+                Explore Our Available Stock
               </h2>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                In accordance with UPFSDA Circular {licence.circularReference}, patients can
-                inspect our procurement cost (<strong>PTR</strong>), patient selling price (
-                <strong>PTC</strong>), and printed <strong>MRP</strong> alongside batch numbers
-                before counter billing.
+                This is our current stock listing—experience a wide variety of genuine medicines,
+                from everyday essentials and chronic care to specialty and cold-chain treatments
+                ready at our counter.
               </p>
             </div>
             <button
@@ -280,49 +278,9 @@ export const HomePage: React.FC<HomePageProps> = ({
               onClick={() => onNavigateView('medicines')}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#0F2922] hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold transition-colors cursor-pointer shrink-0"
             >
-              <span>Inspect Full {medicines.length}-Medicine Ledger</span>
+              <span>View All Stock</span>
               <ArrowRight className="w-4 h-4" />
             </button>
-          </div>
-
-          {/* 3-Term Explainer */}
-          <div className="grid md:grid-cols-3 gap-4 mb-8">
-            <div className="p-5 rounded-2xl bg-white border border-emerald-950/10">
-              <div className="text-xs font-bold font-mono-tabular text-emerald-700 uppercase">
-                PTR — Price to Retail
-              </div>
-              <div className="font-display font-bold text-lg text-[#0F2922] mt-1">
-                Procurement Cost
-              </div>
-              <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
-                Price at which our pharmacy procures the medicine batch from an authorized
-                distributor or manufacturer.
-              </p>
-            </div>
-            <div className="p-5 rounded-2xl bg-white border-2 border-emerald-600/40">
-              <div className="text-xs font-bold font-mono-tabular text-emerald-700 uppercase">
-                PTC — Price to Consumer
-              </div>
-              <div className="font-display font-bold text-lg text-[#0F2922] mt-1">
-                Actual Patient Billing Price
-              </div>
-              <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
-                The transparent price billed to the patient at our counter—frequently lower than
-                printed MRP for high-value critical care &amp; chronic therapy.
-              </p>
-            </div>
-            <div className="p-5 rounded-2xl bg-white border border-emerald-950/10">
-              <div className="text-xs font-bold font-mono-tabular text-slate-600 uppercase">
-                MRP — Maximum Retail Price
-              </div>
-              <div className="font-display font-bold text-lg text-[#0F2922] mt-1">
-                Printed Packaging Ceiling
-              </div>
-              <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
-                Statutory maximum retail price printed on the strip/vial under NPPA &amp; DPCO
-                2013 regulations.
-              </p>
-            </div>
           </div>
 
           {/* 4 Live Medicine Spotlight Cards */}
@@ -432,12 +390,12 @@ export const HomePage: React.FC<HomePageProps> = ({
                 </div>
               </div>
 
-              {/* Regulatory & QR Summary Card */}
+              {/* Licence & QR Summary Card */}
               <div className="lg:col-span-5 rounded-3xl bg-[#F1F6F4] border border-emerald-950/10 p-6 sm:p-8 space-y-5">
                 <div className="flex items-center justify-between">
                   <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-800">
                     <HeartPulse className="w-4 h-4" />
-                    Public Verification Vault
+                    Counter Details &amp; Licences
                   </span>
                   <span className="text-xs font-mono-tabular px-2.5 py-1 rounded-full bg-white border border-emerald-950/10 text-[#0F2922]">
                     {licence.validUpto}
@@ -445,7 +403,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 </div>
 
                 <h3 className="font-display text-2xl font-bold text-[#0F2922]">
-                  Drug Licences &amp; Scannable Counter QR
+                  Store Licences &amp; Counter QR
                 </h3>
 
                 <div className="space-y-2 text-xs bg-white p-4 rounded-2xl border border-emerald-950/10">
@@ -492,7 +450,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         </section>
       )}
 
-      {/* 5. PATIENT & REGULATORY FAQ */}
+      {/* 5. PATIENT FAQ */}
       <ReviewsAndFaq />
     </div>
   );

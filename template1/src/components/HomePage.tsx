@@ -36,7 +36,7 @@ export const HomePage: React.FC<HomePageProps> = ({
     {
       icon: ShieldCheck,
       title: 'Licensed Pharmacy',
-      desc: 'CDSCO & State Drug Control Form 20 & 21 certified',
+      desc: 'Form 20 & 21 licensed retail pharmacy serving Bengaluru',
     },
     {
       icon: UserCheck,
@@ -239,7 +239,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 Pharmacy Resources
               </div>
               <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#0A2540]">
-                Everything organized clearly for patients &amp; verification
+                Everything you need, right at your fingertips
               </h2>
             </div>
             <button
@@ -306,8 +306,8 @@ export const HomePage: React.FC<HomePageProps> = ({
                   Our Registered Pharmacists
                 </h3>
                 <p className="text-sm text-slate-600 mt-3 leading-relaxed">
-                  Meet our qualified clinical pharmacists overseeing prescription audits, dosage
-                  counselling, and drug-interaction checks.
+                  Meet our caring, qualified pharmacists who double-check prescriptions, answer
+                  dosage questions, and guide your family with patience.
                 </p>
               </div>
               <button
@@ -326,14 +326,14 @@ export const HomePage: React.FC<HomePageProps> = ({
                   <FileCheck2 className="w-6 h-6" />
                 </div>
                 <span className="text-xs font-bold uppercase tracking-wider text-[#0D9488]">
-                  {documentCount} Compliance Records
+                  {documentCount} Pharmacy Credentials
                 </span>
                 <h3 className="font-display text-2xl font-bold text-[#0A2540] mt-1">
-                  Licences &amp; Submitted Docs
+                  Licence &amp; Pharmacist Details
                 </h3>
                 <p className="text-sm text-slate-600 mt-3 leading-relaxed">
-                  Inspect Form 20 &amp; Form 21 drug licences, KSPC certificates, FSSAI &amp; GST
-                  records, and upload scanned copies for public verification.
+                  View our Form 20 &amp; Form 21 drug licences, pharmacist registration
+                  certificates, FSSAI &amp; GST details anytime for your peace of mind.
                 </p>
               </div>
               <button
@@ -341,7 +341,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 onClick={() => onNavigateView('documents')}
                 className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#0A2540] hover:text-[#0D9488] cursor-pointer"
               >
-                View Regulatory Documents <ArrowRight className="w-4 h-4" />
+                View Licences &amp; Certificates <ArrowRight className="w-4 h-4" />
               </button>
             </div>
           </div>

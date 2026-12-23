@@ -101,8 +101,8 @@ export const ReviewsAndFaq: React.FC<ReviewsAndFaqProps> = ({ pharmacy, onContac
               </h2>
             </div>
             <p className="text-slate-300 text-sm max-w-sm">
-              Clear guidance on prescription verification, live stock checks, cold-chain care, and
-              MRP transparency.
+              Helpful answers on picking up prescriptions, checking live stock, cold-chain care,
+              and pack pricing.
             </p>
           </div>
 

@@ -8,7 +8,7 @@ import {
   PharmacyInfo,
 } from '../types/pharmacy';
 
-const STORAGE_KEY = 'arogya_care_pharmacy_db_v3';
+const STORAGE_KEY = 'arogya_care_pharmacy_db_v4';
 const ADMIN_SESSION_KEY = 'arogya_care_admin_session_v1';
 
 /**

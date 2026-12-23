@@ -9,7 +9,7 @@ import {
   WeeklyAuditLogItem,
 } from '../types/pharmacy';
 
-const STORAGE_KEY = 'kashi_vitalis_template3_db_v1';
+const STORAGE_KEY = 'kashi_vitalis_template3_db_v2';
 
 export function loadDatabase(): PharmacyDatabase {
   try {

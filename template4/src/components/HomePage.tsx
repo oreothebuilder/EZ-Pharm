@@ -54,44 +54,50 @@ export const HomePage: React.FC<HomePageProps> = ({
       .slice(0, 4);
   }, [heroLookup, medicines]);
 
-  const complianceChecklist: Array<{
+  const storePromises: Array<{
+    badge: string;
     title: string;
     detail: string;
     target: ActiveView;
   }> = [
     {
-      title: 'Drug Licence Details',
+      badge: 'Verified',
+      title: 'Genuine Licensed Store',
       detail: `Form 20 (${licence.drugLicenceForm20}) & Form 21`,
       target: 'documents',
     },
     {
-      title: 'Registered Pharmacist',
+      badge: 'On Duty',
+      title: 'Personal Pharmacist Care',
       detail: `${leadPharmacist?.fullName ?? licence.registeredPharmacistName} • ${leadPharmacist?.registrationNumber ?? licence.registeredPharmacistRegNo}`,
       target: 'pharmacist',
     },
     {
-      title: 'Licensed Premises',
+      badge: 'Civil Lines',
+      title: 'Convenient Counter Access',
       detail: `${pharmacy.addressLine1}, ${pharmacy.city} – ${pharmacy.pincode}`,
       target: 'contact',
     },
     {
-      title: 'Weekly Medicine Stock',
-      detail: `${medicines.length} SKUs • Audited ${pharmacy.lastWeeklyUpdateDate}`,
+      badge: 'Updated Weekly',
+      title: 'Reliable Medicine Stock',
+      detail: `${medicines.length} SKUs • Updated ${pharmacy.lastWeeklyUpdateDate}`,
       target: 'medicines',
     },
     {
-      title: 'Public QR & PTR/PTC',
-      detail: 'Counter QR placard & pricing transparency active',
+      badge: 'Open to All',
+      title: 'Honest Pricing & Counter QR',
+      detail: 'Clear MRP, PTR & PTC prices plus quick counter QR',
       target: 'documents',
     },
   ];
 
   const trustIndicators = [
-    { icon: ShieldCheck, title: 'Licensed Pharmacy', desc: 'Form 20 & 21 UPFSDA Certified' },
+    { icon: ShieldCheck, title: 'Licensed Pharmacy', desc: 'Valid Form 20 & 21 Drug Licences' },
     { icon: UserCheck, title: 'Registered Pharmacist', desc: '28+ Yrs UPPC Lead on Duty' },
     { icon: BadgeCheck, title: 'Genuine Medicines', desc: '100% Authorized C&F Sourcing' },
     { icon: PhoneCall, title: 'Customer Assistance', desc: 'Call, WhatsApp & Counter Help' },
-    { icon: FileCheck2, title: 'PTR / PTC Transparency', desc: 'Open Pricing & Batch Records' },
+    { icon: FileCheck2, title: 'Clear Everyday Pricing', desc: 'Open PTR, PTC & MRP Records' },
   ];
 
   return (
@@ -110,7 +116,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 <span>{pharmacy.city}, Uttar Pradesh</span>
                 <span className="text-stone-400">•</span>
                 <span className="text-[#0F766E] font-bold">
-                  UPFSDA {licence.circularReference}
+                  Family-Run Pharmacy
                 </span>
               </div>
 
@@ -123,7 +129,7 @@ export const HomePage: React.FC<HomePageProps> = ({
 
               <p className="text-stone-600 text-base sm:text-lg leading-relaxed max-w-xl">
                 {pharmacy.shortDescription} Check live medicine availability, batch &amp; expiry,
-                and transparent PTR, PTC, and MRP pricing before visiting our Civil Lines counter.
+                and clear PTR, PTC, and MRP pricing before visiting our Civil Lines counter.
               </p>
 
               <div className="flex flex-wrap items-center gap-3">
@@ -299,16 +305,16 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </section>
 
-      {/* 3. UPFSDA 5-POINT PUBLIC COMPLIANCE CHECKLIST */}
+      {/* 3. PHARMACY VALUES & PROMISES */}
       <section className="py-16 bg-[#FAF8F4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div>
               <div className="text-xs font-bold uppercase tracking-wider text-amber-800">
-                Public Regulatory Verification
+                Why Families Trust Us
               </div>
               <h2 className="font-serif-editorial text-3xl sm:text-4xl font-bold text-[#182426] mt-1">
-                UPFSDA 5-Point Mandatory Disclosure Status
+                Our Promise to Every Prayagraj Family
               </h2>
             </div>
             <button
@@ -316,12 +322,12 @@ export const HomePage: React.FC<HomePageProps> = ({
               onClick={() => onNavigateView('documents')}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#182426] text-white text-xs font-semibold cursor-pointer shrink-0"
             >
-              Inspect Licences &amp; Printable QR <ArrowRight className="w-4 h-4" />
+              View Licences &amp; Printable QR <ArrowRight className="w-4 h-4" />
             </button>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
-            {complianceChecklist.map((item) => (
+            {storePromises.map((item) => (
               <button
                 key={item.title}
                 type="button"
@@ -330,7 +336,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               >
                 <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E]">
                   <CheckCircle2 className="w-4 h-4" />
-                  Published
+                  {item.badge}
                 </div>
                 <div className="font-serif-editorial font-bold text-base text-[#182426]">
                   {item.title}

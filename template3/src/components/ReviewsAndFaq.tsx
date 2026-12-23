@@ -4,20 +4,20 @@ import { ChevronDown, HelpCircle } from 'lucide-react';
 
 const FAQS = [
   {
-    q: 'How does Kashi Vitalis comply with UPFSDA Circular FSDA/OC/2026-27/3208?',
-    a: 'We publicly display our Form 20 & 21 drug licences, UPPC-registered pharmacist credentials and photographs, licensed Varanasi premises address, weekly reconciled medicine stock with batch/expiry, PTR/PTC/MRP pricing, and a counter QR code.',
+    q: 'Where can I check Kashi Vitalis Pharmacy’s licences and pharmacist details?',
+    a: 'Our active Form 20 & 21 drug licences, UPPC-registered pharmacist credentials and photos, Sigra premises address, and printable counter QR code are all available on our Licences & Counter Details page.',
   },
   {
-    q: 'Can prescription medicines be purchased directly through this website?',
-    a: 'No. In strict compliance with Indian pharmacy regulations, this portal is an availability, batch, and pricing directory only. Schedule H & H1 medicines are dispensed solely in person after a registered pharmacist verifies your valid prescription.',
+    q: 'Can prescription medicines be ordered online here?',
+    a: 'This website helps you check live stock, batch details, and pricing before you visit. Schedule H & H1 medicines are always dispensed in person at our counter after a registered pharmacist checks your valid prescription.',
   },
   {
-    q: 'What is the difference between PTR, PTC, and MRP?',
-    a: 'PTR (Price to Retail) is our procurement rate from authorized distributors; PTC (Price to Consumer) is the final price billed to patients; MRP is the printed packaging ceiling under DPCO 2013.',
+    q: 'What do PTR, PTC, and MRP mean on a medicine card?',
+    a: 'PTR (Price to Retail) is our purchase rate from authorized distributors; PTC (Price to Consumer) is the price billed at our counter; MRP is the maximum retail price printed on the pack.',
   },
   {
     q: 'How are cold-chain insulins and biologics kept potent?',
-    a: 'All Form 21 cold-chain items are stored in dual-sensor 2°C–8°C medical refrigerators with continuous power backup and issued with insulated travel cooling pouches.',
+    a: 'All insulins and biologics are stored in dual-sensor 2°C–8°C medical refrigerators with continuous power backup and issued with insulated travel cooling pouches.',
   },
 ];
 
@@ -31,14 +31,14 @@ export const ReviewsAndFaq: React.FC = () => {
           <div className="lg:col-span-5 space-y-4">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-semibold">
               <HelpCircle className="w-3.5 h-3.5" />
-              Transparency &amp; Safety FAQ
+              Helpful Answers
             </div>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#0B1120] leading-tight">
-              Built for Trust, Clarity &amp; Clinical Precision
+              Good to Know Before You Visit
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Learn how our weekly stock verification, PTR/PTC disclosure, and pharmacist
-              counselling protect patients across Varanasi.
+              Quick answers about checking stock, reading our medicine pricing, cold-chain care, and
+              visiting our Varanasi counter.
             </p>
           </div>
 

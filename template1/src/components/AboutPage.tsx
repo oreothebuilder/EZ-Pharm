@@ -78,7 +78,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ pharmacy, onNavigateView }
               Our Commitment
             </div>
             <h2 className="font-display text-xl font-bold text-[#0A2540] mt-2">
-              Safety &amp; Regulatory Integrity
+              Genuine Care &amp; Safety First
             </h2>
             <p className="mt-3 text-sm text-slate-600 leading-relaxed">
               {pharmacy.commitmentStatement}
@@ -224,8 +224,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ pharmacy, onNavigateView }
                 Comprehensive pharmacy services tailored for families.
               </h2>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                Every service is delivered at our counter with documented quality standards and
-                clear pharmacist support.
+                Every service is delivered at our counter with proper storage, careful checking,
+                and warm pharmacist support.
               </p>
               <button
                 type="button"

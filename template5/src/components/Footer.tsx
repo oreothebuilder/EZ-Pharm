@@ -46,19 +46,19 @@ export const Footer: React.FC<FooterProps> = ({
             <p className="text-sm text-slate-400 leading-relaxed">{pharmacy.shortDescription}</p>
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-blue-200">
               <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span>UPFSDA Circular {licence.circularReference} Compliant</span>
+              <span>Licensed 24×7 Pharmacy • Form 20 &amp; 21</span>
             </div>
           </div>
 
           <div className="lg:col-span-2 space-y-3">
             <h3 className="text-xs font-bold uppercase tracking-wider text-blue-400">
-              Portal Links
+              Quick Links
             </h3>
             <ul className="space-y-2 text-sm text-slate-300">
               {(
                 [
                   ['home', 'Home'],
-                  ['medicines', 'Formulary & PTR/PTC'],
+                  ['medicines', 'Medicines & Prices'],
                   ['pharmacist', '24×7 Pharmacists'],
                   ['documents', 'Licences & QR'],
                   ['about', 'About Us'],
@@ -141,10 +141,16 @@ export const Footer: React.FC<FooterProps> = ({
 
         <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <div>
-            © {new Date().getFullYear()} {pharmacy.name}. UPFSDA Public Medicine Availability &amp;
-            Pricing Transparency Portal.
+            © {new Date().getFullYear()} {pharmacy.name}. Serving Sector 62, Noida round the clock.
           </div>
           <div className="flex items-center gap-5">
+            <button
+              type="button"
+              onClick={() => onNavigateView('admin')}
+              className="hover:text-white cursor-pointer"
+            >
+              Owner Admin
+            </button>
             <button
               type="button"
               onClick={() => setPolicyModal('privacy')}
@@ -174,7 +180,7 @@ export const Footer: React.FC<FooterProps> = ({
           >
             <div className="flex items-center justify-between pb-3 border-b border-slate-200">
               <h3 className="font-display font-bold text-lg">
-                {policyModal === 'privacy' ? 'Privacy Policy' : 'Terms & Regulatory Conditions'}
+                {policyModal === 'privacy' ? 'Privacy Policy' : 'Terms & Conditions'}
               </h3>
               <button
                 type="button"
@@ -188,9 +194,9 @@ export const Footer: React.FC<FooterProps> = ({
               {policyModal === 'privacy' ? (
                 <>
                   <p>
-                    {pharmacy.name} operates this portal strictly as a public medicine availability
-                    and regulatory disclosure directory under UPFSDA Circular{' '}
-                    {licence.circularReference}.
+                    {pharmacy.name} operates this website to help patients and caregivers check
+                    medicine availability, batch details, pharmacist duty timings, and counter
+                    pricing.
                   </p>
                   <p>
                     Enquiries submitted on the Contact page are used solely to assist your 24×7
@@ -205,7 +211,7 @@ export const Footer: React.FC<FooterProps> = ({
                     prescription verification.
                   </p>
                   <p>
-                    PTR, PTC, and MRP pricing and batch records are reconciled weekly alongside
+                    PTR, PTC, and MRP pricing and batch records are updated weekly alongside
                     physical stock counts.
                   </p>
                 </>

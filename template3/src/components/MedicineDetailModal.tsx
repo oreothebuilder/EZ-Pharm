@@ -31,7 +31,7 @@ export const MedicineDetailModal: React.FC<MedicineDetailModalProps> = ({
   const ptcRatio = Math.min(100, Math.round((medicine.ptc / medicine.mrp) * 100));
   const savingsVsMrp = Math.max(0, medicine.mrp - medicine.ptc);
   const whatsappMsg = encodeURIComponent(
-    `Hello ${pharmacy.shortName}, I checked "${medicine.name}" (Batch ${medicine.batchNumber}, PTC ₹${medicine.ptc.toFixed(2)}) on your UPFSDA portal. Please confirm counter availability.`
+    `Hello ${pharmacy.shortName}, I checked "${medicine.name}" (Batch ${medicine.batchNumber}, PTC ₹${medicine.ptc.toFixed(2)}) on your website. Please confirm counter availability.`
   );
 
   return (
@@ -131,7 +131,7 @@ export const MedicineDetailModal: React.FC<MedicineDetailModalProps> = ({
             <div className="rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50/70 to-cyan-50/50 p-5 space-y-4">
               <div className="flex items-center justify-between text-xs">
                 <span className="font-bold uppercase tracking-wider text-indigo-900">
-                  PTR / PTC / MRP Depth Visualizer
+                  Price Breakdown (PTR / PTC / MRP)
                 </span>
                 <span className="font-mono-tabular text-slate-500">
                   Updated {medicine.lastUpdated}
@@ -186,7 +186,7 @@ export const MedicineDetailModal: React.FC<MedicineDetailModalProps> = ({
 
               {savingsVsMrp > 0 && (
                 <div className="text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl px-3 py-2">
-                  Transparent Patient Saving: ₹{savingsVsMrp.toFixed(2)} below printed MRP.
+                  Your Saving: ₹{savingsVsMrp.toFixed(2)} below printed MRP.
                 </div>
               )}
             </div>
@@ -213,8 +213,8 @@ export const MedicineDetailModal: React.FC<MedicineDetailModalProps> = ({
             <div className="rounded-2xl bg-amber-50 border border-amber-200 p-3.5 flex items-start gap-2.5 text-xs text-amber-950">
               <ShieldAlert className="w-4 h-4 text-amber-700 shrink-0 mt-0.5" />
               <div>
-                <strong>No Online Rx Checkout:</strong> {medicine.schedule} medicines are
-                dispensed strictly at our Varanasi counter upon valid prescription verification.
+                <strong>In-Store Pickup Only:</strong> {medicine.schedule} medicines are dispensed
+                at our Varanasi counter once our pharmacist verifies your valid prescription.
               </div>
             </div>
 

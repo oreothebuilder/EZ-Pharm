@@ -57,7 +57,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ pharmacy, onNavigateView }
               <div className="p-6 rounded-3xl bg-white border border-slate-200 space-y-3">
                 <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-indigo-600">
                   <ShieldCheck className="w-4 h-4" />
-                  Clinical Commitment
+                  Our Promise
                 </div>
                 <p className="text-sm text-slate-600 leading-relaxed">
                   {pharmacy.commitmentStatement}
@@ -71,10 +71,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ pharmacy, onNavigateView }
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#0B1120]">
-                Services &amp; Regulatory Standards
+                Our Care &amp; Services
               </h2>
               <p className="text-sm text-slate-600 mt-1">
-                Precision dispensing and digital transparency for Varanasi families.
+                Thoughtful pharmacy care, fresh stock, and honest guidance for Varanasi families.
               </p>
             </div>
             <button
@@ -82,7 +82,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ pharmacy, onNavigateView }
               onClick={() => onNavigateView('medicines')}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#0B1120] hover:bg-indigo-700 text-white text-xs font-semibold cursor-pointer"
             >
-              Explore Stock Directory <ArrowRight className="w-4 h-4" />
+              Explore Medicines <ArrowRight className="w-4 h-4" />
             </button>
           </div>
 
@@ -115,7 +115,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ pharmacy, onNavigateView }
 
         <section className="space-y-6">
           <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#0B1120]">
-            Pharmacy Facility Gallery
+            Inside Our Pharmacy
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
             {pharmacy.gallery.map((item) => (

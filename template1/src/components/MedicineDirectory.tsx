@@ -135,15 +135,16 @@ export const MedicineDirectory: React.FC<MedicineDirectoryProps> = ({
           </div>
         </div>
 
-        {/* Mandatory Prescription Compliance Banner */}
+        {/* Counter Prescription Pickup Banner */}
         <div className="mb-8 rounded-2xl bg-[#0A2540] text-white p-4 sm:p-5 flex items-start gap-3.5 shadow-sm">
           <ShieldAlert className="w-5 h-5 text-[#2DD4BF] shrink-0 mt-0.5" />
           <div className="text-xs sm:text-sm leading-relaxed text-slate-200">
-            <span className="font-bold text-white">Public Information Directory Only: </span>
-            This inventory is provided for live availability and price transparency. Prescription
-            medicines (Schedule H / H1) are <span className="underline decoration-[#2DD4BF]">not</span>{' '}
-            sold online and are dispensed strictly at our pharmacy counter upon verification of a
-            valid doctor&apos;s prescription by our registered pharmacist.
+            <span className="font-bold text-white">Check Stock Online, Collect In Store: </span>
+            Use this directory to see what&apos;s on our shelves and check pack pricing before you
+            visit. Prescription medicines (Schedule H / H1) are{' '}
+            <span className="underline decoration-[#2DD4BF]">not</span> sold online—simply bring a
+            valid doctor&apos;s prescription to our counter and our pharmacist will help you right
+            away.
           </div>
         </div>
 

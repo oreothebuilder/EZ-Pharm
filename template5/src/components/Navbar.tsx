@@ -4,8 +4,6 @@ import {
   Menu,
   PhoneCall,
   Search,
-  ShieldAlert,
-  ShieldCheck,
   X,
 } from 'lucide-react';
 import { LicenceInfo, MedicineRecord, PharmacyInfo } from '../types/pharmacy';
@@ -31,7 +29,6 @@ interface NavbarProps {
 
 export const Navbar: React.FC<NavbarProps> = ({
   pharmacy,
-  licence,
   medicines,
   activeView,
   onNavigateView,
@@ -44,7 +41,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   const navItems: Array<{ id: ActiveView; label: string }> = [
     { id: 'home', label: 'Home' },
-    { id: 'medicines', label: 'Formulary & PTR/PTC' },
+    { id: 'medicines', label: 'Medicines & Prices' },
     { id: 'pharmacist', label: '24×7 Pharmacists' },
     { id: 'documents', label: 'Licences & QR' },
     { id: 'about', label: 'About Us' },
@@ -75,44 +72,6 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   return (
     <header className="sticky top-0 z-40 no-print">
-      {/* 24x7 Live Operations + UPFSDA Status Bar */}
-      <div className="bg-[#0F172A] text-slate-200 border-b border-blue-900/60">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs">
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-            <span className="inline-flex items-center gap-1.5 font-semibold text-emerald-400">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              24×7 Open • Sector 62, {pharmacy.city}
-            </span>
-            <span className="hidden md:inline text-blue-200">
-              <ShieldCheck className="w-3.5 h-3.5 inline mr-1" />
-              UPFSDA {licence.circularReference} • Form 20: {licence.drugLicenceForm20}
-            </span>
-            <span className="font-mono-tabular text-slate-300">
-              Stock Audited: {pharmacy.lastWeeklyUpdateDate}
-            </span>
-          </div>
-
-          <div className="flex items-center gap-3">
-            <button
-              type="button"
-              onClick={() => onNavigateView('documents')}
-              className="text-blue-300 hover:text-white underline underline-offset-2 cursor-pointer"
-            >
-              Licences &amp; Counter QR
-            </button>
-            <span className="text-slate-600">|</span>
-            <button
-              type="button"
-              onClick={() => onNavigateView('admin')}
-              className="inline-flex items-center gap-1 text-slate-300 hover:text-white cursor-pointer"
-            >
-              <ShieldAlert className="w-3 h-3" />
-              Owner Admin
-            </button>
-          </div>
-        </div>
-      </div>
-
       {/* Main Sticky Header */}
       <div className="bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[72px] flex items-center justify-between gap-3">

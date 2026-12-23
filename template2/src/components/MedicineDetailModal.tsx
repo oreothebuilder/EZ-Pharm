@@ -29,7 +29,7 @@ export const MedicineDetailModal: React.FC<MedicineDetailModalProps> = ({
   const ptcMinusPtr = medicine.ptc - medicine.ptr;
   const savingsVsMrp = Math.max(0, medicine.mrp - medicine.ptc);
   const whatsappMessage = encodeURIComponent(
-    `Hello ${pharmacy.shortName}, I checked your public directory for "${medicine.name}" (Batch: ${medicine.batchNumber}, PTC ₹${medicine.ptc.toFixed(2)}). Could you confirm current counter availability?`
+    `Hello ${pharmacy.shortName}, I checked your website for "${medicine.name}" (Batch: ${medicine.batchNumber}, PTC ₹${medicine.ptc.toFixed(2)}). Could you confirm current counter availability?`
   );
 
   return (
@@ -119,14 +119,14 @@ export const MedicineDetailModal: React.FC<MedicineDetailModalProps> = ({
             </div>
           </div>
 
-          {/* PTR / PTC / MRP Transparency Box */}
+          {/* Price Breakdown Box */}
           <div className="rounded-2xl border border-emerald-600/25 bg-emerald-50/50 p-4 sm:p-5">
             <div className="flex items-center justify-between gap-2 mb-3">
               <div className="text-xs font-bold uppercase tracking-wider text-emerald-900">
-                UPFSDA Price Transparency Breakdown
+                Counter Price Breakdown
               </div>
               <div className="text-[11px] font-mono-tabular text-slate-500">
-                Audited: {medicine.lastUpdated}
+                Updated: {medicine.lastUpdated}
               </div>
             </div>
 
@@ -162,16 +162,17 @@ export const MedicineDetailModal: React.FC<MedicineDetailModalProps> = ({
                 <div className="text-lg sm:text-xl font-bold font-mono-tabular text-slate-700 mt-0.5">
                   ₹{medicine.mrp.toFixed(2)}
                 </div>
-                <div className="text-[10px] text-slate-500 mt-0.5">DPCO / Pack Ceiling</div>
+                <div className="text-[10px] text-slate-500 mt-0.5">Printed Pack Ceiling</div>
               </div>
             </div>
 
             <p className="mt-3 text-[11px] text-slate-600 leading-relaxed">
-              PTR–PTC Margin before operating costs &amp; taxes:{' '}
+              Difference between PTR and PTC (before refrigeration, staff, operating costs &amp;
+              taxes):{' '}
               <strong className="font-mono-tabular text-[#0F2922]">
                 ₹{ptcMinusPtr.toFixed(2)}
               </strong>
-              . Disclosed under UPFSDA hospital &amp; retail transparency norms.
+              .
             </p>
           </div>
 
@@ -195,14 +196,13 @@ export const MedicineDetailModal: React.FC<MedicineDetailModalProps> = ({
             </div>
           </div>
 
-          {/* Regulatory Non-Purchase Notice */}
+          {/* Prescription Notice */}
           <div className="rounded-2xl bg-amber-50 border border-amber-200 p-3.5 flex items-start gap-2.5 text-xs text-amber-950">
             <ShieldAlert className="w-4 h-4 text-amber-700 shrink-0 mt-0.5" />
             <div>
-              <strong>Prescription Verification Policy:</strong> This portal is a public stock and
-              price directory only. {medicine.schedule} medicines cannot be purchased online and are
-              dispensed solely at our licensed counter upon valid prescription verification by our
-              registered pharmacist.
+              <strong>Prescription Note:</strong> This listing shows current counter availability
+              and pricing only. {medicine.schedule} medicines are dispensed in person at our
+              pharmacy counter after a registered pharmacist checks your valid prescription.
             </div>
           </div>
 

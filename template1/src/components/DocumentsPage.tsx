@@ -69,7 +69,7 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
 </head>
 <body>
   <h1>${doc.title}</h1>
-  <div class="sub">${pharmacy.name} • Public Regulatory Record</div>
+  <div class="sub">${pharmacy.name} • Pharmacy Credential Record</div>
   <table>
     <tr><td class="label">Category</td><td>${doc.category}</td></tr>
     <tr><td class="label">Reference / Licence No.</td><td>${doc.referenceNumber}</td></tr>
@@ -101,15 +101,14 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
             <div className="max-w-2xl">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[#2DD4BF] text-xs font-semibold uppercase tracking-wider mb-4">
                 <ShieldCheck className="w-3.5 h-3.5" />
-                Regulatory &amp; Compliance Vault
+                Pharmacy Credentials
               </div>
               <h1 className="font-display text-3xl sm:text-5xl font-extrabold leading-tight">
-                Pharmacy Licences &amp; Submitted Documents
+                Licence &amp; Pharmacist Details
               </h1>
               <p className="mt-4 text-slate-300 text-sm sm:text-base leading-relaxed">
-                Publicly accessible drug licences, pharmacist registration records, tax &amp; food
-                safety certificates, and store compliance documents maintained under Indian pharmacy
-                regulations.
+                For your peace of mind, view our active drug licences, registered pharmacist
+                certificates, and store credentials right here anytime.
               </p>
             </div>
 
@@ -125,7 +124,7 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
         </div>
       </section>
 
-      {/* Core Statutory Summary Banner */}
+      {/* Core Licence Summary Banner */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-7">
         <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-lg grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
           <div>
@@ -167,16 +166,16 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
         </div>
       </section>
 
-      {/* Filterable Document Vault */}
+      {/* Filterable Documents Grid */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
           <div>
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#0A2540]">
-              Submitted Regulatory Documents
+              Pharmacy Licences &amp; Certificates
             </h2>
             <p className="text-sm text-slate-600 mt-1">
-              Click <strong>View</strong> to inspect a certificate or <strong>Download</strong> a
-              copy for verification.
+              Click <strong>View</strong> to open a certificate or <strong>Download</strong> a
+              copy for your records.
             </p>
           </div>
 
@@ -292,9 +291,9 @@ export const DocumentsPage: React.FC<DocumentsPageProps> = ({
                 Store Onboarding Document Checklist
               </h3>
               <p className="text-sm text-slate-600 leading-relaxed">
-                When deploying this website for your retail pharmacy, upload these verified scanned
-                documents in the Admin Dashboard so customers and physicians can verify compliance
-                instantly.
+                When deploying this website for your neighbourhood pharmacy, upload scanned copies
+                of these certificates in the Admin Dashboard so your customers and local doctors
+                can view your credentials anytime.
               </p>
               <button
                 type="button"

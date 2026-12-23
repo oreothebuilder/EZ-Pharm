@@ -8,11 +8,11 @@ const FAQS = [
   },
   {
     q: 'Why are PTR, PTC, and MRP shown for every medicine?',
-    a: 'Under UPFSDA Circular FSDA/OC/2026-27/3208, hospital-attached and critical care pharmacies disclose procurement rates (PTR), patient selling prices (PTC), and MRP caps to ensure transparent healthcare billing.',
+    a: 'We list our procurement cost (PTR), patient selling price (PTC), and printed MRP so ICU families and regular customers can compare prices clearly before visiting the counter.',
   },
   {
     q: 'Can I purchase Schedule H or Schedule H1 injectables online?',
-    a: 'No. This portal is strictly an availability, batch, and pricing transparency directory. All prescription drugs are dispensed only at our licensed counter after verifying a valid physician prescription.',
+    a: 'No. This website is an availability, batch, and pricing guide. All prescription medicines are dispensed only at our licensed Sector 62 counter after verifying a valid physician prescription.',
   },
   {
     q: 'How do you protect temperature-sensitive vials like Albumin and Insulins?',
@@ -30,14 +30,14 @@ export const ReviewsAndFaq: React.FC = () => {
           <div className="lg:col-span-5 space-y-4">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-semibold">
               <HelpCircle className="w-3.5 h-3.5" />
-              24×7 Care &amp; UPFSDA FAQ
+              24×7 Care &amp; Store FAQ
             </div>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#0F172A] leading-tight">
               Critical Care Reliability Meets Open Pricing
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Essential answers for ICU caregivers and Sector 62 families regarding 24×7
-              availability, cold-chain integrity, and PTR/PTC disclosure.
+              Helpful answers for ICU caregivers and Sector 62 families regarding 24×7
+              availability, cold-chain storage, and PTR/PTC pricing.
             </p>
           </div>
 

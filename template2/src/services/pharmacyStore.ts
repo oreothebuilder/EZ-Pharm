@@ -9,7 +9,7 @@ import {
   WeeklyAuditLogItem,
 } from '../types/pharmacy';
 
-const STORAGE_KEY = 'gomti_medcare_template2_db_v1';
+const STORAGE_KEY = 'gomti_medcare_template2_db_v2';
 
 export function loadDatabase(): PharmacyDatabase {
   try {

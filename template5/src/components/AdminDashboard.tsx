@@ -134,7 +134,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
               Owner Management Console
             </h1>
             <p className="text-xs text-slate-600 mt-1">
-              Manage 24×7 formulary, PTR/PTC rates, weekly audits, pharmacist photos, and drug
+              Manage 24×7 inventory, PTR/PTC rates, weekly stock checks, pharmacist photos, and drug
               licences.
             </p>
           </div>
@@ -173,7 +173,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             onClick={onExitAdmin}
             className="text-xs text-slate-500 hover:text-[#0F172A] underline cursor-pointer"
           >
-            ← Back to Public Portal
+            ← Back to Pharmacy Website
           </button>
         </div>
       </div>
@@ -186,7 +186,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
         <div className="rounded-3xl bg-[#0F172A] text-white p-5 sm:p-6 flex flex-wrap items-center justify-between gap-4">
           <div>
             <div className="text-[11px] font-bold uppercase tracking-wider text-blue-300">
-              24×7 UPFSDA Operations Console
+              24×7 Pharmacy Operations Console
             </div>
             <h1 className="font-display text-xl sm:text-2xl font-bold mt-0.5">
               {db.pharmacy.name} — Admin
@@ -224,7 +224,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
         <div className="flex flex-wrap gap-2">
           {(
             [
-              ['medicines', 'Formulary & Weekly Audit', Pill],
+              ['medicines', 'Formulary & Stock Log', Pill],
               ['pharmacists', 'Pharmacists & Photos', UserCheck],
               ['licence', 'Licences & Documents', FileCheck2],
               ['profile', 'Pharmacy Info & QR URL', Building2],
@@ -253,7 +253,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
               <div className="space-y-1 flex-1">
                 <div className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-600">
                   <CalendarCheck2 className="w-4 h-4" />
-                  Weekly Audit Stamp (Last: {db.pharmacy.lastWeeklyUpdateDate})
+                  Weekly Stock Check Stamp (Last: {db.pharmacy.lastWeeklyUpdateDate})
                 </div>
                 <input
                   type="text"
@@ -279,12 +279,12 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     discrepanciesResolved: 'Verified via Owner Dashboard',
                     notes: auditNote,
                   });
-                  flashToast(`Weekly audit stamped (${today})`);
+                  flashToast(`Weekly stock check stamped (${today})`);
                 }}
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 text-white text-xs font-bold cursor-pointer shrink-0"
               >
                 <ClipboardCheck className="w-4 h-4" />
-                Stamp Weekly Audit
+                Stamp Stock Check
               </button>
             </div>
 
@@ -749,7 +749,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             </form>
 
             <div className="lg:col-span-6 rounded-3xl bg-white border border-slate-200 p-6 space-y-4">
-              <h2 className="font-display font-bold text-lg">Upload Regulatory Document</h2>
+              <h2 className="font-display font-bold text-lg">Upload Licence / Certificate</h2>
               <form
                 onSubmit={(e) => {
                   e.preventDefault();

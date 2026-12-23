@@ -48,7 +48,7 @@ export const Footer: React.FC<FooterProps> = ({
             <p className="text-sm text-stone-300 leading-relaxed">{pharmacy.shortDescription}</p>
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-amber-200">
               <ShieldCheck className="w-4 h-4 text-teal-400 shrink-0" />
-              <span>UPFSDA Circular {licence.circularReference} Compliant</span>
+              <span>Licensed Family Pharmacy • Form 20 &amp; 21</span>
             </div>
           </div>
 
@@ -142,8 +142,8 @@ export const Footer: React.FC<FooterProps> = ({
 
         <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-400">
           <div>
-            © {new Date().getFullYear()} {pharmacy.name}. Public Medicine Availability &amp;
-            UPFSDA Transparency Directory.
+            © {new Date().getFullYear()} {pharmacy.name}. Civil Lines, Prayagraj • Family
+            Pharmacy &amp; Medicine Directory.
           </div>
           <div className="flex items-center gap-5">
             <button
@@ -175,7 +175,7 @@ export const Footer: React.FC<FooterProps> = ({
           >
             <div className="flex items-center justify-between pb-3 border-b border-stone-300">
               <h3 className="font-serif-editorial font-bold text-lg">
-                {policyModal === 'privacy' ? 'Privacy Policy' : 'Terms & Regulatory Conditions'}
+                {policyModal === 'privacy' ? 'Privacy Policy' : 'Terms & Store Guidelines'}
               </h3>
               <button
                 type="button"
@@ -189,9 +189,8 @@ export const Footer: React.FC<FooterProps> = ({
               {policyModal === 'privacy' ? (
                 <>
                   <p>
-                    {pharmacy.name} operates this website strictly as a public medicine directory
-                    and regulatory disclosure portal under UPFSDA Circular{' '}
-                    {licence.circularReference}.
+                    {pharmacy.name} operates this website as a helpful medicine availability
+                    directory and store guide for families in Prayagraj.
                   </p>
                   <p>
                     Enquiries submitted through the Contact form are used solely to respond to

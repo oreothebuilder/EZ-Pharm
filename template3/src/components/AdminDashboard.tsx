@@ -79,7 +79,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
 
   const [editingMed, setEditingMed] = useState<MedicineRecord | null>(null);
   const [auditNote, setAuditNote] = useState(
-    'Reconciled physical shelves, batch numbers, and PTR/PTC pricing.'
+    'Checked shelves, batch numbers, expiry dates, and pricing.'
   );
   const [editingPharmacist, setEditingPharmacist] = useState<PharmacistMember | null>(null);
   const [profileForm, setProfileForm] = useState<PharmacyInfo>(db.pharmacy);
@@ -185,7 +185,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
         <div className="rounded-3xl bg-[#0B1120] text-white p-5 sm:p-6 flex flex-wrap items-center justify-between gap-4">
           <div>
             <div className="text-[11px] font-bold uppercase tracking-wider text-cyan-300">
-              UPFSDA Operations Console
+              Store Management Console
             </div>
             <h1 className="font-display text-xl sm:text-2xl font-bold mt-0.5">
               {db.pharmacy.name} — Admin
@@ -223,7 +223,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
         <div className="flex flex-wrap gap-2">
           {(
             [
-              ['medicines', 'Medicines & Weekly Audit', Pill],
+              ['medicines', 'Medicines & Stock Updates', Pill],
               ['pharmacists', 'Pharmacists & Photos', UserCheck],
               ['licence', 'Licences & Docs', FileCheck2],
               ['profile', 'Pharmacy Profile', Building2],
@@ -252,7 +252,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
               <div className="space-y-1 flex-1">
                 <div className="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600">
                   <CalendarCheck2 className="w-4 h-4" />
-                  Weekly Audit Stamp (Last: {db.pharmacy.lastWeeklyUpdateDate})
+                  Weekly Stock Update Stamp (Last: {db.pharmacy.lastWeeklyUpdateDate})
                 </div>
                 <input
                   type="text"
@@ -278,12 +278,12 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     discrepanciesResolved: 'Verified via Owner Dashboard',
                     notes: auditNote,
                   });
-                  flashToast(`Weekly audit stamped (${today})`);
+                  flashToast(`Stock update recorded (${today})`);
                 }}
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold cursor-pointer shrink-0"
               >
                 <ClipboardCheck className="w-4 h-4" />
-                Stamp Weekly Audit
+                Record Stock Update
               </button>
             </div>
 
@@ -751,7 +751,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             </form>
 
             <div className="lg:col-span-6 rounded-3xl bg-white border border-slate-200 p-6 space-y-4">
-              <h2 className="font-display font-bold text-lg">Upload Regulatory Document</h2>
+              <h2 className="font-display font-bold text-lg">Upload Licence / Store Document</h2>
               <form
                 onSubmit={(e) => {
                   e.preventDefault();
